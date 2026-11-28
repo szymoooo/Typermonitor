@@ -8390,10 +8390,10 @@
         "excluded": 0,
         "hit_rate": 63.0,
         "lost": 20,
-        "pending": 2,
+        "pending": 1,
         "profit": -0.21,
         "total": 58,
-        "void": 2,
+        "void": 3,
         "won": 34,
         "yield": -0.4
       },
@@ -8405,8 +8405,8 @@
           "id": "512874",
           "odds": "1.55",
           "pick": "Upamecano powyżej 0.5 strzałów + Laimer powyżej 0.5 fauli zawodnika",
-          "result": null,
-          "settled": false,
+          "result": 0,
+          "settled": true,
           "when": "2026-11-28 15:30"
         },
         {
@@ -11236,5 +11236,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-28T19:50:36Z"
+  "updated": "2026-11-28T21:01:23Z"
 }
