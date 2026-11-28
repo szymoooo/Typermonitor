@@ -1257,14 +1257,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 261,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.3,
-        "total": 684,
+        "total": 685,
         "void": 12,
         "won": 411,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Hokej",
+          "event": "Seattle Kraken vs Edmonton Oilers",
+          "id": "512961",
+          "odds": "1.65",
+          "pick": "Edmonton Oilers ilość bramek zdobytych w przewadze +0,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 04:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2133,17 +2144,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-01 01:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Oilers vs Canucks",
-          "id": "499709",
-          "odds": "1.55",
-          "pick": "Luke Schenn ilość hits +1,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-09-30 04:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -9942,14 +9942,25 @@
         "excluded": 0,
         "hit_rate": 74.2,
         "lost": 8,
-        "pending": 2,
+        "pending": 3,
         "profit": 5.92,
-        "total": 34,
+        "total": 35,
         "void": 1,
         "won": 23,
         "yield": 19.1
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Siatkówka",
+          "event": "Cuprum Stilon Gorzow - AZS Olsztyn",
+          "id": "512962",
+          "odds": "1.63",
+          "pick": "Suma punktów: Powyżej 178,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-28 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -11225,5 +11236,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-28T11:10:39Z"
+  "updated": "2026-11-28T16:30:57Z"
 }
