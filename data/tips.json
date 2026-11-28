@@ -9942,14 +9942,25 @@
         "excluded": 0,
         "hit_rate": 74.2,
         "lost": 8,
-        "pending": 3,
+        "pending": 4,
         "profit": 5.92,
-        "total": 35,
+        "total": 36,
         "void": 1,
         "won": 23,
         "yield": 19.1
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Sir Safety Perugia - Valsa Group Modena",
+          "id": "513037",
+          "odds": "1.55",
+          "pick": "Handicap setowy: Perugia -1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 19:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Siatkówka",
@@ -11236,5 +11247,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-28T22:01:07Z"
+  "updated": "2026-11-28T23:10:37Z"
 }
