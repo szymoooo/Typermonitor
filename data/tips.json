@@ -10388,14 +10388,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 181,
-        "pending": 3,
+        "pending": 4,
         "profit": 23.58,
-        "total": 494,
+        "total": 495,
         "void": 4,
         "won": 306,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "MŚ eliminacje: Portoryko vs Urugwaj",
+          "id": "513288",
+          "odds": "1.65",
+          "pick": "Zwycięzca (z dogrywką): Portoryko",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-30 01:10"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Koszykówka",
@@ -11264,21 +11275,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-07-27 00:15"
-        },
-        {
-          "bookmaker": "AdmiralBet",
-          "discipline": "Koszykówka",
-          "event": "Portoryko, BSN: Criollos de Caguas vs Vaqueros de Bayamon",
-          "id": "486654",
-          "odds": "1.62",
-          "pick": "Zwycięzca (włącznie z dogrywką): Criollos de Caguas",
-          "result": 1,
-          "settled": true,
-          "when": "2026-07-27 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T22:20:37Z"
+  "updated": "2026-11-29T22:50:50Z"
 }
