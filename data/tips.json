@@ -8390,14 +8390,25 @@
         "excluded": 0,
         "hit_rate": 63.0,
         "lost": 20,
-        "pending": 1,
+        "pending": 2,
         "profit": -0.21,
-        "total": 58,
+        "total": 59,
         "void": 3,
         "won": 34,
         "yield": -0.4
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Toulouse -  Rennes",
+          "id": "513094",
+          "odds": "1.67",
+          "pick": "Powyżej 25.5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 17:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -9940,14 +9951,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 71.9,
+        "hit_rate": 72.7,
         "lost": 9,
-        "pending": 3,
-        "profit": 4.92,
+        "pending": 2,
+        "profit": 5.55,
         "total": 36,
         "void": 1,
-        "won": 23,
-        "yield": 15.4
+        "won": 24,
+        "yield": 16.8
       },
       "tips": [
         {
@@ -9968,8 +9979,8 @@
           "id": "512962",
           "odds": "1.63",
           "pick": "Suma punktów: Powyżej 178,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-28 18:00"
         },
         {
@@ -11247,5 +11258,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T09:10:37Z"
+  "updated": "2026-11-29T10:10:38Z"
 }
