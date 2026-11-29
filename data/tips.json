@@ -8390,14 +8390,25 @@
         "excluded": 0,
         "hit_rate": 61.8,
         "lost": 21,
-        "pending": 1,
+        "pending": 2,
         "profit": -1.21,
-        "total": 59,
+        "total": 60,
         "void": 3,
         "won": 34,
         "yield": -2.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Sunderland - Tottenham",
+          "id": "513111",
+          "odds": "1.65",
+          "pick": "Superbets: Tottenham powyżej 11.5 fauli + Tottenham powyżej 1.5 kartki",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 15:05"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11258,5 +11269,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T10:20:39Z"
+  "updated": "2026-11-29T10:50:38Z"
 }
