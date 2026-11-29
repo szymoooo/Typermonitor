@@ -10377,14 +10377,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 181,
-        "pending": 0,
+        "pending": 1,
         "profit": 23.58,
-        "total": 491,
+        "total": 492,
         "void": 4,
         "won": 306,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "EuroBasket 2029 - prekwalifikacje: Czechy vs Belgia",
+          "id": "513172",
+          "odds": "1.53",
+          "pick": "Zwycięzca (z dogrywką): Czechy",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 17:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Koszykówka",
@@ -11253,21 +11264,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-07-22 01:15"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Koszykówka",
-          "event": "Mistrzostwa Europy U20 Dywizja B: Islandia vs Ukraina",
-          "id": "485361",
-          "odds": "1.55",
-          "pick": "Zwycięzca (z dogrywką): Ukraina",
-          "result": 1,
-          "settled": true,
-          "when": "2026-07-19 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T11:30:57Z"
+  "updated": "2026-11-29T14:30:53Z"
 }
