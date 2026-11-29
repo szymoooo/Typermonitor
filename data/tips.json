@@ -8401,14 +8401,25 @@
         "excluded": 0,
         "hit_rate": 61.8,
         "lost": 21,
-        "pending": 2,
+        "pending": 3,
         "profit": -1.21,
-        "total": 60,
+        "total": 61,
         "void": 3,
         "won": 34,
         "yield": -2.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Besiktas - Galatasaray",
+          "id": "513293",
+          "odds": "1.55",
+          "pick": "Powyżej 5.5 kartki + poniżej 5.5 gola",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-30 19:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11280,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T22:50:50Z"
+  "updated": "2026-11-29T23:30:57Z"
 }
