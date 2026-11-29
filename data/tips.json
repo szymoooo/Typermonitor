@@ -10388,14 +10388,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 181,
-        "pending": 2,
+        "pending": 3,
         "profit": 23.58,
-        "total": 493,
+        "total": 494,
         "void": 4,
         "won": 306,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "MŚ eliminacje: Panama vs Bahamy",
+          "id": "513286",
+          "odds": "1.65",
+          "pick": "Zwycięzca (z dogrywką): Bahamy",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-30 00:10"
+        },
         {
           "bookmaker": "AdmiralBet",
           "discipline": "Koszykówka",
@@ -11264,21 +11275,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-07-27 02:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Ekstraklasa: Widzew Łódź vs Motor Lublin",
-          "id": "486600",
-          "odds": "1.78",
-          "pick": "Zwycięzca meczu: Widzew Łódź /Superprzewaga/",
-          "result": -1,
-          "settled": true,
-          "when": "2026-07-26 17:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T18:50:44Z"
+  "updated": "2026-11-29T22:20:37Z"
 }
