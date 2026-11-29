@@ -10377,14 +10377,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 181,
-        "pending": 1,
+        "pending": 2,
         "profit": 23.58,
-        "total": 492,
+        "total": 493,
         "void": 4,
         "won": 306,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "AdmiralBet",
+          "discipline": "Koszykówka",
+          "event": "ME Eliminacje: Austria vs Cypr",
+          "id": "513215",
+          "odds": "1.56",
+          "pick": "Handicap (włącznie z dogrywką): Austria (-4.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-29 18:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Koszykówka",
@@ -11253,21 +11264,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-07-26 17:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Urugwaj, Liga de Ascenso: Verdirrojo BBC vs IA Larre Borges",
-          "id": "485690",
-          "odds": "1.50",
-          "pick": "Zwycięzca (z dogrywką): Verdirrojo BBC",
-          "result": 1,
-          "settled": true,
-          "when": "2026-07-22 01:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T14:30:53Z"
+  "updated": "2026-11-29T16:01:04Z"
 }
