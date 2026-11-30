@@ -1255,14 +1255,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.2,
-        "lost": 261,
-        "pending": 2,
-        "profit": 15.3,
+        "hit_rate": 61.0,
+        "lost": 263,
+        "pending": 0,
+        "profit": 13.3,
         "total": 686,
         "void": 12,
         "won": 411,
-        "yield": 2.3
+        "yield": 2.0
       },
       "tips": [
         {
@@ -1272,8 +1272,8 @@
           "id": "513026",
           "odds": "1.57",
           "pick": "Matthew Tkachuk ilość punktów kanadyjskich +0,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-29 00:00"
         },
         {
@@ -1283,8 +1283,8 @@
           "id": "512961",
           "odds": "1.65",
           "pick": "Edmonton Oilers ilość bramek zdobytych w przewadze +0,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-29 04:00"
         },
         {
@@ -9984,14 +9984,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 72.7,
-        "lost": 9,
-        "pending": 2,
-        "profit": 5.55,
+        "hit_rate": 71.4,
+        "lost": 10,
+        "pending": 0,
+        "profit": 5.05,
         "total": 36,
         "void": 1,
-        "won": 24,
-        "yield": 16.8
+        "won": 25,
+        "yield": 14.4
       },
       "tips": [
         {
@@ -10001,8 +10001,8 @@
           "id": "513037",
           "odds": "1.55",
           "pick": "Handicap setowy: Perugia -1,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-29 19:00"
         },
         {
@@ -10023,8 +10023,8 @@
           "id": "512736",
           "odds": "1.50",
           "pick": "Sety handicap: 2 (-1.5) + Punkty handicap: 2 (-8.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-29 15:00"
         },
         {
@@ -10398,13 +10398,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 62.8,
-        "lost": 181,
-        "pending": 4,
-        "profit": 23.58,
+        "lost": 182,
+        "pending": 2,
+        "profit": 23.11,
         "total": 495,
         "void": 4,
-        "won": 306,
-        "yield": 4.8
+        "won": 307,
+        "yield": 4.7
       },
       "tips": [
         {
@@ -10436,8 +10436,8 @@
           "id": "513215",
           "odds": "1.56",
           "pick": "Handicap (włącznie z dogrywką): Austria (-4.5)",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-29 18:00"
         },
         {
@@ -10447,8 +10447,8 @@
           "id": "513172",
           "odds": "1.53",
           "pick": "Zwycięzca (z dogrywką): Czechy",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-29 17:45"
         },
         {
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T16:31:00Z"
+  "updated": "2026-11-30T17:50:42Z"
 }
