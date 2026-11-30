@@ -2154,11 +2154,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 754,
-        "pending": 3,
-        "profit": -30.58,
+        "pending": 2,
+        "profit": -30.08,
         "total": 1911,
         "void": 9,
-        "won": 1145,
+        "won": 1146,
         "yield": -1.6
       },
       "tips": [
@@ -2191,8 +2191,8 @@
           "id": "513125",
           "odds": "1.50",
           "pick": "over 2,5 goli + over 6,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-29 16:15"
         },
         {
@@ -8399,14 +8399,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
-        "lost": 21,
-        "pending": 2,
-        "profit": -0.56,
+        "hit_rate": 61.4,
+        "lost": 22,
+        "pending": 1,
+        "profit": -1.56,
         "total": 61,
         "void": 3,
         "won": 35,
-        "yield": -1.0
+        "yield": -2.7
       },
       "tips": [
         {
@@ -8438,8 +8438,8 @@
           "id": "513094",
           "odds": "1.67",
           "pick": "Powyżej 25.5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-29 17:15"
         },
         {
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T18:20:37Z"
+  "updated": "2026-11-30T19:10:44Z"
 }
