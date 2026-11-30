@@ -4845,14 +4845,25 @@
         "excluded": 0,
         "hit_rate": 56.4,
         "lost": 41,
-        "pending": 0,
+        "pending": 1,
         "profit": 0.34,
-        "total": 96,
+        "total": 97,
         "void": 2,
         "won": 53,
         "yield": 0.4
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Siatkówka",
+          "event": "BKS Bielsko-Chemik Police",
+          "id": "513406",
+          "odds": "1.74",
+          "pick": "Chemik Police",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-30 19:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Sporty walki",
@@ -5721,17 +5732,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-06-12 11:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Tenis",
-          "event": "Jannik Sinner-Carlos Alcaraz",
-          "id": "371550",
-          "odds": "1.90",
-          "pick": "Jannik Sinner",
-          "result": -1,
-          "settled": true,
-          "when": "2025-06-08 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T12:31:28Z"
+  "updated": "2026-11-30T16:31:00Z"
 }
