@@ -1257,14 +1257,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 263,
-        "pending": 1,
+        "pending": 2,
         "profit": 13.3,
-        "total": 687,
+        "total": 688,
         "void": 12,
         "won": 411,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Brooklyn Nets vs Oklahoma City Thunder",
+          "id": "513488",
+          "odds": "1.75",
+          "pick": "Shai Gilgeous-Alexander ilość punktów 30+",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-01 01:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Hokej",
@@ -2133,17 +2144,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-04 01:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Twarde Pierniki Toruń vs King Szczecin",
-          "id": "500314",
-          "odds": "1.55",
-          "pick": "Luka Sakota ilość celnych rzutów za 3PT - +0,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-03 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2154,14 +2154,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 755,
-        "pending": 0,
+        "pending": 1,
         "profit": -30.57,
-        "total": 1911,
+        "total": 1912,
         "void": 9,
         "won": 1147,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Boliwia (k) - Urugwaj (k)",
+          "id": "513486",
+          "odds": "1.55",
+          "pick": "over 4,5 goli Urugwaju + over 1,5 goli w meczu 1 polowa",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-01 00:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3030,17 +3041,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-22 18:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Montevideo City - Atletico MG",
-          "id": "504112",
-          "odds": "1.50",
-          "pick": "over 7,5 rr w meczu + over 3,5 rr  2 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-22 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T21:50:41Z"
+  "updated": "2026-11-30T22:20:45Z"
 }
