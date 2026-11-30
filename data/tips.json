@@ -1257,14 +1257,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 263,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.3,
-        "total": 686,
+        "total": 687,
         "void": 12,
         "won": 411,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "NY Rangers vs Carolina Hurricanes",
+          "id": "513469",
+          "odds": "1.55",
+          "pick": "Jonas Korpisalo ilość obronionych strzałów 26+",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-01 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2133,17 +2144,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-03 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Carolina Hurricanes vs Washington Capitals",
-          "id": "500290",
-          "odds": "1.52",
-          "pick": "Boone Jenner ilość hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-03 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T20:31:02Z"
+  "updated": "2026-11-30T21:30:59Z"
 }
