@@ -2154,14 +2154,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 754,
-        "pending": 3,
+        "pending": 4,
         "profit": -31.45,
-        "total": 1910,
+        "total": 1911,
         "void": 9,
         "won": 1144,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Lillestrom- Ham Kam",
+          "id": "513348",
+          "odds": "1.59",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-11-30 19:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3030,17 +3041,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-22 00:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Real M - RB Lipsk",
-          "id": "503979",
-          "odds": "1.50",
-          "pick": "over 2,5 rr 1 połowa + over 8,5 rr w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-21 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-29T23:30:57Z"
+  "updated": "2026-11-30T12:31:28Z"
 }
