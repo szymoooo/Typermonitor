@@ -2154,12 +2154,12 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 754,
-        "pending": 4,
-        "profit": -31.45,
+        "pending": 3,
+        "profit": -30.58,
         "total": 1911,
         "void": 9,
-        "won": 1144,
-        "yield": -1.7
+        "won": 1145,
+        "yield": -1.6
       },
       "tips": [
         {
@@ -2202,8 +2202,8 @@
           "id": "513008",
           "odds": "1.87",
           "pick": "over 1,5 kartek 1 połowa",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-29 00:00"
         },
         {
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T17:50:42Z"
+  "updated": "2026-11-30T18:01:22Z"
 }
