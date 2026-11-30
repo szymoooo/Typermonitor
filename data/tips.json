@@ -6637,14 +6637,14 @@
       "name": "Typer Czoker Basket",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.7,
-        "lost": 13,
-        "pending": 1,
-        "profit": 14.66,
+        "hit_rate": 65.0,
+        "lost": 14,
+        "pending": 0,
+        "profit": 13.66,
         "total": 40,
         "void": 0,
         "won": 26,
-        "yield": 37.6
+        "yield": 34.2
       },
       "tips": [
         {
@@ -6654,8 +6654,8 @@
           "id": "513236",
           "odds": "1.52",
           "pick": "Virginia Cavaliers",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-30 00:00"
         },
         {
@@ -10397,14 +10397,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.8,
-        "lost": 182,
-        "pending": 2,
-        "profit": 23.11,
+        "hit_rate": 62.7,
+        "lost": 183,
+        "pending": 0,
+        "profit": 22.76,
         "total": 495,
         "void": 4,
-        "won": 307,
-        "yield": 4.7
+        "won": 308,
+        "yield": 4.6
       },
       "tips": [
         {
@@ -10414,8 +10414,8 @@
           "id": "513288",
           "odds": "1.65",
           "pick": "Zwycięzca (z dogrywką): Portoryko",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-11-30 01:10"
         },
         {
@@ -10425,8 +10425,8 @@
           "id": "513286",
           "odds": "1.65",
           "pick": "Zwycięzca (z dogrywką): Bahamy",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-11-30 00:10"
         },
         {
@@ -11291,5 +11291,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T19:10:44Z"
+  "updated": "2026-11-30T19:20:53Z"
 }
