@@ -8401,14 +8401,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 23,
-        "pending": 0,
+        "pending": 1,
         "profit": -2.56,
-        "total": 61,
+        "total": 62,
         "void": 3,
         "won": 35,
         "yield": -4.4
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Man.City - Leeds",
+          "id": "513496",
+          "odds": "1.52",
+          "pick": "Leeds powyżej 12.5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 20:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11291,5 +11302,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T22:20:45Z"
+  "updated": "2026-11-30T23:01:12Z"
 }
