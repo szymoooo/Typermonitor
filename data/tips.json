@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 263,
-        "pending": 1,
+        "pending": 2,
         "profit": 14.6,
-        "total": 689,
+        "total": 690,
         "void": 12,
         "won": 413,
         "yield": 2.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Detroit Red Wings vs Calgary Flames",
+          "id": "513732",
+          "odds": "1.50",
+          "pick": "Andreas Englund ilość Hits 1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-06 02:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Hokej",
-          "event": "Vancouver Canucks vs Vegas Golden Knight",
-          "id": "500602",
-          "odds": "1.75",
-          "pick": "Jack Eichel ilość asyst +0,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-05 04:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12233,5 +12233,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T22:10:48Z"
+  "updated": "2026-12-01T22:20:44Z"
 }
