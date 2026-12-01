@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.4,
-        "lost": 36,
-        "pending": 2,
-        "profit": 5.54,
+        "hit_rate": 65.1,
+        "lost": 38,
+        "pending": 0,
+        "profit": 3.54,
         "total": 110,
         "void": 1,
         "won": 71,
-        "yield": 5.2
+        "yield": 3.2
       },
       "tips": [
         {
@@ -3067,8 +3067,8 @@
           "id": "513472",
           "odds": "1.68",
           "pick": "Powyżej 9.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-01 20:45"
         },
         {
@@ -3078,8 +3078,8 @@
           "id": "513465",
           "odds": "1.50",
           "pick": "Luton strzeli gola + over 8.5 RR + under 6.5 gola",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-01 20:45"
         },
         {
@@ -8251,14 +8251,14 @@
       "name": "Typer Bet MasterPL",
       "stats": {
         "excluded": 0,
-        "hit_rate": 76.2,
-        "lost": 15,
-        "pending": 1,
-        "profit": 13.67,
+        "hit_rate": 75.0,
+        "lost": 16,
+        "pending": 0,
+        "profit": 12.67,
         "total": 65,
         "void": 1,
         "won": 48,
-        "yield": 21.7
+        "yield": 19.8
       },
       "tips": [
         {
@@ -8268,8 +8268,8 @@
           "id": "513581",
           "odds": "1.50",
           "pick": "1",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-01 20:45"
         },
         {
@@ -9308,14 +9308,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.3,
+        "hit_rate": 61.0,
         "lost": 23,
-        "pending": 2,
-        "profit": -2.56,
+        "pending": 1,
+        "profit": -1.91,
         "total": 63,
         "void": 3,
-        "won": 35,
-        "yield": -4.4
+        "won": 36,
+        "yield": -3.2
       },
       "tips": [
         {
@@ -9325,8 +9325,8 @@
           "id": "513629",
           "odds": "1.65",
           "pick": "Bayern Monachium powyżej 0.5 żółtej kartki",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-01 20:45"
         },
         {
@@ -12233,5 +12233,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T20:50:36Z"
+  "updated": "2026-12-01T22:10:48Z"
 }
