@@ -10917,14 +10917,25 @@
         "excluded": 0,
         "hit_rate": 71.4,
         "lost": 10,
-        "pending": 0,
+        "pending": 1,
         "profit": 5.05,
-        "total": 36,
+        "total": 37,
         "void": 1,
         "won": 25,
         "yield": 14.4
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Asterix AVO Beveren [K] - UNI Opole [K]",
+          "id": "513702",
+          "odds": "1.50",
+          "pick": "Sety handicap: Asterix (+2.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 19:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12222,5 +12233,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T19:01:11Z"
+  "updated": "2026-12-01T20:31:01Z"
 }
