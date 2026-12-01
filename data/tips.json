@@ -1255,14 +1255,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
+        "hit_rate": 61.1,
         "lost": 263,
-        "pending": 2,
-        "profit": 13.3,
+        "pending": 0,
+        "profit": 14.6,
         "total": 688,
         "void": 12,
-        "won": 411,
-        "yield": 2.0
+        "won": 413,
+        "yield": 2.2
       },
       "tips": [
         {
@@ -1272,8 +1272,8 @@
           "id": "513488",
           "odds": "1.75",
           "pick": "Shai Gilgeous-Alexander ilość punktów 30+",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-01 01:30"
         },
         {
@@ -1283,8 +1283,8 @@
           "id": "513469",
           "odds": "1.55",
           "pick": "Jonas Korpisalo ilość obronionych strzałów 26+",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-01 01:00"
         },
         {
@@ -2154,11 +2154,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 755,
-        "pending": 1,
-        "profit": -30.57,
+        "pending": 0,
+        "profit": -30.02,
         "total": 1912,
         "void": 9,
-        "won": 1147,
+        "won": 1148,
         "yield": -1.6
       },
       "tips": [
@@ -2169,8 +2169,8 @@
           "id": "513486",
           "odds": "1.55",
           "pick": "over 4,5 goli Urugwaju + over 1,5 goli w meczu 1 polowa",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-01 00:00"
         },
         {
@@ -11302,5 +11302,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-11-30T23:01:12Z"
+  "updated": "2026-12-01T09:20:40Z"
 }
