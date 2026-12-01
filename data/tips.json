@@ -8253,14 +8253,25 @@
         "excluded": 0,
         "hit_rate": 76.2,
         "lost": 15,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.67,
-        "total": 64,
+        "total": 65,
         "void": 1,
         "won": 48,
         "yield": 21.7
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Piłka nożna",
+          "event": "Borussia Monchengladbach - Darmstadt",
+          "id": "513581",
+          "odds": "1.50",
+          "pick": "1",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-01 20:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12200,5 +12211,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T12:01:15Z"
+  "updated": "2026-12-01T12:20:42Z"
 }
