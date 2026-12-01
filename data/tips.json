@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 755,
-        "pending": 0,
+        "pending": 1,
         "profit": -29.47,
-        "total": 1913,
+        "total": 1914,
         "void": 9,
         "won": 1149,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "Adelaide 36ers - South East Melbourne",
+          "id": "513705",
+          "odds": "1.50",
+          "pick": "over 190,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 09:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-23 20:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Koszykówka",
-          "event": "Perth - Melbourne",
-          "id": "504333",
-          "odds": "1.52",
-          "pick": "over 179,5 pkt z dogrywką",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-23 12:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12233,5 +12233,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T20:40:39Z"
+  "updated": "2026-12-01T20:50:36Z"
 }
