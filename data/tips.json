@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 263,
-        "pending": 0,
+        "pending": 1,
         "profit": 14.6,
-        "total": 688,
+        "total": 689,
         "void": 12,
         "won": 413,
         "yield": 2.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "NY Islanders vs Florida Panthers",
+          "id": "513703",
+          "odds": "1.62",
+          "pick": "Brady Tkachuk ilość Hits +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 01:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Koszykówka",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-05 04:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Hokej",
-          "event": "Buffalo Sabres vs Chicago Blackhawks",
-          "id": "500415",
-          "odds": "1.60",
-          "pick": "Rasmus Dahlin ilość punktów kanadyjskich +0,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-04 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12233,5 +12233,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T20:31:01Z"
+  "updated": "2026-12-01T20:40:39Z"
 }
