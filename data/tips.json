@@ -2154,14 +2154,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 755,
-        "pending": 0,
+        "pending": 1,
         "profit": -30.02,
-        "total": 1912,
+        "total": 1913,
         "void": 9,
         "won": 1148,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Stuttgart - Dresden",
+          "id": "513565",
+          "odds": "1.55",
+          "pick": "over 3,5 rr 1 poł. + over 8,5 rr w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-01 18:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3030,17 +3041,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-23 12:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Lech - Sunderland",
-          "id": "504222",
-          "odds": "1.50",
-          "pick": "over 3,5 rr  1 połowa + over 6,5 rr w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-22 18:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11302,5 +11302,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-01T09:20:40Z"
+  "updated": "2026-12-01T11:30:57Z"
 }
