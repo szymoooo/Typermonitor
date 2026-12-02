@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 756,
-        "pending": 2,
-        "profit": -30.47,
+        "pending": 1,
+        "profit": -29.77,
         "total": 1916,
         "void": 9,
-        "won": 1149,
+        "won": 1150,
         "yield": -1.6
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "513837",
           "odds": "1.70",
           "pick": "over 1,5 goli + over 8,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 20:30"
         },
         {
@@ -4844,14 +4844,14 @@
       "name": "Typer Adrian Rzepka",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.7,
+        "hit_rate": 61.1,
         "lost": 44,
-        "pending": 1,
-        "profit": 4.76,
+        "pending": 0,
+        "profit": 5.42,
         "total": 115,
         "void": 2,
-        "won": 68,
-        "yield": 4.3
+        "won": 69,
+        "yield": 4.8
       },
       "tips": [
         {
@@ -4861,8 +4861,8 @@
           "id": "513616",
           "odds": "1.66",
           "pick": "M. City wygra mecz ( superprzewaga )",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 20:30"
         },
         {
@@ -9308,14 +9308,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
+        "hit_rate": 62.3,
         "lost": 23,
-        "pending": 3,
-        "profit": -1.91,
+        "pending": 1,
+        "profit": -0.71,
         "total": 65,
         "void": 3,
-        "won": 36,
-        "yield": -3.2
+        "won": 38,
+        "yield": -1.2
       },
       "tips": [
         {
@@ -9325,8 +9325,8 @@
           "id": "513775",
           "odds": "1.68",
           "pick": "Powyżej 3,5 spalonego",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 21:00"
         },
         {
@@ -9358,8 +9358,8 @@
           "id": "513496",
           "odds": "1.52",
           "pick": "Leeds powyżej 12.5 fauli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 20:30"
         },
         {
@@ -12266,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T22:30:57Z"
+  "updated": "2026-12-02T22:40:39Z"
 }
