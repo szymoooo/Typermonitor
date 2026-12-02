@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 755,
-        "pending": 1,
+        "pending": 2,
         "profit": -29.47,
-        "total": 1914,
+        "total": 1915,
         "void": 9,
         "won": 1149,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Liverpool- Sunderland",
+          "id": "513837",
+          "odds": "1.70",
+          "pick": "over 1,5 goli + over 8,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 20:30"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-24 08:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Go Ahead. - Telstar",
-          "id": "504402",
-          "odds": "1.51",
-          "pick": "over 9,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-23 20:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12255,5 +12255,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T07:01:14Z"
+  "updated": "2026-12-02T11:20:46Z"
 }
