@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.3,
         "lost": 265,
-        "pending": 1,
+        "pending": 2,
         "profit": 56.89,
-        "total": 840,
+        "total": 841,
         "void": 28,
         "won": 546,
         "yield": 7.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "E-sport",
+          "event": "Vitality - Astralis",
+          "id": "513998",
+          "odds": "1.64",
+          "pick": "Siuhy poniżej 11.5 eliminacji na drugiej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-03 07:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-21 13:00"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "E-sport",
-          "event": "GamerLegion - Mouz",
-          "id": "490977",
-          "odds": "1.52",
-          "pick": "Snax poniżej 12.5 eliminacji na pierwszej mapie",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-19 18:55"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12266,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T22:10:41Z"
+  "updated": "2026-12-02T22:20:42Z"
 }
