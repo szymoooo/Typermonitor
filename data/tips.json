@@ -10939,14 +10939,25 @@
         "excluded": 0,
         "hit_rate": 71.4,
         "lost": 10,
-        "pending": 1,
+        "pending": 2,
         "profit": 5.05,
-        "total": 37,
+        "total": 38,
         "void": 1,
         "won": 25,
         "yield": 14.4
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Siatkówka",
+          "event": "ZAKSA Kędzierzyn-Koźle - ChKS Chełm",
+          "id": "513852",
+          "odds": "1.60",
+          "pick": "Esfandiar więcej pkt od Pujola",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 17:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12255,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T11:20:46Z"
+  "updated": "2026-12-02T13:20:40Z"
 }
