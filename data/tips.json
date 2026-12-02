@@ -9310,14 +9310,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 23,
-        "pending": 2,
+        "pending": 3,
         "profit": -1.91,
-        "total": 64,
+        "total": 65,
         "void": 3,
         "won": 36,
         "yield": -3.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Como - Cremonese",
+          "id": "513775",
+          "odds": "1.68",
+          "pick": "Powyżej 3,5 spalonego",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-02 21:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -12244,5 +12255,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T01:30:55Z"
+  "updated": "2026-12-02T07:01:14Z"
 }
