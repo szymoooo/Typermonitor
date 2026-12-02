@@ -1257,13 +1257,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 61.1,
-        "lost": 263,
-        "pending": 2,
-        "profit": 14.6,
+        "lost": 264,
+        "pending": 0,
+        "profit": 14.1,
         "total": 690,
         "void": 12,
-        "won": 413,
-        "yield": 2.2
+        "won": 414,
+        "yield": 2.1
       },
       "tips": [
         {
@@ -1273,8 +1273,8 @@
           "id": "513732",
           "odds": "1.50",
           "pick": "Andreas Englund ilość Hits 1,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 01:00"
         },
         {
@@ -1284,8 +1284,8 @@
           "id": "513703",
           "odds": "1.62",
           "pick": "Brady Tkachuk ilość Hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-02 01:00"
         },
         {
@@ -12266,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T19:10:59Z"
+  "updated": "2026-12-02T19:31:00Z"
 }
