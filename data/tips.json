@@ -2154,13 +2154,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.3,
-        "lost": 755,
-        "pending": 3,
-        "profit": -29.47,
+        "lost": 756,
+        "pending": 2,
+        "profit": -30.47,
         "total": 1916,
         "void": 9,
         "won": 1149,
-        "yield": -1.5
+        "yield": -1.6
       },
       "tips": [
         {
@@ -2192,8 +2192,8 @@
           "id": "513705",
           "odds": "1.50",
           "pick": "over 190,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-02 09:30"
         },
         {
@@ -10937,14 +10937,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 71.4,
-        "lost": 10,
-        "pending": 2,
-        "profit": 5.05,
+        "hit_rate": 70.3,
+        "lost": 11,
+        "pending": 0,
+        "profit": 4.65,
         "total": 38,
         "void": 1,
-        "won": 25,
-        "yield": 14.4
+        "won": 26,
+        "yield": 12.6
       },
       "tips": [
         {
@@ -10954,8 +10954,8 @@
           "id": "513852",
           "odds": "1.60",
           "pick": "Esfandiar więcej pkt od Pujola",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-02 17:30"
         },
         {
@@ -10965,8 +10965,8 @@
           "id": "513702",
           "odds": "1.50",
           "pick": "Sety handicap: Asterix (+2.5)",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-02 19:00"
         },
         {
@@ -12266,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T19:31:00Z"
+  "updated": "2026-12-02T19:40:44Z"
 }
