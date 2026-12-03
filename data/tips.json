@@ -9310,14 +9310,25 @@
         "excluded": 0,
         "hit_rate": 62.3,
         "lost": 23,
-        "pending": 2,
+        "pending": 3,
         "profit": -0.71,
-        "total": 66,
+        "total": 67,
         "void": 3,
         "won": 38,
         "yield": -1.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Lens - Le Havre",
+          "id": "514238",
+          "odds": "1.60",
+          "pick": "Florian Thauvin (Lens) powyżej 0.5 popełnionych fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 20:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12277,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-03T19:30:57Z"
+  "updated": "2026-12-03T20:20:42Z"
 }
