@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 264,
-        "pending": 1,
+        "pending": 2,
         "profit": 14.1,
-        "total": 691,
+        "total": 692,
         "void": 12,
         "won": 414,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Hokej",
+          "event": "Vegas Golden Knight vs Utah Mammoth",
+          "id": "514254",
+          "odds": "1.68",
+          "pick": "Vegas ilość bramek strzelonych w przewadze +0,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 04:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-07 02:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "LA Kings vs Floryda Panthers",
-          "id": "500944",
-          "odds": "1.78",
-          "pick": "Brady Tkachuk ilość Hits +2,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-07 04:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 758,
-        "pending": 1,
+        "pending": 2,
         "profit": -31.77,
-        "total": 1918,
+        "total": 1919,
         "void": 9,
         "won": 1150,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Peterborough Petes - Flint Firebirds",
+          "id": "514255",
+          "odds": "1.54",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 01:05"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-26 00:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Barcelona - Real M",
-          "id": "504716",
-          "odds": "1.60",
-          "pick": "over 5,5 kartek",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-25 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-03T20:50:49Z"
+  "updated": "2026-12-03T21:10:41Z"
 }
