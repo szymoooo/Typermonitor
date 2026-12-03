@@ -5743,14 +5743,25 @@
         "excluded": 0,
         "hit_rate": 56.8,
         "lost": 41,
-        "pending": 1,
+        "pending": 2,
         "profit": 1.08,
-        "total": 98,
+        "total": 99,
         "void": 2,
         "won": 54,
         "yield": 1.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "E-sport",
+          "event": "FUT Esport-Team Spirit",
+          "id": "514291",
+          "odds": "1.87",
+          "pick": "FUT handicap +3,5 rundy.",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 10:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Sporty walki",
@@ -6619,17 +6630,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-06-14 23:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Tenis",
-          "event": "Raducanu-Sramkova",
-          "id": "372660",
-          "odds": "1.77",
-          "pick": "Dokładny wynik: 2:0",
-          "result": 1,
-          "settled": true,
-          "when": "2025-06-12 16:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-03T21:10:41Z"
+  "updated": "2026-12-03T22:40:51Z"
 }
