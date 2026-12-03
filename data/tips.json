@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 264,
-        "pending": 0,
+        "pending": 1,
         "profit": 14.1,
-        "total": 690,
+        "total": 691,
         "void": 12,
         "won": 414,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Carolina Hurricanes vs Columbus Blue Jackets",
+          "id": "514203",
+          "odds": "1.60",
+          "pick": "Jackson Blake ilość punktów kanadyjskich +0,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-07 04:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Dallas Stars vs SJ Sharks",
-          "id": "500817",
-          "odds": "1.70",
-          "pick": "Kiefer Sherwood ilość Hits +2,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-06 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12277,5 +12277,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-03T14:20:40Z"
+  "updated": "2026-12-03T19:01:37Z"
 }
