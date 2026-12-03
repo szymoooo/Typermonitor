@@ -5743,14 +5743,25 @@
         "excluded": 0,
         "hit_rate": 56.8,
         "lost": 41,
-        "pending": 0,
+        "pending": 1,
         "profit": 1.08,
-        "total": 97,
+        "total": 98,
         "void": 2,
         "won": 54,
         "yield": 1.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Sporty walki",
+          "event": "Ian Garry-Yaroslav Amosov",
+          "id": "514096",
+          "odds": "1.54",
+          "pick": "Ian Garry",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 20:20"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Siatkówka",
@@ -6619,17 +6630,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-06-12 16:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Tenis",
-          "event": "Raducanu-Sramkova",
-          "id": "372478",
-          "odds": "1.77",
-          "pick": "Dokładny wynik: 2:0",
-          "result": 1,
-          "settled": true,
-          "when": "2025-06-12 11:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -12266,5 +12266,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-02T23:20:46Z"
+  "updated": "2026-12-03T11:01:17Z"
 }
