@@ -11396,14 +11396,25 @@
         "excluded": 0,
         "hit_rate": 62.6,
         "lost": 184,
-        "pending": 0,
+        "pending": 1,
         "profit": 21.76,
-        "total": 496,
+        "total": 497,
         "void": 4,
         "won": 308,
         "yield": 4.4
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Urugwaj 1. Liga: Union Atletica vs Defensor Sporting",
+          "id": "514295",
+          "odds": "1.60",
+          "pick": "Zwycięzca (z dogrywką): Defensor Sporting",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 01:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Koszykówka",
@@ -12272,21 +12283,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-07-28 02:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Urugwaj, Liga de Ascenso: CS Deportivo Sayago vs Club Atletico Olimpia",
-          "id": "486802",
-          "odds": "1.66",
-          "pick": "Zwycięzca (z dogrywką): CS Deportivo Sayago",
-          "result": -1,
-          "settled": true,
-          "when": "2026-07-28 01:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-03T22:40:51Z"
+  "updated": "2026-12-03T23:01:12Z"
 }
