@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.9,
         "lost": 172,
-        "pending": 0,
+        "pending": 1,
         "profit": 21.94,
-        "total": 478,
+        "total": 479,
         "void": 2,
         "won": 304,
         "yield": 4.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Bologna - AS Roma",
+          "id": "514388",
+          "odds": "1.63",
+          "pick": "Over 22,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 20:45"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-01 00:30"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Ath. Paranase - Internacional",
-          "id": "486313",
-          "odds": "1.50",
-          "pick": "Internacional over 13,5 fauli",
-          "result": -1,
-          "settled": true,
-          "when": "2026-07-25 23:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T10:01:17Z"
+  "updated": "2026-12-04T11:20:40Z"
 }
