@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.2,
         "lost": 267,
-        "pending": 1,
+        "pending": 2,
         "profit": 54.89,
-        "total": 842,
+        "total": 843,
         "void": 28,
         "won": 546,
         "yield": 6.8
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "Nemiga - Legacy",
+          "id": "514547",
+          "odds": "1.60",
+          "pick": "Syph0 powyżej 13.5 eliminacji na drugiej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 07:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-23 21:30"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "E-sport",
-          "event": "Legacy - Falcons",
-          "id": "491354",
-          "odds": "1.50",
-          "pick": "Niko powyżej 13.5 eliminacji na drugiej mapie",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-21 15:55"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T21:23:49Z"
+  "updated": "2026-12-04T21:40:37Z"
 }
