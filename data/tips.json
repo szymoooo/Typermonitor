@@ -4846,14 +4846,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 44,
-        "pending": 0,
+        "pending": 1,
         "profit": 5.42,
-        "total": 115,
+        "total": 116,
         "void": 2,
         "won": 69,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Freiburg - Hoffenheim",
+          "id": "514370",
+          "odds": "1.64",
+          "pick": "Over 8.5 rzutów rożnych w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 15:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -5719,17 +5730,6 @@
           "id": "440931",
           "odds": "1.65",
           "pick": "F.Seyboth Wild wygra mecz",
-          "result": -1,
-          "settled": true,
-          "when": "2026-01-25 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Brentford - Nottingham",
-          "id": "440928",
-          "odds": "1.66",
-          "pick": "Over 3.5 kartek w meczu",
           "result": -1,
           "settled": true,
           "when": "2026-01-25 15:00"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T08:20:37Z"
+  "updated": "2026-12-04T09:30:58Z"
 }
