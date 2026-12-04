@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 758,
-        "pending": 2,
+        "pending": 3,
         "profit": -31.77,
-        "total": 1919,
+        "total": 1920,
         "void": 9,
         "won": 1150,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Oshawa Generals - Marie Greyhounds",
+          "id": "514412",
+          "odds": "1.91",
+          "pick": "Bet architekt over 1,5 goli 1 tercja / over 5,5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 01:05"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-26 17:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Tapatio - Morelia",
-          "id": "505011",
-          "odds": "1.64",
-          "pick": "over 9,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-26 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T11:30:59Z"
+  "updated": "2026-12-04T12:40:39Z"
 }
