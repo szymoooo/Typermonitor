@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.5,
-        "lost": 38,
-        "pending": 1,
-        "profit": 4.2,
+        "hit_rate": 64.9,
+        "lost": 39,
+        "pending": 0,
+        "profit": 3.2,
         "total": 112,
         "void": 1,
         "won": 72,
-        "yield": 3.8
+        "yield": 2.9
       },
       "tips": [
         {
@@ -3067,8 +3067,8 @@
           "id": "514374",
           "odds": "1.72",
           "pick": "Win Zhlobin (60min)",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-04 17:00"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T18:20:36Z"
+  "updated": "2026-12-04T19:10:44Z"
 }
