@@ -4846,14 +4846,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 44,
-        "pending": 2,
+        "pending": 3,
         "profit": 5.42,
-        "total": 117,
+        "total": 118,
         "void": 2,
         "won": 69,
         "yield": 4.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Toulouse - PSG",
+          "id": "514474",
+          "odds": "1.78",
+          "pick": "Over 8.5 rzutów rożnych w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 20:45"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Piłka nożna",
@@ -5722,17 +5733,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-02-01 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Wisła Płock - Rakow Częstochowa",
-          "id": "443009",
-          "odds": "1.75",
-          "pick": "Over 8.5 rzutów rożnych",
-          "result": 1,
-          "settled": true,
-          "when": "2026-02-01 14:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/43947/"
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T16:50:39Z"
+  "updated": "2026-12-04T17:01:15Z"
 }
