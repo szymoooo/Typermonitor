@@ -4844,14 +4844,14 @@
       "name": "Typer Adrian Rzepka",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.1,
+        "hit_rate": 61.4,
         "lost": 44,
-        "pending": 3,
-        "profit": 5.42,
+        "pending": 2,
+        "profit": 5.94,
         "total": 118,
         "void": 2,
-        "won": 69,
-        "yield": 4.8
+        "won": 70,
+        "yield": 5.2
       },
       "tips": [
         {
@@ -4872,8 +4872,8 @@
           "id": "514438",
           "odds": "1.52",
           "pick": "Over 3.5 kartek w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 18:30"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T19:10:44Z"
+  "updated": "2026-12-04T19:20:39Z"
 }
