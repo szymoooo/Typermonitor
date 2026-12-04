@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.9,
         "lost": 172,
-        "pending": 1,
+        "pending": 2,
         "profit": 21.94,
-        "total": 479,
+        "total": 480,
         "void": 2,
         "won": 304,
         "yield": 4.6
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Pardubice - Slavia Praga",
+          "id": "514394",
+          "odds": "1.55",
+          "pick": "Pardubice over 13,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 17:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-03 19:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Tenis",
-          "event": "Eala - Svitolina",
-          "id": "487526",
-          "odds": "1.51",
-          "pick": "Svitolina wygra seta + over 17.5 gemów",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-01 00:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T11:20:40Z"
+  "updated": "2026-12-04T11:30:59Z"
 }
