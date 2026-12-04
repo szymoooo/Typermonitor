@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.2,
         "lost": 267,
-        "pending": 0,
+        "pending": 1,
         "profit": 54.89,
-        "total": 841,
+        "total": 842,
         "void": 28,
         "won": 546,
         "yield": 6.8
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "Mouz - One",
+          "id": "514544",
+          "odds": "1.50",
+          "pick": "Xelex więcej eliminacji na drugiej mapie niż nafany",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 09:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-21 15:55"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "E-sport",
-          "event": "Fut - Mouz",
-          "id": "491353",
-          "odds": "1.62",
-          "pick": "Spinx powyżej 13.5 eliminacji na pierwszej mapie",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-21 13:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T20:50:39Z"
+  "updated": "2026-12-04T21:23:49Z"
 }
