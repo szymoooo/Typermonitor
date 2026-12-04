@@ -10961,14 +10961,25 @@
         "excluded": 0,
         "hit_rate": 70.3,
         "lost": 11,
-        "pending": 0,
+        "pending": 1,
         "profit": 4.65,
-        "total": 38,
+        "total": 39,
         "void": 1,
         "won": 26,
         "yield": 12.6
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Siatkówka",
+          "event": "Valepa Sastamala - Kyky-Betset",
+          "id": "514417",
+          "odds": "1.50",
+          "pick": "Handicap setowy: Valepa (-1.5) + Handicap punktowy: Valepa (-8.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 19:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Siatkówka",
@@ -12288,5 +12299,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T12:40:39Z"
+  "updated": "2026-12-04T13:10:42Z"
 }
