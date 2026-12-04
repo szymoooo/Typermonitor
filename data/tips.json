@@ -11418,14 +11418,25 @@
         "excluded": 0,
         "hit_rate": 62.5,
         "lost": 185,
-        "pending": 1,
+        "pending": 2,
         "profit": 20.76,
-        "total": 498,
+        "total": 499,
         "void": 4,
         "won": 308,
         "yield": 4.2
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Urugwaj 1. Liga: Atletico Goes vs Hebraica Y Macabi",
+          "id": "514484",
+          "odds": "2.22",
+          "pick": "Zwycięzca (z dogrywką): Hebraica Y Macabi",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 23:15"
+        },
         {
           "bookmaker": "AdmiralBet",
           "discipline": "Koszykówka",
@@ -12294,21 +12305,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-07-29 02:15"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Koszykówka",
-          "event": "Urugwaj, Liga de Ascenso: Lagomar vs CA Marne",
-          "id": "486939",
-          "odds": "1.63",
-          "pick": "Zwycięzca (z dogrywką): Lagomar",
-          "result": 1,
-          "settled": true,
-          "when": "2026-07-29 02:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T17:01:15Z"
+  "updated": "2026-12-04T17:31:12Z"
 }
