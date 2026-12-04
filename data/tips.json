@@ -10961,14 +10961,25 @@
         "excluded": 0,
         "hit_rate": 70.3,
         "lost": 11,
-        "pending": 1,
+        "pending": 2,
         "profit": 4.65,
-        "total": 39,
+        "total": 40,
         "void": 1,
         "won": 26,
         "yield": 12.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Siatkówka",
+          "event": "Kędzierzyn-Koźle - Projekt Warszawa",
+          "id": "514434",
+          "odds": "1.69",
+          "pick": "Projekt Warszawa (Superprzewaga)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 15:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Siatkówka",
@@ -12299,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T13:10:42Z"
+  "updated": "2026-12-04T14:40:41Z"
 }
