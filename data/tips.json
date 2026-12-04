@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 65.1,
         "lost": 38,
-        "pending": 1,
+        "pending": 2,
         "profit": 3.54,
-        "total": 111,
+        "total": 112,
         "void": 1,
         "won": 71,
         "yield": 3.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Zhlobin vs Neman Grodno",
+          "id": "514374",
+          "odds": "1.72",
+          "pick": "Win Zhlobin (60min)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-04 17:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2024-04-24 18:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka ręczna",
-          "event": "Pfadi Winterthur vs Kadetten",
-          "id": "283940",
-          "odds": "1.85",
-          "pick": "Pfadi Winterthur over 27.5",
-          "result": 1,
-          "settled": true,
-          "when": "2024-04-24 18:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12288,5 +12288,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T09:30:58Z"
+  "updated": "2026-12-04T10:01:17Z"
 }
