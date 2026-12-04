@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.9,
-        "lost": 172,
-        "pending": 2,
-        "profit": 21.94,
+        "hit_rate": 63.7,
+        "lost": 173,
+        "pending": 1,
+        "profit": 20.94,
         "total": 480,
         "void": 2,
         "won": 304,
-        "yield": 4.6
+        "yield": 4.4
       },
       "tips": [
         {
@@ -376,8 +376,8 @@
           "id": "514394",
           "odds": "1.55",
           "pick": "Pardubice over 13,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-04 17:00"
         },
         {
@@ -5741,14 +5741,14 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 57.3,
+        "hit_rate": 57.7,
         "lost": 41,
-        "pending": 2,
-        "profit": 1.95,
+        "pending": 1,
+        "profit": 2.53,
         "total": 100,
         "void": 2,
-        "won": 55,
-        "yield": 2.0
+        "won": 56,
+        "yield": 2.6
       },
       "tips": [
         {
@@ -5758,8 +5758,8 @@
           "id": "514354",
           "odds": "1.58",
           "pick": "Dokładny wynik: 3:0",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 17:30"
         },
         {
@@ -9308,14 +9308,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.3,
-        "lost": 23,
-        "pending": 3,
-        "profit": -0.71,
+        "hit_rate": 61.3,
+        "lost": 24,
+        "pending": 2,
+        "profit": -1.71,
         "total": 67,
         "void": 3,
         "won": 38,
-        "yield": -1.2
+        "yield": -2.8
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "513755",
           "odds": "1.75",
           "pick": "Powyżej 24.5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-04 17:00"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T18:10:41Z"
+  "updated": "2026-12-04T18:20:36Z"
 }
