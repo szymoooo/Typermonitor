@@ -11440,14 +11440,25 @@
         "excluded": 0,
         "hit_rate": 62.6,
         "lost": 185,
-        "pending": 2,
+        "pending": 3,
         "profit": 21.98,
-        "total": 500,
+        "total": 501,
         "void": 4,
         "won": 309,
         "yield": 4.4
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Polska BLK: Artego Bydgoszcz vs Zagłębie Sosnowiec",
+          "id": "514790",
+          "odds": "1.60",
+          "pick": "Zwycięzca (z dogrywką): Zagłębie Sosnowiec",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 18:00"
+        },
         {
           "bookmaker": "AdmiralBet",
           "discipline": "Koszykówka",
@@ -12316,21 +12327,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-07-30 09:00"
-        },
-        {
-          "bookmaker": "LVBET",
-          "discipline": "Siatkówka",
-          "event": "Igrzyska Ameryki Środkowej i Karaibów: Portoryko vs Meksyk",
-          "id": "487123",
-          "odds": "1.52",
-          "pick": "Zwycięzca meczu: Portoryko",
-          "result": 1,
-          "settled": true,
-          "when": "2026-07-30 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T15:10:41Z"
+  "updated": "2026-12-05T16:10:35Z"
 }
