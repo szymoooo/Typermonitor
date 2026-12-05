@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 759,
-        "pending": 0,
+        "pending": 1,
         "profit": -30.62,
-        "total": 1921,
+        "total": 1922,
         "void": 9,
         "won": 1153,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Owen Sound Attack - Niagara Icedogs",
+          "id": "514845",
+          "odds": "1.54",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-27 19:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Flamengo - Atletico MG",
-          "id": "505182",
-          "odds": "1.55",
-          "pick": "over 8,5 rr w meczu + over 3,5 rr 2 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-27 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12343,5 +12343,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T19:50:36Z"
+  "updated": "2026-12-05T20:30:55Z"
 }
