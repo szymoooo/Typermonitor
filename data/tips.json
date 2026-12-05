@@ -10961,14 +10961,25 @@
         "excluded": 0,
         "hit_rate": 71.1,
         "lost": 11,
-        "pending": 1,
+        "pending": 2,
         "profit": 5.15,
-        "total": 40,
+        "total": 41,
         "void": 1,
         "won": 27,
         "yield": 13.6
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "UNI Opole [K] - Stal Mielec [K]",
+          "id": "514716",
+          "odds": "1.50",
+          "pick": "Handicap punktowy: Opole -5,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 18:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Siatkówka",
@@ -12310,5 +12321,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T11:40:37Z"
+  "updated": "2026-12-05T12:10:46Z"
 }
