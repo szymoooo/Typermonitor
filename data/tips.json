@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 759,
-        "pending": 1,
-        "profit": -31.32,
+        "pending": 0,
+        "profit": -30.62,
         "total": 1921,
         "void": 9,
-        "won": 1152,
+        "won": 1153,
         "yield": -1.6
       },
       "tips": [
@@ -2170,8 +2170,8 @@
           "id": "514537",
           "odds": "1.70",
           "pick": "over 9,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-05 09:40"
         },
         {
@@ -3949,12 +3949,12 @@
         "excluded": 0,
         "hit_rate": 67.2,
         "lost": 267,
-        "pending": 2,
-        "profit": 54.89,
+        "pending": 0,
+        "profit": 55.99,
         "total": 843,
         "void": 28,
-        "won": 546,
-        "yield": 6.8
+        "won": 548,
+        "yield": 6.9
       },
       "tips": [
         {
@@ -3964,8 +3964,8 @@
           "id": "514547",
           "odds": "1.60",
           "pick": "Syph0 powyżej 13.5 eliminacji na drugiej mapie",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-05 07:00"
         },
         {
@@ -3975,8 +3975,8 @@
           "id": "514544",
           "odds": "1.50",
           "pick": "Xelex więcej eliminacji na drugiej mapie niż nafany",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-05 09:30"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T09:50:41Z"
+  "updated": "2026-12-05T10:01:05Z"
 }
