@@ -2155,12 +2155,12 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 759,
-        "pending": 2,
-        "profit": -32.23,
+        "pending": 1,
+        "profit": -31.32,
         "total": 1921,
         "void": 9,
-        "won": 1151,
-        "yield": -1.7
+        "won": 1152,
+        "yield": -1.6
       },
       "tips": [
         {
@@ -2181,8 +2181,8 @@
           "id": "514412",
           "odds": "1.91",
           "pick": "Bet architekt over 1,5 goli 1 tercja / over 5,5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-05 01:05"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T09:20:36Z"
+  "updated": "2026-12-05T09:50:41Z"
 }
