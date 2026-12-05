@@ -3052,14 +3052,36 @@
         "excluded": 0,
         "hit_rate": 64.9,
         "lost": 39,
-        "pending": 2,
+        "pending": 4,
         "profit": 3.2,
-        "total": 114,
+        "total": 116,
         "void": 1,
         "won": 72,
         "yield": 2.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Lazio vs Atalanta",
+          "id": "514872",
+          "odds": "1.55",
+          "pick": "Over 1.5 gola + over 7.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 15:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Ceuta vs Albacete",
+          "id": "514869",
+          "odds": "1.60",
+          "pick": "Over 1.5 gola + over 7.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 18:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3917,28 +3939,6 @@
           "result": -1,
           "settled": true,
           "when": "2024-04-28 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Siatkówka",
-          "event": "Guaguas vs Rio Duero Soria",
-          "id": "284453",
-          "odds": "1.65",
-          "pick": "Rio Duero Soria wygra seta - TAK",
-          "result": -1,
-          "settled": true,
-          "when": "2024-04-27 19:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Whai vs Taranaki Airs",
-          "id": "284245",
-          "odds": "1.62",
-          "pick": "Over 157.5 z dogrywka",
-          "result": 1,
-          "settled": true,
-          "when": "2024-04-26 09:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12343,5 +12343,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T20:30:55Z"
+  "updated": "2026-12-05T22:30:56Z"
 }
