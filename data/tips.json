@@ -10959,14 +10959,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 70.3,
+        "hit_rate": 71.1,
         "lost": 11,
-        "pending": 2,
-        "profit": 4.65,
+        "pending": 1,
+        "profit": 5.15,
         "total": 40,
         "void": 1,
-        "won": 26,
-        "yield": 12.6
+        "won": 27,
+        "yield": 13.6
       },
       "tips": [
         {
@@ -10987,8 +10987,8 @@
           "id": "514417",
           "odds": "1.50",
           "pick": "Handicap setowy: Valepa (-1.5) + Handicap punktowy: Valepa (-8.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 19:00"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-04T21:40:37Z"
+  "updated": "2026-12-05T09:01:15Z"
 }
