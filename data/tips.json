@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 265,
-        "pending": 1,
+        "pending": 2,
         "profit": 13.7,
-        "total": 693,
+        "total": 694,
         "void": 12,
         "won": 415,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "NY Rangers vs Colorado Avalanche",
+          "id": "514875",
+          "odds": "1.85",
+          "pick": "Cale Makar ilość strzałów+3,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-09 04:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Winnipeg Jets vs Colorado Avalanche",
-          "id": "501087",
-          "odds": "1.55",
-          "pick": "Dylan Samberg ilość zablokowanych strzałów +1,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-08 01:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12343,5 +12343,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T22:30:56Z"
+  "updated": "2026-12-05T22:50:37Z"
 }
