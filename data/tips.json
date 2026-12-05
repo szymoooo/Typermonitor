@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 265,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.7,
-        "total": 692,
+        "total": 693,
         "void": 12,
         "won": 415,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Calgary Flames vs Washington Capitals",
+          "id": "514838",
+          "odds": "1.65",
+          "pick": "Adam Klapka ilość hits +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 21:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-08 01:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Chicago Blackhawks vs St.Louis Blues",
-          "id": "500974",
-          "odds": "1.83",
-          "pick": "Spencer Knight ilość obronionych strzałów +20,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-07 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12343,5 +12343,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T18:20:39Z"
+  "updated": "2026-12-05T19:50:36Z"
 }
