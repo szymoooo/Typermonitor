@@ -5743,14 +5743,25 @@
         "excluded": 0,
         "hit_rate": 57.7,
         "lost": 41,
-        "pending": 1,
+        "pending": 2,
         "profit": 2.53,
-        "total": 100,
+        "total": 101,
         "void": 2,
         "won": 56,
         "yield": 2.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Sporty walki",
+          "event": "David Benavidez-Michał Cieślak",
+          "id": "514708",
+          "odds": "1.70",
+          "pick": "Powyżej 6,5 rund.",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 05:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Siatkówka",
@@ -6619,17 +6630,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-06-15 14:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Sporty walki",
-          "event": "Usman-Buckley",
-          "id": "373397",
-          "odds": "1.77",
-          "pick": "Powyżej 3.5 rundy",
-          "result": 1,
-          "settled": true,
-          "when": "2025-06-15 06:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T10:10:41Z"
+  "updated": "2026-12-05T11:40:37Z"
 }
