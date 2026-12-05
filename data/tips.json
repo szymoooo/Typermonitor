@@ -7537,14 +7537,25 @@
         "excluded": 0,
         "hit_rate": 65.0,
         "lost": 14,
-        "pending": 1,
+        "pending": 2,
         "profit": 13.66,
-        "total": 41,
+        "total": 42,
         "void": 0,
         "won": 26,
         "yield": 34.2
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "Polonia 1912 Leszno - LKS Lodz",
+          "id": "514821",
+          "odds": "1.85",
+          "pick": "Leszno -5,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 20:00"
+        },
         {
           "bookmaker": "Betfan",
           "discipline": "Koszykówka",
@@ -12332,5 +12343,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T18:01:06Z"
+  "updated": "2026-12-05T18:20:39Z"
 }
