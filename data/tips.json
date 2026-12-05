@@ -7537,14 +7537,25 @@
         "excluded": 0,
         "hit_rate": 65.0,
         "lost": 14,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.66,
-        "total": 40,
+        "total": 41,
         "void": 0,
         "won": 26,
         "yield": 34.2
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "Arka Gdynia - Dziki Warszawa",
+          "id": "514774",
+          "odds": "1.98",
+          "pick": "Dziki Warszawa -3.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 17:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Koszykówka",
@@ -12321,5 +12332,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T12:10:46Z"
+  "updated": "2026-12-05T15:10:41Z"
 }
