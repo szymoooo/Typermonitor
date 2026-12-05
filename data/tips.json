@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.7,
+        "hit_rate": 63.8,
         "lost": 173,
-        "pending": 1,
-        "profit": 20.94,
+        "pending": 0,
+        "profit": 21.57,
         "total": 480,
         "void": 2,
-        "won": 304,
-        "yield": 4.4
+        "won": 305,
+        "yield": 4.5
       },
       "tips": [
         {
@@ -387,8 +387,8 @@
           "id": "514388",
           "odds": "1.63",
           "pick": "Over 22,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 20:45"
         },
         {
@@ -4844,14 +4844,14 @@
       "name": "Typer Adrian Rzepka",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.4,
+        "hit_rate": 61.7,
         "lost": 44,
-        "pending": 2,
-        "profit": 5.94,
+        "pending": 1,
+        "profit": 6.72,
         "total": 118,
         "void": 2,
-        "won": 70,
-        "yield": 5.2
+        "won": 71,
+        "yield": 5.8
       },
       "tips": [
         {
@@ -4861,8 +4861,8 @@
           "id": "514474",
           "odds": "1.78",
           "pick": "Over 8.5 rzutów rożnych w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 20:45"
         },
         {
@@ -11416,14 +11416,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
+        "hit_rate": 62.6,
         "lost": 185,
-        "pending": 3,
-        "profit": 20.76,
+        "pending": 2,
+        "profit": 21.98,
         "total": 500,
         "void": 4,
-        "won": 308,
-        "yield": 4.2
+        "won": 309,
+        "yield": 4.4
       },
       "tips": [
         {
@@ -11444,8 +11444,8 @@
           "id": "514484",
           "odds": "2.22",
           "pick": "Zwycięzca (z dogrywką): Hebraica Y Macabi",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-04 23:15"
         },
         {
@@ -12310,5 +12310,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T09:01:15Z"
+  "updated": "2026-12-05T09:20:36Z"
 }
