@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 64.9,
         "lost": 39,
-        "pending": 0,
+        "pending": 1,
         "profit": 3.2,
-        "total": 112,
+        "total": 113,
         "void": 1,
         "won": 72,
         "yield": 2.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Brentford vs Manchester City",
+          "id": "514815",
+          "odds": "1.50",
+          "pick": "Over 1.5 gola + over 7.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-05 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2024-04-25 12:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Gilboa Galil vs Maccabi Rishon",
-          "id": "283984",
-          "odds": "1.60",
-          "pick": "Over 158.5 z dogrywka",
-          "result": 1,
-          "settled": true,
-          "when": "2024-04-24 18:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12332,5 +12332,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-05T16:10:35Z"
+  "updated": "2026-12-05T17:50:37Z"
 }
