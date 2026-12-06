@@ -7535,14 +7535,14 @@
       "name": "Typer Czoker Basket",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.0,
-        "lost": 14,
-        "pending": 3,
-        "profit": 13.66,
+        "hit_rate": 63.4,
+        "lost": 15,
+        "pending": 2,
+        "profit": 12.66,
         "total": 43,
         "void": 0,
         "won": 26,
-        "yield": 34.2
+        "yield": 30.9
       },
       "tips": [
         {
@@ -7574,8 +7574,8 @@
           "id": "514774",
           "odds": "1.98",
           "pick": "Dziki Warszawa -3.5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-05 17:30"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T17:20:34Z"
+  "updated": "2026-12-06T17:35:20Z"
 }
