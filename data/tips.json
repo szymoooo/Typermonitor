@@ -11471,14 +11471,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.3,
+        "hit_rate": 62.4,
         "lost": 187,
-        "pending": 1,
-        "profit": 19.98,
+        "pending": 0,
+        "profit": 20.77,
         "total": 501,
         "void": 4,
-        "won": 309,
-        "yield": 4.0
+        "won": 310,
+        "yield": 4.2
       },
       "tips": [
         {
@@ -11499,8 +11499,8 @@
           "id": "514496",
           "odds": "1.79",
           "pick": "Zwycięzca (włącznie z dogrywką): APU Udine",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-06 19:00"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T19:31:01Z"
+  "updated": "2026-12-06T20:20:38Z"
 }
