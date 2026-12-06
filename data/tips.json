@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
-        "lost": 265,
-        "pending": 3,
-        "profit": 13.7,
+        "hit_rate": 61.1,
+        "lost": 266,
+        "pending": 0,
+        "profit": 14.2,
         "total": 695,
         "void": 12,
-        "won": 415,
-        "yield": 2.0
+        "won": 417,
+        "yield": 2.1
       },
       "tips": [
         {
@@ -1273,8 +1273,8 @@
           "id": "515014",
           "odds": "1.58",
           "pick": "Zagłębie 1X + 2,5 bramki w meczu",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-06 17:00"
         },
         {
@@ -1284,8 +1284,8 @@
           "id": "514875",
           "odds": "1.85",
           "pick": "Cale Makar ilość strzałów+3,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-06 01:00"
         },
         {
@@ -1295,8 +1295,8 @@
           "id": "514838",
           "odds": "1.65",
           "pick": "Adam Klapka ilość hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-05 21:30"
         },
         {
@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 759,
-        "pending": 2,
-        "profit": -30.62,
+        "pending": 1,
+        "profit": -30.08,
         "total": 1923,
         "void": 9,
-        "won": 1153,
+        "won": 1154,
         "yield": -1.6
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "514845",
           "odds": "1.54",
           "pick": "over 1,5 goli 1 tercja",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-06 01:00"
         },
         {
@@ -11003,14 +11003,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 69.2,
+        "hit_rate": 70.0,
         "lost": 12,
-        "pending": 1,
-        "profit": 4.15,
+        "pending": 0,
+        "profit": 4.84,
         "total": 41,
         "void": 1,
-        "won": 27,
-        "yield": 10.6
+        "won": 28,
+        "yield": 12.1
       },
       "tips": [
         {
@@ -11031,8 +11031,8 @@
           "id": "514434",
           "odds": "1.69",
           "pick": "Projekt Warszawa (Superprzewaga)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-06 15:00"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T18:01:00Z"
+  "updated": "2026-12-06T18:10:35Z"
 }
