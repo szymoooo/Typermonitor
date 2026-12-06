@@ -10097,14 +10097,36 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 230,
-        "pending": 0,
+        "pending": 2,
         "profit": 111.43,
-        "total": 737,
+        "total": 739,
         "void": 8,
         "won": 499,
         "yield": 15.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Ajax Amsterdam - Utrecht",
+          "id": "514950",
+          "odds": "1.82",
+          "pick": "Utrecht liczba fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 14:30"
+        },
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Tottenham - Arsenal",
+          "id": "514949",
+          "odds": "1.50",
+          "pick": "Tottenham liczba fauli +14,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 17:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -10962,28 +10984,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-03-12 21:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Getafe - Betis",
-          "id": "453431",
-          "odds": "1.70",
-          "pick": "Getafe liczba fauli +13,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-08 16:15"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Piłka nożna",
-          "event": "Club Brugge - Anderlecht",
-          "id": "453419",
-          "odds": "1.63",
-          "pick": "Liczba fauli Anderlecht +11,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-08 13:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12354,5 +12354,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T10:01:05Z"
+  "updated": "2026-12-06T11:50:37Z"
 }
