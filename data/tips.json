@@ -11471,14 +11471,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.4,
-        "lost": 186,
-        "pending": 2,
-        "profit": 20.98,
+        "hit_rate": 62.3,
+        "lost": 187,
+        "pending": 1,
+        "profit": 19.98,
         "total": 501,
         "void": 4,
         "won": 309,
-        "yield": 4.2
+        "yield": 4.0
       },
       "tips": [
         {
@@ -11521,8 +11521,8 @@
           "id": "514298",
           "odds": "1.85",
           "pick": "Zwycięzca (włącznie z dogrywką): Benedetto XIV Cento",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-06 18:00"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T19:01:06Z"
+  "updated": "2026-12-06T19:20:39Z"
 }
