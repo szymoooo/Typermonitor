@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 65.2,
         "lost": 40,
-        "pending": 0,
+        "pending": 1,
         "profit": 4.25,
-        "total": 116,
+        "total": 117,
         "void": 1,
         "won": 75,
         "yield": 3.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Al Wasl vs Al Ittihad",
+          "id": "515084",
+          "odds": "1.50",
+          "pick": "Over 0.5 gola + over 8.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-07 17:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2024-04-29 21:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Marsylia vs Lens",
-          "id": "284818",
-          "odds": "1.62",
-          "pick": "Obydwie drużyny powyżej 10.5 fauli w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2024-04-28 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T20:20:38Z"
+  "updated": "2026-12-06T20:30:50Z"
 }
