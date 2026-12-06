@@ -7537,14 +7537,25 @@
         "excluded": 0,
         "hit_rate": 65.0,
         "lost": 14,
-        "pending": 2,
+        "pending": 3,
         "profit": 13.66,
-        "total": 42,
+        "total": 43,
         "void": 0,
         "won": 26,
         "yield": 34.2
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "Trefl Sopot - Zielona Gora",
+          "id": "515019",
+          "odds": "1.85",
+          "pick": "Zieona -12,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-06 17:30"
+        },
         {
           "bookmaker": "Betfan",
           "discipline": "Koszykówka",
@@ -12354,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T15:30:53Z"
+  "updated": "2026-12-06T16:01:03Z"
 }
