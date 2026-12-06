@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
-        "lost": 24,
-        "pending": 1,
-        "profit": -0.6,
+        "hit_rate": 61.5,
+        "lost": 25,
+        "pending": 0,
+        "profit": -1.6,
         "total": 68,
         "void": 3,
         "won": 40,
-        "yield": -0.9
+        "yield": -2.5
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "514880",
           "odds": "1.78",
           "pick": "Noni Madueke powyżej 1.5 fauli na zawodniku",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-06 17:30"
         },
         {
@@ -10108,12 +10108,12 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 231,
-        "pending": 1,
-        "profit": 110.43,
+        "pending": 0,
+        "profit": 110.93,
         "total": 739,
         "void": 8,
-        "won": 499,
-        "yield": 15.1
+        "won": 500,
+        "yield": 15.2
       },
       "tips": [
         {
@@ -10134,8 +10134,8 @@
           "id": "514949",
           "odds": "1.50",
           "pick": "Tottenham liczba fauli +14,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-06 17:30"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T18:50:40Z"
+  "updated": "2026-12-06T19:01:06Z"
 }
