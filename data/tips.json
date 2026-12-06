@@ -11003,14 +11003,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 71.1,
-        "lost": 11,
-        "pending": 2,
-        "profit": 5.15,
+        "hit_rate": 69.2,
+        "lost": 12,
+        "pending": 1,
+        "profit": 4.15,
         "total": 41,
         "void": 1,
         "won": 27,
-        "yield": 13.6
+        "yield": 10.6
       },
       "tips": [
         {
@@ -11020,8 +11020,8 @@
           "id": "514716",
           "odds": "1.50",
           "pick": "Handicap punktowy: Opole -5,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-05 18:00"
         },
         {
@@ -11471,14 +11471,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.6,
-        "lost": 185,
-        "pending": 3,
-        "profit": 21.98,
+        "hit_rate": 62.4,
+        "lost": 186,
+        "pending": 2,
+        "profit": 20.98,
         "total": 501,
         "void": 4,
         "won": 309,
-        "yield": 4.4
+        "yield": 4.2
       },
       "tips": [
         {
@@ -11488,8 +11488,8 @@
           "id": "514790",
           "odds": "1.60",
           "pick": "Zwycięzca (z dogrywką): Zagłębie Sosnowiec",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-05 18:00"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T17:35:20Z"
+  "updated": "2026-12-06T17:40:40Z"
 }
