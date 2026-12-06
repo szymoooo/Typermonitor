@@ -5741,14 +5741,14 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 58.2,
-        "lost": 41,
-        "pending": 1,
-        "profit": 3.07,
+        "hit_rate": 57.6,
+        "lost": 42,
+        "pending": 0,
+        "profit": 2.07,
         "total": 101,
         "void": 2,
         "won": 57,
-        "yield": 3.1
+        "yield": 2.1
       },
       "tips": [
         {
@@ -5758,8 +5758,8 @@
           "id": "514708",
           "odds": "1.70",
           "pick": "Powyżej 6,5 rund.",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-06 05:00"
         },
         {
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T18:10:35Z"
+  "updated": "2026-12-06T18:20:46Z"
 }
