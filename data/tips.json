@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 759,
-        "pending": 1,
+        "pending": 2,
         "profit": -29.58,
-        "total": 1924,
+        "total": 1925,
         "void": 9,
         "won": 1155,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Oshawa - Erie",
+          "id": "515094",
+          "odds": "1.54",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-07 00:05"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Koszykówka",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-29 01:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Monza - Napoli",
-          "id": "505440",
-          "odds": "1.50",
-          "pick": "over 6,5 rr w meczu + over 0,5 gola 2 połowa",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-28 20:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-06T20:30:50Z"
+  "updated": "2026-12-06T22:10:47Z"
 }
