@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 266,
-        "pending": 0,
+        "pending": 1,
         "profit": 14.2,
-        "total": 695,
+        "total": 696,
         "void": 12,
         "won": 417,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "NY Rangers vs NJ Devils",
+          "id": "515258",
+          "odds": "1.68",
+          "pick": "Will Cuylle ilość Hits +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 01:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-10 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "St.Louis Blues vs San Jose Sharks",
-          "id": "501265",
-          "odds": "1.60",
-          "pick": "Kiefer Sherwood ilość Hits +3,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-09 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.2,
+        "hit_rate": 65.5,
         "lost": 40,
-        "pending": 3,
-        "profit": 4.25,
+        "pending": 2,
+        "profit": 4.75,
         "total": 119,
         "void": 1,
-        "won": 75,
-        "yield": 3.7
+        "won": 76,
+        "yield": 4.1
       },
       "tips": [
         {
@@ -3089,8 +3089,8 @@
           "id": "515084",
           "odds": "1.50",
           "pick": "Over 0.5 gola + over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-07 17:00"
         },
         {
@@ -12376,5 +12376,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T20:01:05Z"
+  "updated": "2026-12-07T20:10:52Z"
 }
