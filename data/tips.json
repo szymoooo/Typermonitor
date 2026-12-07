@@ -11473,14 +11473,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 187,
-        "pending": 1,
+        "pending": 2,
         "profit": 20.77,
-        "total": 502,
+        "total": 503,
         "void": 4,
         "won": 310,
         "yield": 4.2
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Koszykówka",
+          "event": "Urugwaj LUB: Defensor Sporting vs Aguada",
+          "id": "515234",
+          "odds": "1.59",
+          "pick": "Zwycięzca (włącznie z dogrywką): Aguada",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-07 23:15"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -12349,21 +12360,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-07-31 18:30"
-        },
-        {
-          "bookmaker": "Betfan",
-          "discipline": "Piłka nożna",
-          "event": "3. Liga, Grupa III: Stal Brzeg vs LKS Goczałkowice",
-          "id": "487433",
-          "odds": "1.63",
-          "pick": "Zakład bez remisu (remis=zwrot): LKS Goczałkowice",
-          "result": 0,
-          "settled": true,
-          "when": "2026-07-31 18:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T15:40:43Z"
+  "updated": "2026-12-07T18:10:41Z"
 }
