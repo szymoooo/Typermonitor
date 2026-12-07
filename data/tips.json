@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 65.2,
         "lost": 40,
-        "pending": 2,
+        "pending": 3,
         "profit": 4.25,
-        "total": 118,
+        "total": 119,
         "void": 1,
         "won": 75,
         "yield": 3.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Stevenage vs Gillingham",
+          "id": "515247",
+          "odds": "1.57",
+          "pick": "Over 8.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 20:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2024-05-01 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Ferrol vs Mirandes",
-          "id": "284982",
-          "odds": "1.70",
-          "pick": "Betbuilder w opisie",
-          "result": -1,
-          "settled": true,
-          "when": "2024-04-29 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12365,5 +12365,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T19:01:10Z"
+  "updated": "2026-12-07T19:10:38Z"
 }
