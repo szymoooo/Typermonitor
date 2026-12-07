@@ -11473,14 +11473,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 187,
-        "pending": 2,
+        "pending": 3,
         "profit": 20.77,
-        "total": 503,
+        "total": 504,
         "void": 4,
         "won": 310,
         "yield": 4.2
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Polska PLK:  Anwil Włocławek vs MKS Dąbrowa Górnicza",
+          "id": "515240",
+          "odds": "1.62",
+          "pick": "Zwycięzca (włącznie z dogrywką): Anwil Włocławek",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-07 20:15"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Koszykówka",
@@ -12349,21 +12360,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-03 02:00"
-        },
-        {
-          "bookmaker": "LVBET",
-          "discipline": "Koszykówka",
-          "event": "Międzynarodowe mecze towarzyskie - Kobiety: Litwa vs Polska",
-          "id": "487463",
-          "odds": "2.10",
-          "pick": "Zwycięzca (włącznie z dogrywką): Polska",
-          "result": -1,
-          "settled": true,
-          "when": "2026-07-31 18:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T18:10:41Z"
+  "updated": "2026-12-07T18:40:41Z"
 }
