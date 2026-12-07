@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 759,
-        "pending": 1,
-        "profit": -29.04,
+        "pending": 0,
+        "profit": -28.54,
         "total": 1925,
         "void": 9,
-        "won": 1156,
+        "won": 1157,
         "yield": -1.5
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "515057",
           "odds": "1.50",
           "pick": "over 215,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-07 00:00"
         },
         {
@@ -12376,5 +12376,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T19:50:38Z"
+  "updated": "2026-12-07T20:01:05Z"
 }
