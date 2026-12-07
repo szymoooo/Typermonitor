@@ -11005,14 +11005,25 @@
         "excluded": 0,
         "hit_rate": 70.0,
         "lost": 12,
-        "pending": 0,
+        "pending": 1,
         "profit": 4.84,
-        "total": 41,
+        "total": 42,
         "void": 1,
         "won": 28,
         "yield": 12.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Siatkówka",
+          "event": "Lube Civitanova - Trentino",
+          "id": "515250",
+          "odds": "1.62",
+          "pick": "Lube Civitanova (Superprzewaga)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 20:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12365,5 +12376,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T19:10:38Z"
+  "updated": "2026-12-07T19:33:28Z"
 }
