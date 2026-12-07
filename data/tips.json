@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 759,
-        "pending": 0,
+        "pending": 1,
         "profit": -28.54,
-        "total": 1925,
+        "total": 1926,
         "void": 9,
         "won": 1157,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Piłka nożna",
+          "event": "Villarreal- Sabah",
+          "id": "515272",
+          "odds": "1.50",
+          "pick": "over 8,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 18:45"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-29 18:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Bahia - Sao Paulo",
-          "id": "505545",
-          "odds": "1.58",
-          "pick": "over 4,5 rr  1 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-29 01:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12398,5 +12398,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T21:10:46Z"
+  "updated": "2026-12-07T21:20:38Z"
 }
