@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 61.5,
         "lost": 25,
-        "pending": 0,
+        "pending": 1,
         "profit": -1.6,
-        "total": 68,
+        "total": 69,
         "void": 3,
         "won": 40,
         "yield": -2.5
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Villarreal - Sabah Baku",
+          "id": "515260",
+          "odds": "1.50",
+          "pick": "Villarreal 1. połowa powyżej 2.5 rzutów rożnych + powyżej 0.5 gola w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 18:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12376,5 +12387,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T20:10:52Z"
+  "updated": "2026-12-07T20:20:44Z"
 }
