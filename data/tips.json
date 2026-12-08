@@ -11528,14 +11528,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 188,
-        "pending": 0,
+        "pending": 1,
         "profit": 21.37,
-        "total": 504,
+        "total": 505,
         "void": 4,
         "won": 312,
         "yield": 4.3
       },
       "tips": [
+        {
+          "bookmaker": "AdmiralBet",
+          "discipline": "Koszykówka",
+          "event": "Francja 2. Liga: Caen Basket Calvados vs Hermine Nantes Basket",
+          "id": "515503",
+          "odds": "1.94",
+          "pick": "Zwycięzca (włącznie z dogrywką): Caen Basket Calvados",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 20:00"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -12404,21 +12415,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-08 01:15"
-        },
-        {
-          "bookmaker": "Betfan",
-          "discipline": "Koszykówka",
-          "event": "Portoryko, BSN: Aguada Santeros vs Leones De Ponce",
-          "id": "487835",
-          "odds": "1.62",
-          "pick": "Zwycięzca meczu (z dogrywką): Aguada Santeros",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-03 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T17:20:38Z"
+  "updated": "2026-12-08T18:20:47Z"
 }
