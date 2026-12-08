@@ -11528,14 +11528,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 188,
-        "pending": 1,
+        "pending": 2,
         "profit": 21.37,
-        "total": 505,
+        "total": 506,
         "void": 4,
         "won": 312,
         "yield": 4.3
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Urugwaj 1. Liga: Bigua vs Atletico Goes",
+          "id": "515526",
+          "odds": "1.70",
+          "pick": "Zwycięzca (z dogrywką): Bigua",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 01:30"
+        },
         {
           "bookmaker": "AdmiralBet",
           "discipline": "Koszykówka",
@@ -12404,21 +12415,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-08 02:15"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Urugwaj, Liga de Ascenso: Urupan de Pando vs Lagomar CC",
-          "id": "488763",
-          "odds": "1.61",
-          "pick": "Zwycięzca (z dogrywką): Urupan de Pando",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-08 01:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T18:20:47Z"
+  "updated": "2026-12-08T20:01:12Z"
 }
