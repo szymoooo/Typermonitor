@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.1,
-        "lost": 266,
-        "pending": 2,
-        "profit": 14.2,
+        "hit_rate": 61.0,
+        "lost": 267,
+        "pending": 0,
+        "profit": 13.88,
         "total": 697,
         "void": 12,
-        "won": 417,
-        "yield": 2.1
+        "won": 418,
+        "yield": 2.0
       },
       "tips": [
         {
@@ -1273,8 +1273,8 @@
           "id": "515270",
           "odds": "2.20",
           "pick": "Paul Cotter ilość hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-08 03:00"
         },
         {
@@ -1284,8 +1284,8 @@
           "id": "515258",
           "odds": "1.68",
           "pick": "Will Cuylle ilość Hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 01:00"
         },
         {
@@ -5741,14 +5741,14 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 57.6,
+        "hit_rate": 58.0,
         "lost": 42,
-        "pending": 1,
-        "profit": 2.07,
+        "pending": 0,
+        "profit": 2.78,
         "total": 102,
         "void": 2,
-        "won": 57,
-        "yield": 2.1
+        "won": 58,
+        "yield": 2.8
       },
       "tips": [
         {
@@ -5758,8 +5758,8 @@
           "id": "515306",
           "odds": "1.71",
           "pick": "Kepco wygra.",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 11:00"
         },
         {
@@ -11526,14 +11526,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.3,
+        "hit_rate": 62.4,
         "lost": 188,
-        "pending": 1,
-        "profit": 20.39,
+        "pending": 0,
+        "profit": 21.37,
         "total": 504,
         "void": 4,
-        "won": 311,
-        "yield": 4.1
+        "won": 312,
+        "yield": 4.3
       },
       "tips": [
         {
@@ -11565,8 +11565,8 @@
           "id": "515178",
           "odds": "1.98",
           "pick": "Zwycięzca (z dogrywką): AD Atenas Cordoba",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 01:00"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T16:30:57Z"
+  "updated": "2026-12-08T16:40:41Z"
 }
