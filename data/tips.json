@@ -2154,12 +2154,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.4,
-        "lost": 759,
-        "pending": 2,
-        "profit": -28.54,
+        "lost": 760,
+        "pending": 0,
+        "profit": -29.04,
         "total": 1927,
         "void": 9,
-        "won": 1157,
+        "won": 1158,
         "yield": -1.5
       },
       "tips": [
@@ -2170,8 +2170,8 @@
           "id": "515396",
           "odds": "1.51",
           "pick": "over 187,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-08 17:00"
         },
         {
@@ -2181,8 +2181,8 @@
           "id": "515272",
           "odds": "1.50",
           "pick": "over 8,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 18:45"
         },
         {
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.5,
+        "hit_rate": 65.8,
         "lost": 40,
-        "pending": 2,
-        "profit": 4.75,
+        "pending": 1,
+        "profit": 5.26,
         "total": 119,
         "void": 1,
-        "won": 76,
-        "yield": 4.1
+        "won": 77,
+        "yield": 4.5
       },
       "tips": [
         {
@@ -3078,8 +3078,8 @@
           "id": "515245",
           "odds": "1.51",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 18:45"
         },
         {
@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.5,
+        "hit_rate": 62.1,
         "lost": 25,
-        "pending": 2,
-        "profit": -1.6,
+        "pending": 1,
+        "profit": -1.1,
         "total": 70,
         "void": 3,
-        "won": 40,
-        "yield": -2.5
+        "won": 41,
+        "yield": -1.7
       },
       "tips": [
         {
@@ -9369,8 +9369,8 @@
           "id": "515260",
           "odds": "1.50",
           "pick": "Villarreal 1. połowa powyżej 2.5 rzutów rożnych + powyżej 0.5 gola w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 18:45"
         },
         {
@@ -11025,14 +11025,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 70.0,
-        "lost": 12,
-        "pending": 3,
-        "profit": 4.84,
+        "hit_rate": 68.3,
+        "lost": 13,
+        "pending": 2,
+        "profit": 3.84,
         "total": 44,
         "void": 1,
         "won": 28,
-        "yield": 12.1
+        "yield": 9.4
       },
       "tips": [
         {
@@ -11053,8 +11053,8 @@
           "id": "515375",
           "odds": "1.60",
           "pick": "Dokładna liczba setów: 3",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-08 18:00"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T20:01:12Z"
+  "updated": "2026-12-08T20:10:56Z"
 }
