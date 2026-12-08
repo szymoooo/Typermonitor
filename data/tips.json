@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 760,
-        "pending": 1,
+        "pending": 2,
         "profit": -29.04,
-        "total": 1928,
+        "total": 1929,
         "void": 9,
         "won": 1158,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Brampton - Guelph",
+          "id": "515540",
+          "odds": "1.51",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 17:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-31 13:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Górnik Zabrze - Legia",
-          "id": "505783",
-          "odds": "1.50",
-          "pick": "over 2,5 kartek + over 5,5 rzutów rożnych",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-30 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T21:01:12Z"
+  "updated": "2026-12-08T21:31:05Z"
 }
