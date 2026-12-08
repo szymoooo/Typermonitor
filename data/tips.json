@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 267,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.88,
-        "total": 697,
+        "total": 698,
         "void": 12,
         "won": 418,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Carolina Hurricanes vs NY Rangers",
+          "id": "515456",
+          "odds": "1.51",
+          "pick": "Wygrana Carolina w regulaminowym czasie gry",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-11 01:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "MKS Dąbrowa vs Twarde",
-          "id": "501484",
-          "odds": "1.50",
-          "pick": "Bennet Vander Plass ilość trafionych rzutów 3PT: +0,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-10 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T16:40:41Z"
+  "updated": "2026-12-08T17:01:13Z"
 }
