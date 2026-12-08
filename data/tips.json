@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.8,
+        "hit_rate": 66.1,
         "lost": 40,
-        "pending": 1,
-        "profit": 5.26,
+        "pending": 0,
+        "profit": 5.83,
         "total": 119,
         "void": 1,
-        "won": 77,
-        "yield": 4.5
+        "won": 78,
+        "yield": 4.9
       },
       "tips": [
         {
@@ -3067,8 +3067,8 @@
           "id": "515247",
           "odds": "1.57",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 20:00"
         },
         {
@@ -11025,14 +11025,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.3,
+        "hit_rate": 69.0,
         "lost": 13,
-        "pending": 2,
-        "profit": 3.84,
+        "pending": 1,
+        "profit": 4.46,
         "total": 44,
         "void": 1,
-        "won": 28,
-        "yield": 9.4
+        "won": 29,
+        "yield": 10.6
       },
       "tips": [
         {
@@ -11064,8 +11064,8 @@
           "id": "515250",
           "odds": "1.62",
           "pick": "Lube Civitanova (Superprzewaga)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 20:30"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T20:10:56Z"
+  "updated": "2026-12-08T20:40:39Z"
 }
