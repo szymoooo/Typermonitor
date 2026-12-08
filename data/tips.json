@@ -5743,14 +5743,25 @@
         "excluded": 0,
         "hit_rate": 57.6,
         "lost": 42,
-        "pending": 0,
+        "pending": 1,
         "profit": 2.07,
-        "total": 101,
+        "total": 102,
         "void": 2,
         "won": 57,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Siatkówka",
+          "event": "KB Stars-Kepco",
+          "id": "515306",
+          "odds": "1.71",
+          "pick": "Kepco wygra.",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-08 11:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Sporty walki",
@@ -6619,17 +6630,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-06-16 15:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Tenis",
-          "event": "Maria-Anisimova",
-          "id": "373524",
-          "odds": "1.90",
-          "pick": "Anisimova wygra 2:0",
-          "result": -1,
-          "settled": true,
-          "when": "2025-06-15 14:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -12398,5 +12398,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-07T22:10:47Z"
+  "updated": "2026-12-08T00:01:11Z"
 }
