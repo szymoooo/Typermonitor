@@ -11526,14 +11526,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.4,
-        "lost": 187,
-        "pending": 2,
-        "profit": 21.39,
+        "hit_rate": 62.3,
+        "lost": 188,
+        "pending": 1,
+        "profit": 20.39,
         "total": 504,
         "void": 4,
         "won": 311,
-        "yield": 4.3
+        "yield": 4.1
       },
       "tips": [
         {
@@ -11554,8 +11554,8 @@
           "id": "515234",
           "odds": "1.59",
           "pick": "Zwycięzca (włącznie z dogrywką): Aguada",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-07 23:15"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T12:40:40Z"
+  "updated": "2026-12-08T16:30:57Z"
 }
