@@ -11027,14 +11027,25 @@
         "excluded": 0,
         "hit_rate": 70.0,
         "lost": 12,
-        "pending": 2,
+        "pending": 3,
         "profit": 4.84,
-        "total": 43,
+        "total": 44,
         "void": 1,
         "won": 28,
         "yield": 12.1
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "LUK Lublin - HAOK Mladost Zagrzeb",
+          "id": "515386",
+          "odds": "1.60",
+          "pick": "Liczba punktów: -139.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12409,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T11:10:39Z"
+  "updated": "2026-12-08T11:40:39Z"
 }
