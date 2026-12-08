@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.1,
-        "lost": 25,
-        "pending": 1,
-        "profit": -1.1,
+        "hit_rate": 61.2,
+        "lost": 26,
+        "pending": 0,
+        "profit": -2.1,
         "total": 70,
         "void": 3,
         "won": 41,
-        "yield": -1.7
+        "yield": -3.1
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "515262",
           "odds": "1.55",
           "pick": "FC Barcelona - powyżej 0.5 kartki +  powyżej 2.5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-08 21:00"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T22:01:09Z"
+  "updated": "2026-12-08T22:10:47Z"
 }
