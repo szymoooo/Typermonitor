@@ -11526,14 +11526,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.4,
+        "hit_rate": 62.5,
         "lost": 188,
-        "pending": 2,
-        "profit": 21.37,
+        "pending": 1,
+        "profit": 22.31,
         "total": 506,
         "void": 4,
-        "won": 312,
-        "yield": 4.3
+        "won": 313,
+        "yield": 4.5
       },
       "tips": [
         {
@@ -11554,8 +11554,8 @@
           "id": "515503",
           "odds": "1.94",
           "pick": "Zwycięzca (włącznie z dogrywką): Caen Basket Calvados",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-08 20:00"
         },
         {
@@ -12420,5 +12420,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-08T21:31:05Z"
+  "updated": "2026-12-08T22:01:09Z"
 }
