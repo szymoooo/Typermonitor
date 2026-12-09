@@ -11548,14 +11548,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
-        "lost": 188,
-        "pending": 1,
-        "profit": 22.31,
+        "hit_rate": 62.4,
+        "lost": 189,
+        "pending": 0,
+        "profit": 21.31,
         "total": 506,
         "void": 4,
         "won": 313,
-        "yield": 4.5
+        "yield": 4.2
       },
       "tips": [
         {
@@ -11565,8 +11565,8 @@
           "id": "515526",
           "odds": "1.70",
           "pick": "Zwycięzca (z dogrywką): Bigua",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-09 01:30"
         },
         {
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T17:31:01Z"
+  "updated": "2026-12-09T17:40:38Z"
 }
