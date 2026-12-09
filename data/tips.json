@@ -11047,14 +11047,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 69.0,
-        "lost": 13,
-        "pending": 1,
-        "profit": 4.46,
+        "hit_rate": 67.4,
+        "lost": 14,
+        "pending": 0,
+        "profit": 3.46,
         "total": 44,
         "void": 1,
         "won": 29,
-        "yield": 10.6
+        "yield": 8.0
       },
       "tips": [
         {
@@ -11064,8 +11064,8 @@
           "id": "515386",
           "odds": "1.60",
           "pick": "Liczba punktów: -139.5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-09 18:00"
         },
         {
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T17:40:38Z"
+  "updated": "2026-12-09T21:30:54Z"
 }
