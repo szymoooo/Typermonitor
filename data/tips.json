@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
+        "hit_rate": 61.1,
         "lost": 267,
-        "pending": 3,
-        "profit": 13.88,
+        "pending": 1,
+        "profit": 15.01,
         "total": 700,
         "void": 12,
-        "won": 418,
-        "yield": 2.0
+        "won": 420,
+        "yield": 2.2
       },
       "tips": [
         {
@@ -1284,8 +1284,8 @@
           "id": "515469",
           "odds": "1.62",
           "pick": "Adam Klapka ilość hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-09 02:00"
         },
         {
@@ -1295,8 +1295,8 @@
           "id": "515456",
           "odds": "1.51",
           "pick": "Wygrana Carolina w regulaminowym czasie gry",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-09 01:00"
         },
         {
@@ -2153,14 +2153,14 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.4,
-        "lost": 760,
-        "pending": 3,
-        "profit": -29.04,
+        "hit_rate": 60.3,
+        "lost": 761,
+        "pending": 2,
+        "profit": -30.04,
         "total": 1930,
         "void": 9,
         "won": 1158,
-        "yield": -1.5
+        "yield": -1.6
       },
       "tips": [
         {
@@ -2181,8 +2181,8 @@
           "id": "515540",
           "odds": "1.51",
           "pick": "over 1,5 goli 1 tercja",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-09 17:00"
         },
         {
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T16:30:56Z"
+  "updated": "2026-12-09T17:31:01Z"
 }
