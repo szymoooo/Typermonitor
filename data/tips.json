@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 26,
-        "pending": 1,
+        "pending": 2,
         "profit": -2.1,
-        "total": 71,
+        "total": 72,
         "void": 3,
         "won": 41,
         "yield": -3.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Palermo - Cremonese",
+          "id": "515683",
+          "odds": "1.50",
+          "pick": "Powyżej 2.5 kartki + powyżej 1.5 gola",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 20:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12431,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T14:31:06Z"
+  "updated": "2026-12-09T15:01:13Z"
 }
