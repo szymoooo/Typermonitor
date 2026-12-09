@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 26,
-        "pending": 0,
+        "pending": 1,
         "profit": -2.1,
-        "total": 70,
+        "total": 71,
         "void": 3,
         "won": 41,
         "yield": -3.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Arsenal - Real Madryt",
+          "id": "515675",
+          "odds": "1.85",
+          "pick": "Real Madryt powyżej 1,5 spalonego",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-09 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12420,5 +12431,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T09:50:40Z"
+  "updated": "2026-12-09T14:31:06Z"
 }
