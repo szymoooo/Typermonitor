@@ -2153,14 +2153,14 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.3,
+        "hit_rate": 60.4,
         "lost": 761,
-        "pending": 2,
-        "profit": -30.04,
+        "pending": 1,
+        "profit": -29.54,
         "total": 1930,
         "void": 9,
-        "won": 1158,
-        "yield": -1.6
+        "won": 1159,
+        "yield": -1.5
       },
       "tips": [
         {
@@ -2192,8 +2192,8 @@
           "id": "515531",
           "odds": "1.50",
           "pick": "over 0,5 goli 1 poł. + over 2,5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-09 20:00"
         },
         {
@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 66.1,
         "lost": 40,
-        "pending": 1,
+        "pending": 2,
         "profit": 5.83,
-        "total": 120,
+        "total": 121,
         "void": 1,
         "won": 78,
         "yield": 4.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Hearts vs Borac Banja Luka",
+          "id": "515776",
+          "odds": "1.55",
+          "pick": "Over 8.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2024-05-03 19:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Al Safa vs Jeddah Club",
-          "id": "285473",
-          "odds": "1.55",
-          "pick": "Betbuilder w opisie",
-          "result": 1,
-          "settled": true,
-          "when": "2024-05-02 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.2,
+        "hit_rate": 61.8,
         "lost": 26,
-        "pending": 2,
-        "profit": -2.1,
+        "pending": 1,
+        "profit": -1.6,
         "total": 72,
         "void": 3,
-        "won": 41,
-        "yield": -3.1
+        "won": 42,
+        "yield": -2.4
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "515683",
           "odds": "1.50",
           "pick": "Powyżej 2.5 kartki + powyżej 1.5 gola",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-09 20:00"
         },
         {
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T21:30:54Z"
+  "updated": "2026-12-09T21:40:39Z"
 }
