@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 760,
-        "pending": 2,
+        "pending": 3,
         "profit": -29.04,
-        "total": 1929,
+        "total": 1930,
         "void": 9,
         "won": 1158,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Flint Firebirds - Saginaw Spirit",
+          "id": "515688",
+          "odds": "1.50",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 01:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-31 18:45"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Jerv - Eik Tonsberg",
-          "id": "505893",
-          "odds": "1.67",
-          "pick": "over 3,5 goli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-31 13:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T15:01:13Z"
+  "updated": "2026-12-09T15:50:43Z"
 }
