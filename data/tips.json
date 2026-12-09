@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 267,
-        "pending": 2,
+        "pending": 3,
         "profit": 13.88,
-        "total": 699,
+        "total": 700,
         "void": 12,
         "won": 418,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "NJ Devils vs Detroit Red Wings",
+          "id": "515695",
+          "odds": "1.63",
+          "pick": "Michael Brandsegg-Nygård ilość hits +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-12 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "NY Rangers vs Vancouver Canucks",
-          "id": "501890",
-          "odds": "1.87",
-          "pick": "Elias Fredrik Pettersson ilość punktów kanadyjskich +0,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-12 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12442,5 +12442,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-09T15:50:43Z"
+  "updated": "2026-12-09T16:30:56Z"
 }
