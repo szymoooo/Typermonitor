@@ -11071,14 +11071,25 @@
         "excluded": 0,
         "hit_rate": 67.4,
         "lost": 14,
-        "pending": 1,
+        "pending": 2,
         "profit": 3.46,
-        "total": 45,
+        "total": 46,
         "void": 1,
         "won": 29,
         "yield": 8.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Inna",
+          "event": "Pristauz-Telsnigg M / Waller P - Dillier L / Krattiger M",
+          "id": "515958",
+          "odds": "1.58",
+          "pick": "Pristauz-Telsnigg M / Waller P",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 20:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12475,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T16:01:16Z"
+  "updated": "2026-12-10T17:40:40Z"
 }
