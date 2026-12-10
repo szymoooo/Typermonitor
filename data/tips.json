@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 173,
-        "pending": 0,
+        "pending": 1,
         "profit": 21.57,
-        "total": 480,
+        "total": 481,
         "void": 2,
         "won": 305,
         "yield": 4.5
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Getafe - Inter Escaldes",
+          "id": "515913",
+          "odds": "1.70",
+          "pick": "Inter Escaldes over 13,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 18:45"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1234,17 +1245,6 @@
           "id": "488004",
           "odds": "1.60",
           "pick": "Pogoń Szczecin over 11,5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-03 19:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Odense -  Sonderslyand",
-          "id": "488003",
-          "odds": "1.52",
-          "pick": "Sonderslyand over 10.5 fauli",
           "result": 1,
           "settled": true,
           "when": "2026-08-03 19:00"
@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 761,
-        "pending": 2,
+        "pending": 3,
         "profit": -29.54,
-        "total": 1931,
+        "total": 1932,
         "void": 9,
         "won": 1159,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Peterborough Petes - Oshawa Generals",
+          "id": "515914",
+          "odds": "1.53",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 01:05"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-01 22:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Boca Juniors - River Plate",
-          "id": "506083",
-          "odds": "2.10",
-          "pick": "Bet Architekt over 2,5 kartek 1 połowa / over 8,5 w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-01 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12453,5 +12453,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T12:10:41Z"
+  "updated": "2026-12-10T14:50:45Z"
 }
