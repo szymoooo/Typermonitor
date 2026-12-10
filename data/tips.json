@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 173,
-        "pending": 1,
+        "pending": 2,
         "profit": 21.57,
-        "total": 481,
+        "total": 482,
         "void": 2,
         "won": 305,
         "yield": 4.5
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Hajduk Split - Nordsjealland",
+          "id": "515915",
+          "odds": "1.70",
+          "pick": "Hajduk over 12,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 21:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-04 00:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Cracovia Kraków - Pogoń Szczecin",
-          "id": "488004",
-          "odds": "1.60",
-          "pick": "Pogoń Szczecin over 11,5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-03 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12453,5 +12453,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T14:50:45Z"
+  "updated": "2026-12-10T15:01:27Z"
 }
