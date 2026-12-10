@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 267,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.64,
-        "total": 700,
+        "total": 701,
         "void": 12,
         "won": 421,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Hokej",
+          "event": "Vancouver Canucks vs Nashville Predators",
+          "id": "515980",
+          "odds": "1.75",
+          "pick": "Nashville Predators ilość goli w przewadze +0,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 03:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-13 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Philadelphia Flyers vs Carolina Hurricanes",
-          "id": "501895",
-          "odds": "1.70",
-          "pick": "Andrei Svechnikow ilość punktów kanadyjskich +0,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-12 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T19:10:39Z"
+  "updated": "2026-12-10T19:20:44Z"
 }
