@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.7,
-        "lost": 174,
-        "pending": 1,
-        "profit": 20.57,
+        "hit_rate": 63.5,
+        "lost": 175,
+        "pending": 0,
+        "profit": 19.57,
         "total": 482,
         "void": 2,
         "won": 305,
-        "yield": 4.3
+        "yield": 4.1
       },
       "tips": [
         {
@@ -376,8 +376,8 @@
           "id": "515915",
           "odds": "1.70",
           "pick": "Hajduk over 12,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-10 21:00"
         },
         {
@@ -2154,13 +2154,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.4,
-        "lost": 761,
-        "pending": 2,
-        "profit": -29.04,
+        "lost": 762,
+        "pending": 1,
+        "profit": -30.04,
         "total": 1932,
         "void": 9,
         "won": 1160,
-        "yield": -1.5
+        "yield": -1.6
       },
       "tips": [
         {
@@ -2181,8 +2181,8 @@
           "id": "515885",
           "odds": "1.53",
           "pick": "over 9,5 rr",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-10 21:00"
         },
         {
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.8,
+        "hit_rate": 66.1,
         "lost": 41,
-        "pending": 2,
-        "profit": 5.35,
+        "pending": 1,
+        "profit": 5.9,
         "total": 123,
         "void": 1,
-        "won": 79,
-        "yield": 4.5
+        "won": 80,
+        "yield": 4.9
       },
       "tips": [
         {
@@ -3089,8 +3089,8 @@
           "id": "515776",
           "odds": "1.55",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-10 21:00"
         },
         {
@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.9,
-        "lost": 26,
-        "pending": 1,
-        "profit": -0.15,
+        "hit_rate": 62.0,
+        "lost": 27,
+        "pending": 0,
+        "profit": -1.15,
         "total": 74,
         "void": 3,
         "won": 44,
-        "yield": -0.2
+        "yield": -1.6
       },
       "tips": [
         {
@@ -9369,8 +9369,8 @@
           "id": "515925",
           "odds": "1.55",
           "pick": "Lech Poznań powyżej 11.5 strzałów + Ferencvaros powyżej 0.5 goli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-10 21:00"
         },
         {
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T22:10:44Z"
+  "updated": "2026-12-10T22:50:40Z"
 }
