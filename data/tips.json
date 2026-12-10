@@ -3947,13 +3947,13 @@
       "name": "Typer Michał Kołodyński",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.2,
+        "hit_rate": 67.3,
         "lost": 267,
-        "pending": 1,
-        "profit": 55.99,
+        "pending": 0,
+        "profit": 56.67,
         "total": 844,
         "void": 28,
-        "won": 548,
+        "won": 549,
         "yield": 6.9
       },
       "tips": [
@@ -3964,8 +3964,8 @@
           "id": "515617",
           "odds": "1.68",
           "pick": "HeavyGod powyżej 14.5 eliminacji na drugiej mapie",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-10 10:00"
         },
         {
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T19:01:19Z"
+  "updated": "2026-12-10T19:10:39Z"
 }
