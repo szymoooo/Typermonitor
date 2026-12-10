@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 62.3,
         "lost": 26,
-        "pending": 1,
+        "pending": 2,
         "profit": -0.75,
-        "total": 73,
+        "total": 74,
         "void": 3,
         "won": 43,
         "yield": -1.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Freiburg - Panathinaikos",
+          "id": "515934",
+          "odds": "1.60",
+          "pick": "Panathinaikos powyżej 0.5 goli + każda z drużyn powyżej 6.5 strzału",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 18:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12464,5 +12475,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T15:31:02Z"
+  "updated": "2026-12-10T16:01:16Z"
 }
