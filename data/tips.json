@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 761,
-        "pending": 1,
+        "pending": 2,
         "profit": -29.54,
-        "total": 1930,
+        "total": 1931,
         "void": 9,
         "won": 1159,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Benfica - OFI Crete",
+          "id": "515885",
+          "odds": "1.53",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-01 19:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Psv - Willem ||",
-          "id": "505905",
-          "odds": "1.70",
-          "pick": "over 0,5 gola 1 połowa + over 10 ,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-31 18:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12453,5 +12453,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T09:01:15Z"
+  "updated": "2026-12-10T12:10:41Z"
 }
