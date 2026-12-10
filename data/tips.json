@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.8,
-        "lost": 173,
-        "pending": 2,
-        "profit": 21.57,
+        "hit_rate": 63.7,
+        "lost": 174,
+        "pending": 1,
+        "profit": 20.57,
         "total": 482,
         "void": 2,
         "won": 305,
-        "yield": 4.5
+        "yield": 4.3
       },
       "tips": [
         {
@@ -387,8 +387,8 @@
           "id": "515913",
           "odds": "1.70",
           "pick": "Inter Escaldes over 13,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-10 18:45"
         },
         {
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.4,
-        "lost": 40,
-        "pending": 3,
-        "profit": 6.35,
+        "hit_rate": 65.8,
+        "lost": 41,
+        "pending": 2,
+        "profit": 5.35,
         "total": 123,
         "void": 1,
         "won": 79,
-        "yield": 5.3
+        "yield": 4.5
       },
       "tips": [
         {
@@ -3078,8 +3078,8 @@
           "id": "515787",
           "odds": "1.58",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-10 18:45"
         },
         {
@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.3,
+        "hit_rate": 62.9,
         "lost": 26,
-        "pending": 2,
-        "profit": -0.75,
+        "pending": 1,
+        "profit": -0.15,
         "total": 74,
         "void": 3,
-        "won": 43,
-        "yield": -1.1
+        "won": 44,
+        "yield": -0.2
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "515934",
           "odds": "1.60",
           "pick": "Panathinaikos powyżej 0.5 goli + każda z drużyn powyżej 6.5 strzału",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-10 18:45"
         },
         {
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T20:20:39Z"
+  "updated": "2026-12-10T20:30:59Z"
 }
