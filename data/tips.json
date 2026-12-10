@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 62.3,
         "lost": 26,
-        "pending": 0,
+        "pending": 1,
         "profit": -0.75,
-        "total": 72,
+        "total": 73,
         "void": 3,
         "won": 43,
         "yield": -1.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Lech Poznań - Ferencvaros",
+          "id": "515925",
+          "odds": "1.55",
+          "pick": "Lech Poznań powyżej 11.5 strzałów + Ferencvaros powyżej 0.5 goli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-10 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12453,5 +12464,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T15:01:27Z"
+  "updated": "2026-12-10T15:31:02Z"
 }
