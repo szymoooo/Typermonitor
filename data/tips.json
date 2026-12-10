@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 267,
-        "pending": 1,
+        "pending": 2,
         "profit": 15.64,
-        "total": 701,
+        "total": 702,
         "void": 12,
         "won": 421,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Florida Panthers vs Pittsburgh Penguins",
+          "id": "516033",
+          "odds": "1.63",
+          "pick": "Bokondji Imama ilość Hits +1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 01:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-13 02:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Hokej",
-          "event": "NJ Devils vs Ottawa Senators",
-          "id": "502121",
-          "odds": "1.60",
-          "pick": "Thomas Chabot ilość celnych strzałów min. 2",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-13 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T21:40:51Z"
+  "updated": "2026-12-10T22:10:44Z"
 }
