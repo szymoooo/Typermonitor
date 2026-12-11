@@ -10174,14 +10174,25 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 231,
-        "pending": 1,
+        "pending": 2,
         "profit": 110.93,
-        "total": 740,
+        "total": 741,
         "void": 8,
         "won": 500,
         "yield": 15.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Elche - Sevilla",
+          "id": "516242",
+          "odds": "1.75",
+          "pick": "Sevilla liczba fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 21:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -11050,17 +11061,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-03-13 21:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Radomiak Radom - Legia Warszawa",
-          "id": "454564",
-          "odds": "1.76",
-          "pick": "Legia Warszawa liczba popełnionych fauli +13,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-13 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T16:40:48Z"
+  "updated": "2026-12-11T16:50:42Z"
 }
