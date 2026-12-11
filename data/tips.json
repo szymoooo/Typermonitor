@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.3,
         "lost": 267,
-        "pending": 3,
+        "pending": 4,
         "profit": 56.67,
-        "total": 847,
+        "total": 848,
         "void": 28,
         "won": 549,
         "yield": 6.9
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "Furia - The One",
+          "id": "516270",
+          "odds": "1.55",
+          "pick": "Belchonokk poniżej 14.5 eliminacji na drugiej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 13:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-28 13:30"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "E-sport",
-          "event": "Falcons - Lynn Vision",
-          "id": "492676",
-          "odds": "1.60",
-          "pick": "EmiliaQAQ poniżej 12.5 eliminacji na drugiej mapie",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-27 18:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T18:01:08Z"
+  "updated": "2026-12-11T18:20:43Z"
 }
