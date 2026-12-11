@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 762,
-        "pending": 1,
+        "pending": 2,
         "profit": -30.04,
-        "total": 1932,
+        "total": 1933,
         "void": 9,
         "won": 1160,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Piłka nożna",
+          "event": "Heracles - Volendam",
+          "id": "516126",
+          "odds": "1.55",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 20:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-02 21:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Cuiaba - Sao Bernardo",
-          "id": "506267",
-          "odds": "1.57",
-          "pick": "over 9,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-01 22:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T10:01:15Z"
+  "updated": "2026-12-11T10:40:45Z"
 }
