@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.3,
         "lost": 267,
-        "pending": 1,
+        "pending": 2,
         "profit": 56.67,
-        "total": 845,
+        "total": 846,
         "void": 28,
         "won": 549,
         "yield": 6.9
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "Furia - Spirit",
+          "id": "516098",
+          "odds": "1.60",
+          "pick": "Molodoy więcej eliminacji niż sh1ro na drugiej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 13:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-26 23:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "E-sport",
-          "event": "Spirit - dendele",
-          "id": "492465",
-          "odds": "1.55",
-          "pick": "Gafolo poniżej 11.5 eliminacji na drugiej mapie",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-26 13:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T07:30:59Z"
+  "updated": "2026-12-11T09:01:14Z"
 }
