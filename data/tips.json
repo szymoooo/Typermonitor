@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.5,
         "lost": 175,
-        "pending": 1,
+        "pending": 2,
         "profit": 19.57,
-        "total": 483,
+        "total": 484,
         "void": 2,
         "won": 305,
         "yield": 4.1
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Elche - Sevilla",
+          "id": "516232",
+          "odds": "1.58",
+          "pick": "Over 23,5 fauli + Elche over 2,5 cornera",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 21:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-05 00:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Huracan - Atletico Tucuman",
-          "id": "488063",
-          "odds": "1.52",
-          "pick": "Atletico, Tucuman over 1,5 żółtej kartki",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-04 02:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -10174,14 +10174,25 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 231,
-        "pending": 0,
+        "pending": 1,
         "profit": 110.93,
-        "total": 739,
+        "total": 740,
         "void": 8,
         "won": 500,
         "yield": 15.2
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Legia Warszawa - Pogoń Szczecin",
+          "id": "516238",
+          "odds": "1.55",
+          "pick": "Pogoń Szczecin liczba fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 20:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11050,17 +11061,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-03-13 20:30"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Fiorentina - Raków Częstochowa",
-          "id": "454422",
-          "odds": "1.58",
-          "pick": "Fiorentina liczba fauli +12,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-03-12 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T16:20:43Z"
+  "updated": "2026-12-11T16:40:48Z"
 }
