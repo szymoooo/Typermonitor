@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.3,
         "lost": 267,
-        "pending": 2,
+        "pending": 3,
         "profit": 56.67,
-        "total": 846,
+        "total": 847,
         "void": 28,
         "won": 549,
         "yield": 6.9
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "G2 - Navi",
+          "id": "516266",
+          "odds": "1.55",
+          "pick": "iM powyżej 13.5 eliminacji na pierwszej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 10:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-27 18:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "E-sport",
-          "event": "Fluxo - Keyd Stars",
-          "id": "492467",
-          "odds": "1.58",
-          "pick": "Fluxo wygra",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-26 23:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T16:50:42Z"
+  "updated": "2026-12-11T18:01:08Z"
 }
