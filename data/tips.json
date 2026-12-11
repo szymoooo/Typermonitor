@@ -1258,12 +1258,12 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 267,
-        "pending": 3,
-        "profit": 15.64,
+        "pending": 2,
+        "profit": 16.27,
         "total": 703,
         "void": 12,
-        "won": 421,
-        "yield": 2.3
+        "won": 422,
+        "yield": 2.4
       },
       "tips": [
         {
@@ -1284,8 +1284,8 @@
           "id": "516033",
           "odds": "1.63",
           "pick": "Bokondji Imama ilość Hits +1,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 01:00"
         },
         {
@@ -2153,10 +2153,10 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.4,
-        "lost": 762,
-        "pending": 3,
-        "profit": -30.04,
+        "hit_rate": 60.3,
+        "lost": 763,
+        "pending": 2,
+        "profit": -31.04,
         "total": 1934,
         "void": 9,
         "won": 1160,
@@ -2192,8 +2192,8 @@
           "id": "515914",
           "odds": "1.53",
           "pick": "over 1,5 goli 1 tercja",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 01:05"
         },
         {
@@ -6638,14 +6638,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 69.5,
-        "lost": 29,
-        "pending": 2,
-        "profit": 17.15,
+        "hit_rate": 68.8,
+        "lost": 30,
+        "pending": 1,
+        "profit": 16.15,
         "total": 97,
         "void": 0,
         "won": 66,
-        "yield": 18.1
+        "yield": 16.8
       },
       "tips": [
         {
@@ -6666,8 +6666,8 @@
           "id": "516113",
           "odds": "1.57",
           "pick": "Najwyższy chechkout poniżej 130,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 21:15"
         },
         {
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T21:01:11Z"
+  "updated": "2026-12-11T21:50:42Z"
 }
