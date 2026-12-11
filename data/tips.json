@@ -10175,13 +10175,24 @@
         "hit_rate": 68.3,
         "lost": 232,
         "pending": 1,
-        "profit": 109.93,
-        "total": 741,
+        "profit": 110.48,
+        "total": 742,
         "void": 8,
-        "won": 500,
-        "yield": 15.0
+        "won": 501,
+        "yield": 15.1
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Utrecht - Sittard",
+          "id": "516335",
+          "odds": "1.55",
+          "pick": "Utrecht liczba fauli +12,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 16:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10200,8 +10211,8 @@
           "id": "516238",
           "odds": "1.55",
           "pick": "Pogoń Szczecin liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 20:30"
         },
         {
@@ -11050,17 +11061,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-03-14 18:30"
-        },
-        {
-          "bookmaker": "Betfan",
-          "discipline": "Piłka nożna",
-          "event": "Alaves - Villarreal",
-          "id": "454567",
-          "odds": "1.85",
-          "pick": "Alaves liczba fauli +13,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-13 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T22:10:41Z"
+  "updated": "2026-12-11T22:20:36Z"
 }
