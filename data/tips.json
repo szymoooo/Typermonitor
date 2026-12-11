@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 267,
-        "pending": 2,
+        "pending": 3,
         "profit": 15.64,
-        "total": 702,
+        "total": 703,
         "void": 12,
         "won": 421,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Hokej",
+          "event": "SJ Sharks vs LA Kings",
+          "id": "516296",
+          "odds": "1.70",
+          "pick": "LA Kings Ilość bramek zdobytych w przewadze +0,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 04:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-14 05:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Hokej",
-          "event": "Minnesota Wild vs Vegas Golden Knights",
-          "id": "502127",
-          "odds": "1.60",
-          "pick": "Tomas Hertl ilość celnych strzałów min. 2",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-13 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T20:20:41Z"
+  "updated": "2026-12-11T20:50:39Z"
 }
