@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.5,
         "lost": 175,
-        "pending": 0,
+        "pending": 1,
         "profit": 19.57,
-        "total": 482,
+        "total": 483,
         "void": 2,
         "won": 305,
         "yield": 4.1
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Piłka nożna",
+          "event": "Wisła Płock - Raków Częstochowa",
+          "id": "516219",
+          "odds": "1.80",
+          "pick": "Over 24,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 18:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-04 02:15"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Plantese - Tallares",
-          "id": "488007",
-          "odds": "1.70",
-          "pick": "Over 23,5 fauli w spotkaniu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-04 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T13:01:12Z"
+  "updated": "2026-12-11T16:20:43Z"
 }
