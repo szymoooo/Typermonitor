@@ -3949,14 +3949,25 @@
         "excluded": 0,
         "hit_rate": 67.3,
         "lost": 267,
-        "pending": 0,
+        "pending": 1,
         "profit": 56.67,
-        "total": 844,
+        "total": 845,
         "void": 28,
         "won": 549,
         "yield": 6.9
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "E-sport",
+          "event": "Vitality - The One",
+          "id": "516085",
+          "odds": "1.55",
+          "pick": "Belchonokk poniżej 13.5 eliminacji na drugiej mapie",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 10:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "E-sport",
@@ -4825,17 +4836,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-26 13:30"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Piłka nożna",
-          "event": "Palmeiras - Vasco",
-          "id": "491846",
-          "odds": "1.54",
-          "pick": "Palmeiras wygra",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-23 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3474/"
@@ -12486,5 +12486,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-10T22:50:40Z"
+  "updated": "2026-12-11T07:30:59Z"
 }
