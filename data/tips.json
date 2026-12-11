@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.5,
+        "hit_rate": 63.6,
         "lost": 175,
-        "pending": 2,
-        "profit": 19.57,
+        "pending": 1,
+        "profit": 20.15,
         "total": 484,
         "void": 2,
-        "won": 305,
-        "yield": 4.1
+        "won": 306,
+        "yield": 4.2
       },
       "tips": [
         {
@@ -376,8 +376,8 @@
           "id": "516232",
           "odds": "1.58",
           "pick": "Over 23,5 fauli + Elche over 2,5 cornera",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 21:00"
         },
         {
@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.2,
+        "hit_rate": 61.3,
         "lost": 267,
-        "pending": 2,
-        "profit": 16.27,
+        "pending": 1,
+        "profit": 17.02,
         "total": 703,
         "void": 12,
-        "won": 422,
-        "yield": 2.4
+        "won": 423,
+        "yield": 2.5
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "515980",
           "odds": "1.75",
           "pick": "Nashville Predators ilość goli w przewadze +0,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 03:30"
         },
         {
@@ -10172,14 +10172,14 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.4,
-        "lost": 231,
-        "pending": 2,
-        "profit": 110.93,
+        "hit_rate": 68.3,
+        "lost": 232,
+        "pending": 1,
+        "profit": 109.93,
         "total": 741,
         "void": 8,
         "won": 500,
-        "yield": 15.2
+        "yield": 15.0
       },
       "tips": [
         {
@@ -10189,8 +10189,8 @@
           "id": "516242",
           "odds": "1.75",
           "pick": "Sevilla liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 21:00"
         },
         {
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T21:50:42Z"
+  "updated": "2026-12-11T22:01:05Z"
 }
