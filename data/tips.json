@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 762,
-        "pending": 2,
+        "pending": 3,
         "profit": -30.04,
-        "total": 1933,
+        "total": 1934,
         "void": 9,
         "won": 1160,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Sarnia Sting - Flint Firebirds",
+          "id": "516145",
+          "odds": "1.51",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 01:05"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-02 21:15"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Newcastle- Everton",
-          "id": "506443",
-          "odds": "1.54",
-          "pick": "over 9,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-02 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11071,14 +11071,25 @@
         "excluded": 0,
         "hit_rate": 64.4,
         "lost": 16,
-        "pending": 0,
+        "pending": 1,
         "profit": 1.46,
-        "total": 46,
+        "total": 47,
         "void": 1,
         "won": 29,
         "yield": 3.2
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Inna",
+          "event": "Gauthier-Rat A / Rotar T - Berntsen M / Mol H N",
+          "id": "516142",
+          "odds": "1.60",
+          "pick": "1.Set - liczba punktów: +37.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 13:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Inna",
@@ -12486,5 +12497,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T10:40:45Z"
+  "updated": "2026-12-11T11:31:02Z"
 }
