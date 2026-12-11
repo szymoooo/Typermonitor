@@ -11071,14 +11071,25 @@
         "excluded": 0,
         "hit_rate": 64.4,
         "lost": 16,
-        "pending": 1,
+        "pending": 2,
         "profit": 1.46,
-        "total": 47,
+        "total": 48,
         "void": 1,
         "won": 29,
         "yield": 3.2
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Inna",
+          "event": "Sedlak J / Sepka J - Chouikh Barbez E / Genevieve Gardoque J",
+          "id": "516162",
+          "odds": "1.55",
+          "pick": "1.Set - liczba punktów: +37.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-11 17:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Inna",
@@ -12497,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T11:31:02Z"
+  "updated": "2026-12-11T13:01:12Z"
 }
