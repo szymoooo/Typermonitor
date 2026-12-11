@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.6,
+        "hit_rate": 63.7,
         "lost": 175,
-        "pending": 1,
-        "profit": 20.15,
+        "pending": 0,
+        "profit": 20.95,
         "total": 484,
         "void": 2,
-        "won": 306,
-        "yield": 4.2
+        "won": 307,
+        "yield": 4.3
       },
       "tips": [
         {
@@ -387,8 +387,8 @@
           "id": "516219",
           "odds": "1.80",
           "pick": "Over 24,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 18:00"
         },
         {
@@ -2154,15 +2154,26 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.3,
-        "lost": 763,
+        "lost": 764,
         "pending": 2,
-        "profit": -31.04,
-        "total": 1934,
+        "profit": -32.04,
+        "total": 1935,
         "void": 9,
         "won": 1160,
-        "yield": -1.6
+        "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Malaga - Barcelona",
+          "id": "516332",
+          "odds": "1.50",
+          "pick": "over 0,5 gola 1 poł. + over 2,5 goli + over 6,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 18:30"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -2181,8 +2192,8 @@
           "id": "516126",
           "odds": "1.55",
           "pick": "over 9,5 rr",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 20:00"
         },
         {
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-03 00:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Benfica - Alverca",
-          "id": "506449",
-          "odds": "1.50",
-          "pick": "over 2,5 rr 1 połowa + over 8,5 rr w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-02 21:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.1,
-        "lost": 41,
-        "pending": 3,
-        "profit": 5.9,
+        "hit_rate": 65.6,
+        "lost": 42,
+        "pending": 2,
+        "profit": 4.9,
         "total": 125,
         "void": 1,
         "won": 80,
-        "yield": 4.9
+        "yield": 4.0
       },
       "tips": [
         {
@@ -3089,8 +3089,8 @@
           "id": "516000",
           "odds": "1.67",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 10:00"
         },
         {
@@ -3947,14 +3947,14 @@
       "name": "Typer Michał Kołodyński",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.3,
+        "hit_rate": 67.4,
         "lost": 267,
-        "pending": 4,
-        "profit": 56.67,
+        "pending": 2,
+        "profit": 57.82,
         "total": 848,
         "void": 28,
-        "won": 549,
-        "yield": 6.9
+        "won": 551,
+        "yield": 7.1
       },
       "tips": [
         {
@@ -3986,8 +3986,8 @@
           "id": "516098",
           "odds": "1.60",
           "pick": "Molodoy więcej eliminacji niż sh1ro na drugiej mapie",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 13:00"
         },
         {
@@ -3997,8 +3997,8 @@
           "id": "516085",
           "odds": "1.55",
           "pick": "Belchonokk poniżej 13.5 eliminacji na drugiej mapie",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 10:00"
         },
         {
@@ -11069,14 +11069,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 64.4,
+        "hit_rate": 66.0,
         "lost": 16,
-        "pending": 2,
-        "profit": 1.46,
+        "pending": 0,
+        "profit": 2.61,
         "total": 48,
         "void": 1,
-        "won": 29,
-        "yield": 3.2
+        "won": 31,
+        "yield": 5.6
       },
       "tips": [
         {
@@ -11086,8 +11086,8 @@
           "id": "516162",
           "odds": "1.55",
           "pick": "1.Set - liczba punktów: +37.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 17:00"
         },
         {
@@ -11097,8 +11097,8 @@
           "id": "516142",
           "odds": "1.60",
           "pick": "1.Set - liczba punktów: +37.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-11 13:00"
         },
         {
@@ -12508,5 +12508,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T22:01:05Z"
+  "updated": "2026-12-11T22:10:41Z"
 }
