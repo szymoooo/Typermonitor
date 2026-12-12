@@ -11093,14 +11093,25 @@
         "excluded": 0,
         "hit_rate": 66.0,
         "lost": 16,
-        "pending": 1,
+        "pending": 2,
         "profit": 2.61,
-        "total": 49,
+        "total": 50,
         "void": 1,
         "won": 31,
         "yield": 5.6
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Inna",
+          "event": "Gauthier-Rat A / Rotar T - Pristauz-Telsnigg M / Waller P",
+          "id": "516443",
+          "odds": "1.70",
+          "pick": "1.Set - liczba punktów: +37.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 19:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Inna",
@@ -12541,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T11:20:36Z"
+  "updated": "2026-12-12T12:01:08Z"
 }
