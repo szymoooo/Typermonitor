@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.0,
-        "lost": 43,
-        "pending": 1,
-        "profit": 3.9,
+        "hit_rate": 64.5,
+        "lost": 44,
+        "pending": 0,
+        "profit": 2.9,
         "total": 125,
         "void": 1,
         "won": 80,
-        "yield": 3.2
+        "yield": 2.3
       },
       "tips": [
         {
@@ -3067,8 +3067,8 @@
           "id": "516300",
           "odds": "1.50",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-12 21:00"
         },
         {
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T22:01:04Z"
+  "updated": "2026-12-12T22:10:47Z"
 }
