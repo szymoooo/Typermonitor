@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 764,
-        "pending": 2,
+        "pending": 3,
         "profit": -32.04,
-        "total": 1935,
+        "total": 1936,
         "void": 9,
         "won": 1160,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Lazio - Roma",
+          "id": "516534",
+          "odds": "1.65",
+          "pick": "over 5,5 rr + over 5,5 kartek",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 12:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-03 21:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Goias - CRB",
-          "id": "506522",
-          "odds": "1.93",
-          "pick": "over 1,5 kartek 1 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-03 00:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T12:01:08Z"
+  "updated": "2026-12-12T17:01:07Z"
 }
