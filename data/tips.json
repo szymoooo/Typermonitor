@@ -10196,14 +10196,25 @@
         "excluded": 0,
         "hit_rate": 68.2,
         "lost": 234,
-        "pending": 1,
+        "pending": 2,
         "profit": 108.48,
-        "total": 744,
+        "total": 745,
         "void": 8,
         "won": 501,
         "yield": 14.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Real Madryt - Osasuna",
+          "id": "516619",
+          "odds": "1.80",
+          "pick": "Osasuna liczba fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11072,17 +11083,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-03-18 23:00"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Piłka nożna",
-          "event": "Alanyaspor - Kocaelispor",
-          "id": "455620",
-          "odds": "1.65",
-          "pick": "Liczba fauli Kocaelispor +14,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-03-18 14:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T22:40:46Z"
+  "updated": "2026-12-12T22:50:35Z"
 }
