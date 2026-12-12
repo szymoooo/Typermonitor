@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.2,
         "lost": 268,
-        "pending": 0,
+        "pending": 1,
         "profit": 16.02,
-        "total": 703,
+        "total": 704,
         "void": 12,
         "won": 423,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Colorado Avalanche vs Washington Capitals",
+          "id": "516627",
+          "odds": "1.73",
+          "pick": "Cale Makar ilość strzałów +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 03:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-14 01:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "SJ Sharks vs Boston Bruins",
-          "id": "502284",
-          "odds": "1.75",
-          "pick": "Kiefer Sherwood ilość Hits +3,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-14 05:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T23:30:55Z"
+  "updated": "2026-12-12T23:50:35Z"
 }
