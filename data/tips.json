@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.6,
-        "lost": 42,
-        "pending": 2,
-        "profit": 4.9,
+        "hit_rate": 65.0,
+        "lost": 43,
+        "pending": 1,
+        "profit": 3.9,
         "total": 125,
         "void": 1,
         "won": 80,
-        "yield": 4.0
+        "yield": 3.2
       },
       "tips": [
         {
@@ -3078,8 +3078,8 @@
           "id": "516292",
           "odds": "1.62",
           "pick": "Over 8.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-12 14:00"
         },
         {
@@ -3947,14 +3947,14 @@
       "name": "Typer Michał Kołodyński",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.4,
-        "lost": 267,
-        "pending": 2,
-        "profit": 57.82,
+        "hit_rate": 67.3,
+        "lost": 268,
+        "pending": 0,
+        "profit": 57.37,
         "total": 848,
         "void": 28,
-        "won": 551,
-        "yield": 7.1
+        "won": 552,
+        "yield": 7.0
       },
       "tips": [
         {
@@ -3964,8 +3964,8 @@
           "id": "516270",
           "odds": "1.55",
           "pick": "Belchonokk poniżej 14.5 eliminacji na drugiej mapie",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-12 13:00"
         },
         {
@@ -3975,8 +3975,8 @@
           "id": "516266",
           "odds": "1.55",
           "pick": "iM powyżej 13.5 eliminacji na pierwszej mapie",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-12 10:00"
         },
         {
@@ -5741,14 +5741,14 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 58.0,
-        "lost": 42,
-        "pending": 2,
-        "profit": 2.78,
+        "hit_rate": 57.4,
+        "lost": 43,
+        "pending": 1,
+        "profit": 1.78,
         "total": 104,
         "void": 2,
         "won": 58,
-        "yield": 2.8
+        "yield": 1.8
       },
       "tips": [
         {
@@ -5769,8 +5769,8 @@
           "id": "516019",
           "odds": "1.57",
           "pick": "Tyson Fury wygra.",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-12 02:00"
         },
         {
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T20:31:00Z"
+  "updated": "2026-12-12T20:40:37Z"
 }
