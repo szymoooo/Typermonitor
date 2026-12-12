@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.7,
         "lost": 175,
-        "pending": 0,
+        "pending": 1,
         "profit": 20.95,
-        "total": 484,
+        "total": 485,
         "void": 2,
         "won": 307,
         "yield": 4.3
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Motor Lublin - Widzew Łódź",
+          "id": "516399",
+          "odds": "1.62",
+          "pick": "Motor Lublin over 12,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 17:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-05 20:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Juventude - Atletico Mineiro",
-          "id": "488234",
-          "odds": "1.51",
-          "pick": "Ocer 23,5 strzałów w spotkaniu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-05 00:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12530,5 +12530,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T08:50:37Z"
+  "updated": "2026-12-12T09:40:37Z"
 }
