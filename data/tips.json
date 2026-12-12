@@ -6638,14 +6638,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.8,
-        "lost": 30,
-        "pending": 1,
-        "profit": 16.15,
+        "hit_rate": 68.0,
+        "lost": 31,
+        "pending": 0,
+        "profit": 15.15,
         "total": 97,
         "void": 0,
         "won": 66,
-        "yield": 16.8
+        "yield": 15.6
       },
       "tips": [
         {
@@ -6655,8 +6655,8 @@
           "id": "516116",
           "odds": "1.66",
           "pick": "Jeffrey de Graff wygra najwięcej 180 i najwyższy checkout",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-11 23:15"
         },
         {
@@ -9343,14 +9343,36 @@
         "excluded": 0,
         "hit_rate": 62.0,
         "lost": 27,
-        "pending": 0,
+        "pending": 2,
         "profit": -1.15,
-        "total": 74,
+        "total": 76,
         "void": 3,
         "won": 44,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Manchester City - Chelsea",
+          "id": "516387",
+          "odds": "1.58",
+          "pick": "Elliot Anderson powyżej 1.5 fauli na zawodniku",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 18:30"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Liverpool - Leeds United",
+          "id": "516384",
+          "odds": "1.50",
+          "pick": "Liverpool 1.połowa powyżej 1.5 rzutów rożnych + Jayden Bogle (Leeds) powyżej 0.5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-12 16:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12508,5 +12530,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-11T22:31:09Z"
+  "updated": "2026-12-12T08:50:37Z"
 }
