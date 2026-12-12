@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 765,
-        "pending": 1,
+        "pending": 2,
         "profit": -32.54,
-        "total": 1936,
+        "total": 1937,
         "void": 9,
         "won": 1161,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Piłka nożna",
+          "event": "Psv - Telstar",
+          "id": "516625",
+          "odds": "1.91",
+          "pick": "over 11,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 12:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-04 01:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Villarreal- PSG",
-          "id": "506666",
-          "odds": "1.50",
-          "pick": "over 7,5 rr w meczu + over 3,5 rr 2 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-03 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-12T22:50:35Z"
+  "updated": "2026-12-12T23:30:55Z"
 }
