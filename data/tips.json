@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 63.5,
         "lost": 27,
-        "pending": 1,
+        "pending": 2,
         "profit": 0.53,
-        "total": 78,
+        "total": 79,
         "void": 3,
         "won": 47,
         "yield": 0.7
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Atalanta - Genoa",
+          "id": "516866",
+          "odds": "1.54",
+          "pick": "Poniżej 24.5 fauli w meczu + powyżej 1.5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-14 18:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12596,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T21:50:37Z"
+  "updated": "2026-12-13T22:10:38Z"
 }
