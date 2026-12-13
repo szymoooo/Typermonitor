@@ -361,12 +361,12 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 175,
-        "pending": 1,
-        "profit": 21.57,
+        "pending": 0,
+        "profit": 22.15,
         "total": 486,
         "void": 2,
-        "won": 308,
-        "yield": 4.5
+        "won": 309,
+        "yield": 4.6
       },
       "tips": [
         {
@@ -376,8 +376,8 @@
           "id": "516601",
           "odds": "1.58",
           "pick": "River Plate over 12,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-12 23:00"
         },
         {
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T08:30:55Z"
+  "updated": "2026-12-13T09:30:56Z"
 }
