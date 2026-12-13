@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 765,
-        "pending": 2,
+        "pending": 3,
         "profit": -32.54,
-        "total": 1937,
+        "total": 1938,
         "void": 9,
         "won": 1161,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Chicago Bulls - Houston Rockets",
+          "id": "516847",
+          "odds": "1.50",
+          "pick": "over 219,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-14 00:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-04 16:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Internacional - Coritiba",
-          "id": "506802",
-          "odds": "1.57",
-          "pick": "over 4,5 rr 1 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-04 01:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12585,5 +12585,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T19:10:40Z"
+  "updated": "2026-12-13T19:20:45Z"
 }
