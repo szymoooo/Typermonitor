@@ -11093,14 +11093,25 @@
         "excluded": 0,
         "hit_rate": 65.3,
         "lost": 17,
-        "pending": 1,
+        "pending": 2,
         "profit": 2.46,
-        "total": 51,
+        "total": 52,
         "void": 1,
         "won": 32,
         "yield": 5.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Inna",
+          "event": "La Bouliere J / Partain M - Andersson E / Holting Nilsson J",
+          "id": "516712",
+          "odds": "1.72",
+          "pick": "Andersson E / Holting Nilsson J",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 16:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12563,5 +12574,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T10:20:40Z"
+  "updated": "2026-12-13T10:30:52Z"
 }
