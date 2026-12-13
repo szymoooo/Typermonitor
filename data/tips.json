@@ -3052,14 +3052,25 @@
         "excluded": 0,
         "hit_rate": 64.5,
         "lost": 44,
-        "pending": 1,
+        "pending": 2,
         "profit": 2.9,
-        "total": 126,
+        "total": 127,
         "void": 1,
         "won": 80,
         "yield": 2.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Ingolstadt vs Fortuna Koln",
+          "id": "516669",
+          "odds": "1.59",
+          "pick": "Ingolstadt powyżej 4.5 RR",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-13 16:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3928,17 +3939,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-09-06 15:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Shenzhen vs Shanghai Port",
-          "id": "492831",
-          "odds": "1.55",
-          "pick": "Shanghai strzeli gola + wykona over 3.5 RR",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-28 14:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/33250/"
@@ -12552,5 +12552,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T08:20:39Z"
+  "updated": "2026-12-13T08:30:55Z"
 }
