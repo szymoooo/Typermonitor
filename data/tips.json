@@ -10218,12 +10218,12 @@
         "excluded": 0,
         "hit_rate": 68.1,
         "lost": 235,
-        "pending": 1,
-        "profit": 107.48,
+        "pending": 0,
+        "profit": 108.28,
         "total": 745,
         "void": 8,
-        "won": 501,
-        "yield": 14.6
+        "won": 502,
+        "yield": 14.7
       },
       "tips": [
         {
@@ -10233,8 +10233,8 @@
           "id": "516619",
           "odds": "1.80",
           "pick": "Osasuna liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 21:00"
         },
         {
@@ -12596,5 +12596,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T21:30:52Z"
+  "updated": "2026-12-13T21:50:37Z"
 }
