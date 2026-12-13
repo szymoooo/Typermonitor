@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 64.8,
+        "hit_rate": 65.1,
         "lost": 44,
-        "pending": 2,
-        "profit": 3.48,
+        "pending": 1,
+        "profit": 4.07,
         "total": 128,
         "void": 1,
-        "won": 81,
-        "yield": 2.8
+        "won": 82,
+        "yield": 3.2
       },
       "tips": [
         {
@@ -3078,8 +3078,8 @@
           "id": "516669",
           "odds": "1.59",
           "pick": "Ingolstadt powyżej 4.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 16:30"
         },
         {
@@ -10216,14 +10216,14 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.2,
-        "lost": 234,
-        "pending": 2,
-        "profit": 108.48,
+        "hit_rate": 68.1,
+        "lost": 235,
+        "pending": 1,
+        "profit": 107.48,
         "total": 745,
         "void": 8,
         "won": 501,
-        "yield": 14.8
+        "yield": 14.6
       },
       "tips": [
         {
@@ -10244,8 +10244,8 @@
           "id": "516617",
           "odds": "1.90",
           "pick": "Bournemouth liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-13 15:00"
         },
         {
@@ -11113,14 +11113,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.0,
+        "hit_rate": 66.7,
         "lost": 17,
-        "pending": 1,
-        "profit": 3.18,
+        "pending": 0,
+        "profit": 3.9,
         "total": 52,
         "void": 1,
-        "won": 33,
-        "yield": 6.4
+        "won": 34,
+        "yield": 7.6
       },
       "tips": [
         {
@@ -11130,8 +11130,8 @@
           "id": "516712",
           "odds": "1.72",
           "pick": "Andersson E / Holting Nilsson J",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 16:00"
         },
         {
@@ -12596,5 +12596,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T20:50:41Z"
+  "updated": "2026-12-13T21:20:38Z"
 }
