@@ -2154,12 +2154,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.3,
-        "lost": 765,
-        "pending": 3,
-        "profit": -32.54,
+        "lost": 766,
+        "pending": 1,
+        "profit": -32.89,
         "total": 1938,
         "void": 9,
-        "won": 1161,
+        "won": 1162,
         "yield": -1.7
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "516625",
           "odds": "1.91",
           "pick": "over 11,5 rr",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-13 12:15"
         },
         {
@@ -2192,8 +2192,8 @@
           "id": "516534",
           "odds": "1.65",
           "pick": "over 5,5 rr + over 5,5 kartek",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 12:30"
         },
         {
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 64.5,
+        "hit_rate": 64.8,
         "lost": 44,
-        "pending": 3,
-        "profit": 2.9,
+        "pending": 2,
+        "profit": 3.48,
         "total": 128,
         "void": 1,
-        "won": 80,
-        "yield": 2.3
+        "won": 81,
+        "yield": 2.8
       },
       "tips": [
         {
@@ -3089,8 +3089,8 @@
           "id": "516666",
           "odds": "1.58",
           "pick": "Furth powyżej 4.5 RR",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 13:30"
         },
         {
@@ -11113,14 +11113,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.3,
+        "hit_rate": 66.0,
         "lost": 17,
-        "pending": 2,
-        "profit": 2.46,
+        "pending": 1,
+        "profit": 3.18,
         "total": 52,
         "void": 1,
-        "won": 32,
-        "yield": 5.0
+        "won": 33,
+        "yield": 6.4
       },
       "tips": [
         {
@@ -11141,8 +11141,8 @@
           "id": "516706",
           "odds": "1.72",
           "pick": "1.Set - liczba punktów: +37.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-13 13:00"
         },
         {
@@ -12596,5 +12596,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-13T20:20:42Z"
+  "updated": "2026-12-13T20:50:41Z"
 }
