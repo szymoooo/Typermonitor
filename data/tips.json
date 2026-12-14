@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
+        "hit_rate": 61.1,
         "lost": 270,
-        "pending": 1,
-        "profit": 14.02,
+        "pending": 0,
+        "profit": 14.67,
         "total": 706,
         "void": 12,
-        "won": 423,
-        "yield": 2.0
+        "won": 424,
+        "yield": 2.1
       },
       "tips": [
         {
@@ -1273,8 +1273,8 @@
           "id": "516993",
           "odds": "1.65",
           "pick": "Shane Pinto ilość strzałów celnych +1,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-14 20:00"
         },
         {
@@ -2154,9 +2154,9 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.3,
-        "lost": 766,
-        "pending": 2,
-        "profit": -32.39,
+        "lost": 767,
+        "pending": 1,
+        "profit": -33.39,
         "total": 1940,
         "void": 9,
         "won": 1163,
@@ -2181,8 +2181,8 @@
           "id": "516933",
           "odds": "1.57",
           "pick": "over 3,5 goli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-14 20:00"
         },
         {
@@ -3050,14 +3050,14 @@
       "name": "Typer Mateusz Kosmala",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.1,
-        "lost": 44,
-        "pending": 1,
-        "profit": 4.07,
+        "hit_rate": 64.6,
+        "lost": 45,
+        "pending": 0,
+        "profit": 3.07,
         "total": 128,
         "void": 1,
         "won": 82,
-        "yield": 3.2
+        "yield": 2.4
       },
       "tips": [
         {
@@ -3067,8 +3067,8 @@
           "id": "516842",
           "odds": "1.74",
           "pick": "Sochaux powyżej 4.5 RR",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-14 20:45"
         },
         {
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T20:30:56Z"
+  "updated": "2026-12-14T21:50:36Z"
 }
