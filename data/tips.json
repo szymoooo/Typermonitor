@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 766,
-        "pending": 2,
-        "profit": -32.89,
+        "pending": 1,
+        "profit": -32.39,
         "total": 1939,
         "void": 9,
-        "won": 1162,
+        "won": 1163,
         "yield": -1.7
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "516847",
           "odds": "1.50",
           "pick": "over 219,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-14 00:00"
         },
         {
@@ -11713,14 +11713,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.4,
+        "hit_rate": 62.5,
         "lost": 189,
-        "pending": 3,
-        "profit": 21.31,
+        "pending": 1,
+        "profit": 24.41,
         "total": 509,
         "void": 4,
-        "won": 313,
-        "yield": 4.2
+        "won": 315,
+        "yield": 4.8
       },
       "tips": [
         {
@@ -11741,8 +11741,8 @@
           "id": "516857",
           "odds": "2.05",
           "pick": "Zwycięzca (z dogrywką): Gimnasia Esgrima Comodoro Rivadavia",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-14 01:10"
         },
         {
@@ -11752,8 +11752,8 @@
           "id": "516853",
           "odds": "3.05",
           "pick": "Zwycięzca (z dogrywką): Obera Tenis Club",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-14 01:00"
         },
         {
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T18:50:45Z"
+  "updated": "2026-12-14T19:20:43Z"
 }
