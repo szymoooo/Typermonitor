@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.1,
         "lost": 270,
-        "pending": 1,
+        "pending": 2,
         "profit": 14.67,
-        "total": 707,
+        "total": 708,
         "void": 12,
         "won": 424,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Colorado Avalanche vs Utah Mammoth",
+          "id": "517083",
+          "odds": "1.50",
+          "pick": "Artturi Lehkonen ilość strzałów celnych +1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 03:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-17 04:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Legia vs Anwil",
-          "id": "502880",
-          "odds": "1.50",
-          "pick": "Kuba Piśla ilość trafionych trójek +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-16 18:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12618,5 +12618,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T23:10:44Z"
+  "updated": "2026-12-14T23:20:37Z"
 }
