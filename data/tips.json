@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 175,
-        "pending": 0,
+        "pending": 1,
         "profit": 22.15,
-        "total": 486,
+        "total": 487,
         "void": 2,
         "won": 309,
         "yield": 4.6
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Espanyol - Celta Vigo",
+          "id": "516975",
+          "odds": "1.60",
+          "pick": "Celta under 13,5 fauli w spotkaniu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-14 21:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-07 20:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Teplice - Viktoria Pilzno",
-          "id": "488737",
-          "odds": "1.70",
-          "pick": "Teplice over 12,5 fauli",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-08 17:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T12:31:06Z"
+  "updated": "2026-12-14T15:40:46Z"
 }
