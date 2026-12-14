@@ -9341,14 +9341,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.5,
+        "hit_rate": 64.0,
         "lost": 27,
-        "pending": 2,
-        "profit": 0.53,
+        "pending": 1,
+        "profit": 1.07,
         "total": 79,
         "void": 3,
-        "won": 47,
-        "yield": 0.7
+        "won": 48,
+        "yield": 1.4
       },
       "tips": [
         {
@@ -9358,8 +9358,8 @@
           "id": "516866",
           "odds": "1.54",
           "pick": "Poniżej 24.5 fauli w meczu + powyżej 1.5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-14 18:30"
         },
         {
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T19:20:43Z"
+  "updated": "2026-12-14T19:30:56Z"
 }
