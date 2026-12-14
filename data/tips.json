@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 766,
-        "pending": 1,
+        "pending": 2,
         "profit": -32.39,
-        "total": 1939,
+        "total": 1940,
         "void": 9,
         "won": 1163,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Piłka nożna",
+          "event": "Colchester u21 - Coventry u21",
+          "id": "517039",
+          "odds": "1.50",
+          "pick": "over 3,5 goli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 14:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-05 18:45"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Sao Paulo - Corinthians",
-          "id": "507047",
-          "odds": "1.62",
-          "pick": "Bet Architekt over 0,5 gola w meczu / over 1,5 kartek 1 połowa",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-05 01:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T19:30:56Z"
+  "updated": "2026-12-14T20:30:56Z"
 }
