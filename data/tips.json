@@ -10229,14 +10229,25 @@
         "excluded": 0,
         "hit_rate": 68.1,
         "lost": 235,
-        "pending": 0,
+        "pending": 1,
         "profit": 108.28,
-        "total": 745,
+        "total": 746,
         "void": 8,
         "won": 502,
         "yield": 14.7
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "SL Benfica - SC Braga",
+          "id": "516981",
+          "odds": "1.55",
+          "pick": "SC Braga liczba fauli +14,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-14 21:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -11105,17 +11116,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-03-19 18:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Bahia - RB Bragantino",
-          "id": "455624",
-          "odds": "1.97",
-          "pick": "Liczba fauli RB Bragantino +15,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-18 23:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T15:40:46Z"
+  "updated": "2026-12-14T16:10:53Z"
 }
