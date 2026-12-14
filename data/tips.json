@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 270,
-        "pending": 0,
+        "pending": 1,
         "profit": 14.02,
-        "total": 705,
+        "total": 706,
         "void": 12,
         "won": 423,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "Ottawa Senators vs Buffalo Sabres",
+          "id": "516993",
+          "odds": "1.65",
+          "pick": "Shane Pinto ilość strzałów celnych +1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-14 20:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-16 02:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Hokej",
-          "event": "Washington Capitals vs Montreal Canadiens",
-          "id": "502510",
-          "odds": "1.60",
-          "pick": "Charlie Lindgren ilość obronionych strzałów 22+",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-15 01:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12607,5 +12607,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T16:10:53Z"
+  "updated": "2026-12-14T17:01:24Z"
 }
