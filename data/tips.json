@@ -6640,14 +6640,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 31,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.15,
-        "total": 97,
+        "total": 98,
         "void": 0,
         "won": 66,
         "yield": 15.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Justin Hood - Daniel Larsson",
+          "id": "517165",
+          "odds": "1.53",
+          "pick": "Justin Hood wygra i więcej 180",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 13:45"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7516,17 +7527,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-12-23 20:10"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Dart",
-          "event": "Daryl Gurney - Callan Rydz",
-          "id": "428713",
-          "odds": "1.53",
-          "pick": "Daryl Gurney Najwyższy Checkout powyżej 100,5",
-          "result": 1,
-          "settled": true,
-          "when": "2025-12-23 14:40"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12629,5 +12629,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T09:30:38Z"
+  "updated": "2026-12-15T12:00:53Z"
 }
