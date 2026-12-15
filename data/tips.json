@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 767,
-        "pending": 1,
+        "pending": 2,
         "profit": -32.89,
-        "total": 1941,
+        "total": 1942,
         "void": 9,
         "won": 1164,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Piłka ręczna",
+          "event": "GOG - Mors",
+          "id": "517260",
+          "odds": "1.72",
+          "pick": "over 63,5 goli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 19:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-06 20:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Bolivar - Real Potosi",
-          "id": "507311",
-          "odds": "1.51",
-          "pick": "over 8,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-06 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12651,5 +12651,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T20:10:31Z"
+  "updated": "2026-12-15T21:00:50Z"
 }
