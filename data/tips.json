@@ -11126,14 +11126,25 @@
         "excluded": 0,
         "hit_rate": 66.7,
         "lost": 17,
-        "pending": 1,
+        "pending": 2,
         "profit": 3.9,
-        "total": 53,
+        "total": 54,
         "void": 1,
         "won": 34,
         "yield": 7.6
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Warta Zawiercie - Foolad Sirjan Iranian",
+          "id": "517131",
+          "odds": "1.90",
+          "pick": "Dokładny wynik 3:0",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 19:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12618,5 +12629,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-14T23:20:37Z"
+  "updated": "2026-12-15T09:30:38Z"
 }
