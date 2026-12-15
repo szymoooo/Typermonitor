@@ -9343,14 +9343,25 @@
         "excluded": 0,
         "hit_rate": 64.0,
         "lost": 27,
-        "pending": 1,
+        "pending": 2,
         "profit": 1.07,
-        "total": 79,
+        "total": 80,
         "void": 3,
         "won": 48,
         "yield": 1.4
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Concordia - Steaua Bukareszt",
+          "id": "517203",
+          "odds": "1.54",
+          "pick": "Powyżej 2.5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 18:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -12629,5 +12640,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T12:40:29Z"
+  "updated": "2026-12-15T16:10:29Z"
 }
