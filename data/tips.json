@@ -9354,10 +9354,10 @@
         "excluded": 0,
         "hit_rate": 64.0,
         "lost": 27,
-        "pending": 2,
+        "pending": 1,
         "profit": 1.07,
         "total": 80,
-        "void": 3,
+        "void": 4,
         "won": 48,
         "yield": 1.4
       },
@@ -9391,8 +9391,8 @@
           "id": "516858",
           "odds": "1.50",
           "pick": "Sandro Tonali (Tottenham) powyżej 0.5 popełnionych fauli + powyżej 2.5 kartek w meczu",
-          "result": null,
-          "settled": false,
+          "result": 0,
+          "settled": true,
           "when": "2026-12-14 21:00"
         },
         {
@@ -10249,14 +10249,14 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.1,
-        "lost": 235,
-        "pending": 1,
-        "profit": 108.28,
+        "hit_rate": 68.0,
+        "lost": 236,
+        "pending": 0,
+        "profit": 107.28,
         "total": 746,
         "void": 8,
         "won": 502,
-        "yield": 14.7
+        "yield": 14.5
       },
       "tips": [
         {
@@ -10266,8 +10266,8 @@
           "id": "516981",
           "odds": "1.55",
           "pick": "SC Braga liczba fauli +14,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-14 21:15"
         },
         {
@@ -12651,5 +12651,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T17:10:37Z"
+  "updated": "2026-12-15T17:40:28Z"
 }
