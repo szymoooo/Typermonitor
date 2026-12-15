@@ -1256,14 +1256,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.1,
-        "lost": 270,
-        "pending": 2,
-        "profit": 14.67,
+        "hit_rate": 60.9,
+        "lost": 272,
+        "pending": 0,
+        "profit": 12.67,
         "total": 708,
         "void": 12,
         "won": 424,
-        "yield": 2.1
+        "yield": 1.8
       },
       "tips": [
         {
@@ -1273,8 +1273,8 @@
           "id": "517083",
           "odds": "1.50",
           "pick": "Artturi Lehkonen ilość strzałów celnych +1,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-15 03:00"
         },
         {
@@ -1284,8 +1284,8 @@
           "id": "517078",
           "odds": "1.60",
           "pick": "Arber Xhekaj ilość Hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-15 01:30"
         },
         {
@@ -12651,5 +12651,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T17:50:33Z"
+  "updated": "2026-12-15T18:00:47Z"
 }
