@@ -2155,11 +2155,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 767,
-        "pending": 2,
-        "profit": -33.39,
+        "pending": 1,
+        "profit": -32.89,
         "total": 1941,
         "void": 9,
-        "won": 1163,
+        "won": 1164,
         "yield": -1.7
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "517039",
           "odds": "1.50",
           "pick": "over 3,5 goli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-15 14:00"
         },
         {
@@ -12651,5 +12651,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T18:00:47Z"
+  "updated": "2026-12-15T18:30:43Z"
 }
