@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 767,
-        "pending": 1,
+        "pending": 2,
         "profit": -33.39,
-        "total": 1940,
+        "total": 1941,
         "void": 9,
         "won": 1163,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Manchester City- Bradford City",
+          "id": "517169",
+          "odds": "1.61",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-15 21:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-06 00:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "KuPS - Gent",
-          "id": "507159",
-          "odds": "1.55",
-          "pick": "over 2,5 rr 1 połowa + over 8,5 rr w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-05 18:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12629,5 +12629,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T12:00:53Z"
+  "updated": "2026-12-15T12:40:29Z"
 }
