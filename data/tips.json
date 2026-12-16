@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 768,
-        "pending": 3,
+        "pending": 4,
         "profit": -33.89,
-        "total": 1944,
+        "total": 1945,
         "void": 9,
         "won": 1164,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "Owen Sound Attack - Flint Firebirds",
+          "id": "517452",
+          "odds": "1.52",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-17 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-08 00:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Rezekne - FK Smiltene",
-          "id": "507673",
-          "odds": "1.63",
-          "pick": "over 3,5 goli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-07 12:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T21:20:33Z"
+  "updated": "2026-12-16T21:40:29Z"
 }
