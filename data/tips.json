@@ -2154,12 +2154,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 768,
-        "pending": 4,
-        "profit": -33.89,
+        "lost": 769,
+        "pending": 2,
+        "profit": -34.17,
         "total": 1945,
         "void": 9,
-        "won": 1164,
+        "won": 1165,
         "yield": -1.8
       },
       "tips": [
@@ -2192,8 +2192,8 @@
           "id": "517338",
           "odds": "1.55",
           "pick": "over 3,5 rr 1 poł. + over 8,5 rr w meczu",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-16 21:00"
         },
         {
@@ -2203,8 +2203,8 @@
           "id": "517260",
           "odds": "1.72",
           "pick": "over 63,5 goli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-16 19:00"
         },
         {
@@ -6638,14 +6638,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.4,
-        "lost": 31,
-        "pending": 2,
-        "profit": 15.68,
+        "hit_rate": 68.0,
+        "lost": 32,
+        "pending": 0,
+        "profit": 15.34,
         "total": 100,
         "void": 0,
-        "won": 67,
-        "yield": 16.0
+        "won": 68,
+        "yield": 15.3
       },
       "tips": [
         {
@@ -6655,8 +6655,8 @@
           "id": "517339",
           "odds": "1.66",
           "pick": "Sedlacek wygra z handicapem -2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-16 20:15"
         },
         {
@@ -6666,8 +6666,8 @@
           "id": "517337",
           "odds": "1.53",
           "pick": "Najwyższy checkout ponizej 130,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-16 21:15"
         },
         {
@@ -9354,10 +9354,10 @@
         "excluded": 0,
         "hit_rate": 63.2,
         "lost": 28,
-        "pending": 1,
+        "pending": 0,
         "profit": 0.07,
         "total": 81,
-        "void": 4,
+        "void": 5,
         "won": 48,
         "yield": 0.1
       },
@@ -9369,8 +9369,8 @@
           "id": "517403",
           "odds": "1.50",
           "pick": "Florian Wirtz powyżej 0.5 celnych strzałów",
-          "result": null,
-          "settled": false,
+          "result": 0,
+          "settled": true,
           "when": "2026-12-16 21:00"
         },
         {
@@ -11146,14 +11146,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.9,
-        "lost": 17,
-        "pending": 1,
-        "profit": 5.3,
+        "hit_rate": 66.7,
+        "lost": 18,
+        "pending": 0,
+        "profit": 4.3,
         "total": 55,
         "void": 1,
         "won": 36,
-        "yield": 10.0
+        "yield": 8.0
       },
       "tips": [
         {
@@ -11163,8 +11163,8 @@
           "id": "517325",
           "odds": "3.77",
           "pick": "1 + 1.set liczba pkt (+44.5) + liczba punktów (+180.5)",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-16 19:30"
         },
         {
@@ -11770,12 +11770,12 @@
         "excluded": 0,
         "hit_rate": 62.6,
         "lost": 189,
-        "pending": 2,
-        "profit": 24.97,
+        "pending": 1,
+        "profit": 25.65,
         "total": 511,
         "void": 4,
-        "won": 316,
-        "yield": 4.9
+        "won": 317,
+        "yield": 5.1
       },
       "tips": [
         {
@@ -11796,8 +11796,8 @@
           "id": "517401",
           "odds": "1.68",
           "pick": "Zwycięzca (z dogrywką): Pallacanestro Forli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-16 20:30"
         },
         {
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T21:40:29Z"
+  "updated": "2026-12-16T22:20:28Z"
 }
