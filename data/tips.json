@@ -359,14 +359,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.9,
-        "lost": 175,
-        "pending": 1,
-        "profit": 22.75,
+        "hit_rate": 63.8,
+        "lost": 176,
+        "pending": 0,
+        "profit": 21.75,
         "total": 488,
         "void": 2,
         "won": 310,
-        "yield": 4.7
+        "yield": 4.5
       },
       "tips": [
         {
@@ -376,8 +376,8 @@
           "id": "517315",
           "odds": "1.78",
           "pick": "Over 21,5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-16 11:00"
         },
         {
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T18:10:28Z"
+  "updated": "2026-12-16T18:30:39Z"
 }
