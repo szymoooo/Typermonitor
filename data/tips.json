@@ -11148,14 +11148,25 @@
         "excluded": 0,
         "hit_rate": 67.9,
         "lost": 17,
-        "pending": 0,
+        "pending": 1,
         "profit": 5.3,
-        "total": 54,
+        "total": 55,
         "void": 1,
         "won": 36,
         "yield": 10.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Warta Zawiercie - Ziraat Bankasi",
+          "id": "517325",
+          "odds": "3.77",
+          "pick": "1 + 1.set liczba pkt (+44.5) + liczba punktów (+180.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 19:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12651,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T08:40:33Z"
+  "updated": "2026-12-16T09:40:38Z"
 }
