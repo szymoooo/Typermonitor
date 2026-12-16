@@ -6640,14 +6640,25 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 31,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.68,
-        "total": 98,
+        "total": 99,
         "void": 0,
         "won": 67,
         "yield": 16.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Raymond van Barneveld",
+          "id": "517337",
+          "odds": "1.53",
+          "pick": "Najwyższy checkout ponizej 130,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 21:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7516,17 +7527,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-12-25 20:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Dart",
-          "event": "Danny Noppert - Justin Hood",
-          "id": "428720",
-          "odds": "1.57",
-          "pick": "Danny Noppert najwyższy checkout powyżej 110,5",
-          "result": 1,
-          "settled": true,
-          "when": "2025-12-23 20:10"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T09:40:38Z"
+  "updated": "2026-12-16T11:40:29Z"
 }
