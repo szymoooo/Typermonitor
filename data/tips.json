@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 767,
-        "pending": 2,
+        "pending": 3,
         "profit": -32.89,
-        "total": 1942,
+        "total": 1943,
         "void": 9,
         "won": 1164,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Psv - Vitesse",
+          "id": "517338",
+          "odds": "1.55",
+          "pick": "over 3,5 rr 1 poł. + over 8,5 rr w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 21:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Piłka ręczna",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-07 11:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Willem - Zwolle",
-          "id": "507434",
-          "odds": "1.55",
-          "pick": "over 3,5 rr 1 połowa + over 8,5 rr w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-06 20:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -6640,14 +6640,25 @@
         "excluded": 0,
         "hit_rate": 68.4,
         "lost": 31,
-        "pending": 1,
+        "pending": 2,
         "profit": 15.68,
-        "total": 99,
+        "total": 100,
         "void": 0,
         "won": 67,
         "yield": 16.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Karel Sedlacek - David Munuya",
+          "id": "517339",
+          "odds": "1.66",
+          "pick": "Sedlacek wygra z handicapem -2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 20:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7516,17 +7527,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-12-27 13:40"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Koszykówka",
-          "event": "Oklahoma City Thunder - San Antonio Spurs",
-          "id": "429140",
-          "odds": "1.54",
-          "pick": "Shai Gilgeous-Alexander powyżej 30pkt",
-          "result": -1,
-          "settled": true,
-          "when": "2025-12-25 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T11:40:29Z"
+  "updated": "2026-12-16T11:50:33Z"
 }
