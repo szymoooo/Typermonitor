@@ -11768,14 +11768,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
+        "hit_rate": 62.6,
         "lost": 189,
-        "pending": 1,
-        "profit": 24.41,
+        "pending": 0,
+        "profit": 24.97,
         "total": 509,
         "void": 4,
-        "won": 315,
-        "yield": 4.8
+        "won": 316,
+        "yield": 4.9
       },
       "tips": [
         {
@@ -11785,8 +11785,8 @@
           "id": "516995",
           "odds": "1.56",
           "pick": "Zwycięzca (włącznie z dogrywką): Val de Seine Basket",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-15 20:00"
         },
         {
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T11:50:33Z"
+  "updated": "2026-12-16T17:40:31Z"
 }
