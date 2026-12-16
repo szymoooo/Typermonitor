@@ -361,14 +361,25 @@
         "excluded": 0,
         "hit_rate": 63.9,
         "lost": 175,
-        "pending": 0,
+        "pending": 1,
         "profit": 22.75,
-        "total": 487,
+        "total": 488,
         "void": 2,
         "won": 310,
         "yield": 4.7
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Piłka nożna",
+          "event": "Kashima - Machida",
+          "id": "517315",
+          "odds": "1.78",
+          "pick": "Over 21,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-16 11:00"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -1237,17 +1248,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-08 21:00"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Piłka nożna",
-          "event": "Cambuur - SBV Excelsior",
-          "id": "488760",
-          "odds": "1.75",
-          "pick": "Excelsior over 11,5 fauli",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-07 20:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -12651,5 +12651,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-15T23:20:28Z"
+  "updated": "2026-12-16T08:40:33Z"
 }
