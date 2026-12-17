@@ -6640,14 +6640,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 32,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.34,
-        "total": 100,
+        "total": 101,
         "void": 0,
         "won": 68,
         "yield": 15.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Jermaine Watiemenna - Jesus Salate",
+          "id": "517542",
+          "odds": "1.57",
+          "pick": "Jermaine Watimenna wygra z handicapem-2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-17 21:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7516,17 +7527,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-12-29 13:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Dart",
-          "event": "Wesley Plaisier",
-          "id": "429503",
-          "odds": "1.62",
-          "pick": "Krzysztof Ratajski handicap 180 +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2025-12-27 13:40"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T11:20:33Z"
+  "updated": "2026-12-17T13:00:50Z"
 }
