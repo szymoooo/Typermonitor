@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 60.9,
         "lost": 272,
-        "pending": 0,
+        "pending": 1,
         "profit": 12.67,
-        "total": 708,
+        "total": 709,
         "void": 12,
         "won": 424,
         "yield": 1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Tampa Bay Lightning vs Calgary Flames",
+          "id": "517639",
+          "odds": "1.55",
+          "pick": "Joel Farabee ilość strzałów celnych +1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2134,17 +2145,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-18 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Anaheim Ducks vs Boston Bruins",
-          "id": "502953",
-          "odds": "1.54",
-          "pick": "Tim Washe ilość Hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-17 04:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -10251,14 +10251,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 236,
-        "pending": 1,
+        "pending": 2,
         "profit": 107.28,
-        "total": 747,
+        "total": 748,
         "void": 8,
         "won": 502,
         "yield": 14.5
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Antwerp - Leuven",
+          "id": "517640",
+          "odds": "1.75",
+          "pick": "Antwerp liczba fauli +12,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 20:45"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -11127,17 +11138,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-04-06 00:30"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Piłka nożna",
-          "event": "Roma - Bologna",
-          "id": "455900",
-          "odds": "1.82",
-          "pick": "Liczba fauli Roma +15,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-03-19 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T21:10:33Z"
+  "updated": "2026-12-17T21:20:30Z"
 }
