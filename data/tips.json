@@ -11148,14 +11148,25 @@
         "excluded": 0,
         "hit_rate": 66.7,
         "lost": 18,
-        "pending": 0,
+        "pending": 1,
         "profit": 4.3,
-        "total": 55,
+        "total": 56,
         "void": 1,
         "won": 36,
         "yield": 8.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Warta Zawiercie - Volei Renata",
+          "id": "517497",
+          "odds": "1.55",
+          "pick": "Punkty - handicap: Zawiercie (-3.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-17 19:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12662,5 +12673,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T07:01:02Z"
+  "updated": "2026-12-17T08:30:38Z"
 }
