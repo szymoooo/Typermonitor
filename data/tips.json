@@ -9354,14 +9354,25 @@
         "excluded": 0,
         "hit_rate": 63.2,
         "lost": 28,
-        "pending": 0,
+        "pending": 1,
         "profit": 0.07,
-        "total": 81,
+        "total": 82,
         "void": 5,
         "won": 48,
         "yield": 0.1
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Wisła Płock - Lech Poznań",
+          "id": "517480",
+          "odds": "1.74",
+          "pick": "Wisła Płock powyżej 2.5 rzutów rożnych + Wisła Płock powyżej 11.5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-17 20:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10230,17 +10241,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-13 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "FC Porto - Benfica",
-          "id": "498136",
-          "odds": "2.57",
-          "pick": "Pepe - powyżej 1.5 fauli zawodnika",
-          "result": -1,
-          "settled": true,
-          "when": "2026-09-20 21:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12662,5 +12662,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-16T22:20:28Z"
+  "updated": "2026-12-17T07:01:02Z"
 }
