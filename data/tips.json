@@ -9352,14 +9352,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.2,
-        "lost": 28,
-        "pending": 1,
-        "profit": 0.07,
+        "hit_rate": 62.3,
+        "lost": 29,
+        "pending": 0,
+        "profit": -0.93,
         "total": 82,
         "void": 5,
         "won": 48,
-        "yield": 0.1
+        "yield": -1.2
       },
       "tips": [
         {
@@ -9369,8 +9369,8 @@
           "id": "517480",
           "odds": "1.74",
           "pick": "Wisła Płock powyżej 2.5 rzutów rożnych + Wisła Płock powyżej 11.5 fauli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-17 20:00"
         },
         {
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T22:00:55Z"
+  "updated": "2026-12-17T22:20:37Z"
 }
