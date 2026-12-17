@@ -1258,14 +1258,25 @@
         "excluded": 0,
         "hit_rate": 60.9,
         "lost": 272,
-        "pending": 1,
+        "pending": 2,
         "profit": 12.67,
-        "total": 709,
+        "total": 710,
         "void": 12,
         "won": 424,
         "yield": 1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Utah Mammoth vs Carolina Hurricanes",
+          "id": "517655",
+          "odds": "1.64",
+          "pick": "Jack McBain ilość Hits +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 03:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2131,17 +2142,6 @@
           "id": "503210",
           "odds": "1.60",
           "pick": "Emil Heineman ilość hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-18 01:00"
-        },
-        {
-          "bookmaker": "Betters",
-          "discipline": "Hokej",
-          "event": "Montreal Canadiens vs Buffalo Sabres",
-          "id": "503168",
-          "odds": "1.65",
-          "pick": "Olej Zellweger ilość strzałów celnych 2+",
           "result": 1,
           "settled": true,
           "when": "2026-10-18 01:00"
@@ -11801,14 +11801,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.6,
+        "hit_rate": 62.7,
         "lost": 189,
-        "pending": 1,
-        "profit": 25.65,
+        "pending": 0,
+        "profit": 26.25,
         "total": 511,
         "void": 4,
-        "won": 317,
-        "yield": 5.1
+        "won": 318,
+        "yield": 5.2
       },
       "tips": [
         {
@@ -11818,8 +11818,8 @@
           "id": "517429",
           "odds": "1.60",
           "pick": "Handicap (z dogrywką): San Lorenzo de Almagro (+9.0)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-17 01:00"
         },
         {
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T21:50:38Z"
+  "updated": "2026-12-17T22:00:55Z"
 }
