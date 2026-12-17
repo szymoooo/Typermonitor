@@ -11148,14 +11148,25 @@
         "excluded": 0,
         "hit_rate": 66.7,
         "lost": 18,
-        "pending": 1,
+        "pending": 2,
         "profit": 4.3,
-        "total": 56,
+        "total": 57,
         "void": 1,
         "won": 36,
         "yield": 8.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "LUK Lublin - Projekt Warszawa",
+          "id": "517509",
+          "odds": "1.50",
+          "pick": "Punkty - handicap: 1 (-3.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 15:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12673,5 +12684,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-17T08:30:38Z"
+  "updated": "2026-12-17T09:20:29Z"
 }
