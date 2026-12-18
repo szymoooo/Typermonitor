@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 770,
-        "pending": 2,
+        "pending": 3,
         "profit": -34.67,
-        "total": 1947,
+        "total": 1948,
         "void": 9,
         "won": 1166,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "London Knights - Soo Greyhounds",
+          "id": "517747",
+          "odds": "1.57",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3031,17 +3042,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-09 19:00"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Hokej",
-          "event": "Oshawa - Brandford",
-          "id": "508050",
-          "odds": "1.53",
-          "pick": "over 5,5 goli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-09 00:05"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T12:50:35Z"
+  "updated": "2026-12-18T15:30:47Z"
 }
