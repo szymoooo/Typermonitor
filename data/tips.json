@@ -7537,14 +7537,25 @@
         "excluded": 0,
         "hit_rate": 61.4,
         "lost": 17,
-        "pending": 0,
+        "pending": 1,
         "profit": 12.46,
-        "total": 44,
+        "total": 45,
         "void": 0,
         "won": 27,
         "yield": 28.3
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "SKS Starogard Gdanski - KKK Mosir Krosno",
+          "id": "517769",
+          "odds": "1.73",
+          "pick": "Sks -3,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 19:00"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -11803,14 +11814,25 @@
         "excluded": 0,
         "hit_rate": 62.7,
         "lost": 189,
-        "pending": 1,
+        "pending": 2,
         "profit": 26.25,
-        "total": 512,
+        "total": 513,
         "void": 4,
         "won": 318,
         "yield": 5.2
       },
       "tips": [
+        {
+          "bookmaker": "AdmiralBet",
+          "discipline": "Koszykówka",
+          "event": "Francja 3. Liga: AS Loon Plage vs  Saint-Chamond Andrezieux-Boutheon Basket-Scabb",
+          "id": "517770",
+          "odds": "1.94",
+          "pick": "Zwycięzca (włącznie z dogrywką): Loon Plage",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 20:00"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -12679,21 +12701,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-27 16:00"
-        },
-        {
-          "bookmaker": "LVBET",
-          "discipline": "Koszykówka",
-          "event": "Klubowe mecze towarzyskie: Leyma Basquet Coruna vs Obradoiro CAB",
-          "id": "492376",
-          "odds": "1.65",
-          "pick": "Zwycięzca (włącznie z dogrywką): Obradoiro CAB",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-25 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T16:00:53Z"
+  "updated": "2026-12-18T17:30:43Z"
 }
