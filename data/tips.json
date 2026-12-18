@@ -6640,14 +6640,25 @@
         "excluded": 0,
         "hit_rate": 68.3,
         "lost": 32,
-        "pending": 0,
+        "pending": 1,
         "profit": 15.91,
-        "total": 101,
+        "total": 102,
         "void": 0,
         "won": 69,
         "yield": 15.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Wiliam O’connor - Lihao Wen",
+          "id": "517717",
+          "odds": "1.67",
+          "pick": "Wiliam O’connor wygra z handicapem -2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 23:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7516,17 +7527,6 @@
           "result": 1,
           "settled": true,
           "when": "2025-12-30 21:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Dart",
-          "event": "Justin Hood - Ryan Meikle",
-          "id": "430132",
-          "odds": "1.57",
-          "pick": "Justin Hood wygra z handicapem setowym -1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2025-12-29 13:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T07:30:40Z"
+  "updated": "2026-12-18T10:58:07Z"
 }
