@@ -1257,12 +1257,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.9,
-        "lost": 272,
-        "pending": 2,
-        "profit": 12.67,
+        "lost": 273,
+        "pending": 0,
+        "profit": 12.22,
         "total": 710,
         "void": 12,
-        "won": 424,
+        "won": 425,
         "yield": 1.8
       },
       "tips": [
@@ -1273,8 +1273,8 @@
           "id": "517655",
           "odds": "1.64",
           "pick": "Jack McBain ilość Hits +2,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-18 03:00"
         },
         {
@@ -1284,8 +1284,8 @@
           "id": "517639",
           "odds": "1.55",
           "pick": "Joel Farabee ilość strzałów celnych +1,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 01:00"
         },
         {
@@ -2154,12 +2154,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 770,
-        "pending": 3,
-        "profit": -34.67,
+        "lost": 771,
+        "pending": 1,
+        "profit": -35.15,
         "total": 1948,
         "void": 9,
-        "won": 1166,
+        "won": 1167,
         "yield": -1.8
       },
       "tips": [
@@ -2181,8 +2181,8 @@
           "id": "517727",
           "odds": "2.25",
           "pick": "over 0,5 goli 1 poł + over 0,5 goli 2 poł + over 2,5 goli w meczu + btts",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-18 20:00"
         },
         {
@@ -2192,8 +2192,8 @@
           "id": "517649",
           "odds": "1.52",
           "pick": "over 1,5 goli 1 tercja",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 01:05"
         },
         {
@@ -9363,14 +9363,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.3,
-        "lost": 29,
-        "pending": 3,
-        "profit": -0.93,
+        "hit_rate": 62.0,
+        "lost": 30,
+        "pending": 1,
+        "profit": -1.43,
         "total": 85,
         "void": 5,
-        "won": 48,
-        "yield": -1.2
+        "won": 49,
+        "yield": -1.8
       },
       "tips": [
         {
@@ -9391,8 +9391,8 @@
           "id": "517692",
           "odds": "1.70",
           "pick": "Upamecano powyżej 0.5 fauli + Olise powyżej 0.5 celnych strzałów",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-18 20:30"
         },
         {
@@ -9402,8 +9402,8 @@
           "id": "517691",
           "odds": "1.50",
           "pick": "Lecce powyżej 2.5 rzutów rożnych + Inter Mediolan powyżej 0.5 gola",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 20:45"
         },
         {
@@ -10261,12 +10261,12 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 68.0,
-        "lost": 236,
-        "pending": 3,
-        "profit": 107.28,
+        "lost": 237,
+        "pending": 1,
+        "profit": 107.03,
         "total": 749,
         "void": 8,
-        "won": 502,
+        "won": 503,
         "yield": 14.5
       },
       "tips": [
@@ -10288,8 +10288,8 @@
           "id": "517640",
           "odds": "1.75",
           "pick": "Antwerp liczba fauli +12,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 20:45"
         },
         {
@@ -10299,8 +10299,8 @@
           "id": "517637",
           "odds": "1.52",
           "pick": "Frosinone liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-18 18:30"
         },
         {
@@ -12717,5 +12717,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T22:00:46Z"
+  "updated": "2026-12-18T22:30:42Z"
 }
