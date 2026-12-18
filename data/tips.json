@@ -2155,14 +2155,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 770,
-        "pending": 1,
+        "pending": 2,
         "profit": -34.67,
-        "total": 1946,
+        "total": 1947,
         "void": 9,
         "won": 1166,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Telstar - Willem || Tilburg",
+          "id": "517727",
+          "odds": "2.25",
+          "pick": "over 0,5 goli 1 poł + over 0,5 goli 2 poł + over 2,5 goli w meczu + btts",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-18 20:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -3031,17 +3042,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-09 00:05"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Raufoss - Egersund",
-          "id": "507863",
-          "odds": "1.53",
-          "pick": "Bet Architekt over 0,5 goli 1 połowa / over 2,5 goli w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-08 13:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12695,5 +12695,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T10:58:07Z"
+  "updated": "2026-12-18T12:50:35Z"
 }
