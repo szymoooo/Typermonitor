@@ -7535,14 +7535,14 @@
       "name": "Typer Czoker Basket",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.4,
+        "hit_rate": 62.2,
         "lost": 17,
-        "pending": 1,
-        "profit": 12.46,
+        "pending": 0,
+        "profit": 13.19,
         "total": 45,
         "void": 0,
-        "won": 27,
-        "yield": 28.3
+        "won": 28,
+        "yield": 29.3
       },
       "tips": [
         {
@@ -7552,8 +7552,8 @@
           "id": "517769",
           "odds": "1.73",
           "pick": "Sks -3,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 19:00"
         },
         {
@@ -11824,13 +11824,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 62.7,
-        "lost": 189,
-        "pending": 2,
-        "profit": 26.25,
+        "lost": 190,
+        "pending": 0,
+        "profit": 26.19,
         "total": 513,
         "void": 4,
-        "won": 318,
-        "yield": 5.2
+        "won": 319,
+        "yield": 5.1
       },
       "tips": [
         {
@@ -11840,8 +11840,8 @@
           "id": "517770",
           "odds": "1.94",
           "pick": "Zwycięzca (włącznie z dogrywką): Loon Plage",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 20:00"
         },
         {
@@ -11851,8 +11851,8 @@
           "id": "517751",
           "odds": "1.85",
           "pick": "Zwycięzca (z dogrywką): Caen Basket Calvados",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-18 20:00"
         },
         {
@@ -12717,5 +12717,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T22:30:42Z"
+  "updated": "2026-12-18T22:40:32Z"
 }
