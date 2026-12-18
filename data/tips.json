@@ -6638,14 +6638,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.3,
+        "hit_rate": 68.6,
         "lost": 32,
-        "pending": 1,
-        "profit": 15.91,
+        "pending": 0,
+        "profit": 16.58,
         "total": 102,
         "void": 0,
-        "won": 69,
-        "yield": 15.8
+        "won": 70,
+        "yield": 16.3
       },
       "tips": [
         {
@@ -6655,8 +6655,8 @@
           "id": "517717",
           "odds": "1.67",
           "pick": "Wiliam O’connor wygra z handicapem -2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-18 23:15"
         },
         {
@@ -12717,5 +12717,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T22:40:32Z"
+  "updated": "2026-12-18T23:00:48Z"
 }
