@@ -11845,14 +11845,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.7,
+        "hit_rate": 62.8,
         "lost": 190,
-        "pending": 2,
-        "profit": 26.19,
+        "pending": 0,
+        "profit": 27.8,
         "total": 515,
         "void": 4,
-        "won": 319,
-        "yield": 5.1
+        "won": 321,
+        "yield": 5.4
       },
       "tips": [
         {
@@ -11862,8 +11862,8 @@
           "id": "517957",
           "odds": "1.78",
           "pick": "Zwycięzca (z dogrywką): Super Flavor Milano",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 20:30"
         },
         {
@@ -11873,8 +11873,8 @@
           "id": "517955",
           "odds": "1.83",
           "pick": "Zwycięzca (z dogrywką): Cantu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 20:30"
         },
         {
@@ -12739,5 +12739,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T21:40:33Z"
+  "updated": "2026-12-19T22:10:39Z"
 }
