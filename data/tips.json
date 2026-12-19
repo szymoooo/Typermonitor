@@ -1267,14 +1267,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.9,
-        "lost": 273,
-        "pending": 1,
-        "profit": 12.22,
+        "hit_rate": 60.8,
+        "lost": 274,
+        "pending": 0,
+        "profit": 11.22,
         "total": 711,
         "void": 12,
         "won": 425,
-        "yield": 1.8
+        "yield": 1.6
       },
       "tips": [
         {
@@ -1284,8 +1284,8 @@
           "id": "517905",
           "odds": "1.65",
           "pick": "Joel Farabee ilość strzałów celnych +1,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-19 19:00"
         },
         {
@@ -2165,13 +2165,13 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 771,
-        "pending": 3,
-        "profit": -35.15,
+        "lost": 772,
+        "pending": 2,
+        "profit": -36.15,
         "total": 1950,
         "void": 9,
         "won": 1167,
-        "yield": -1.8
+        "yield": -1.9
       },
       "tips": [
         {
@@ -2203,8 +2203,8 @@
           "id": "517747",
           "odds": "1.57",
           "pick": "over 1,5 goli 1 tercja",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-19 01:00"
         },
         {
@@ -6649,14 +6649,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.6,
+        "hit_rate": 68.9,
         "lost": 32,
-        "pending": 1,
-        "profit": 16.58,
+        "pending": 0,
+        "profit": 17.18,
         "total": 103,
         "void": 0,
-        "won": 70,
-        "yield": 16.3
+        "won": 71,
+        "yield": 16.7
       },
       "tips": [
         {
@@ -6666,8 +6666,8 @@
           "id": "517903",
           "odds": "1.60",
           "pick": "Dave Chisnall wygra z handicapem -2,5?",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 14:30"
         },
         {
@@ -11168,14 +11168,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 64.3,
+        "hit_rate": 65.5,
         "lost": 20,
-        "pending": 3,
-        "profit": 2.3,
+        "pending": 1,
+        "profit": 3.55,
         "total": 60,
         "void": 1,
-        "won": 36,
-        "yield": 4.1
+        "won": 38,
+        "yield": 6.1
       },
       "tips": [
         {
@@ -11196,8 +11196,8 @@
           "id": "517794",
           "odds": "1.75",
           "pick": "Dokładny wynik 3:0",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 15:00"
         },
         {
@@ -11218,8 +11218,8 @@
           "id": "517509",
           "odds": "1.50",
           "pick": "Punkty - handicap: 1 (-3.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 15:00"
         },
         {
@@ -12739,5 +12739,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T19:10:48Z"
+  "updated": "2026-12-19T20:50:43Z"
 }
