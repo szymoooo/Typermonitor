@@ -25,14 +25,25 @@
         "excluded": 0,
         "hit_rate": 58.6,
         "lost": 12,
-        "pending": 0,
+        "pending": 1,
         "profit": 6.66,
-        "total": 29,
+        "total": 30,
         "void": 0,
         "won": 17,
         "yield": 23.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Barcelona - Real Sociedad",
+          "id": "517880",
+          "odds": "1.59",
+          "pick": "Każda z drużyn powyżej X rzutów rożnych - over 2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -12717,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-18T23:00:48Z"
+  "updated": "2026-12-19T10:10:30Z"
 }
