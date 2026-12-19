@@ -11836,14 +11836,25 @@
         "excluded": 0,
         "hit_rate": 62.7,
         "lost": 190,
-        "pending": 1,
+        "pending": 2,
         "profit": 26.19,
-        "total": 514,
+        "total": 515,
         "void": 4,
         "won": 319,
         "yield": 5.1
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "Włochy 2. Liga: Super Flavor Milano vs Elachem Vigevano 1955",
+          "id": "517957",
+          "odds": "1.78",
+          "pick": "Zwycięzca (z dogrywką): Super Flavor Milano",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 20:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Koszykówka",
@@ -12712,21 +12723,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-28 20:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Koszykówka",
-          "event": "Prekwalifikację Mistrzostw Europy 2029: Belgia vs Czechy",
-          "id": "492786",
-          "odds": "1.85",
-          "pick": "Zwycięzca (włącznie z dogrywką): Czechy",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-27 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T15:50:36Z"
+  "updated": "2026-12-19T16:00:50Z"
 }
