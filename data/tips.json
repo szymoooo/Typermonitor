@@ -2166,14 +2166,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 771,
-        "pending": 1,
+        "pending": 2,
         "profit": -35.15,
-        "total": 1948,
+        "total": 1949,
         "void": 9,
         "won": 1167,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Bayer L - Eintracht F",
+          "id": "517889",
+          "odds": "4.00",
+          "pick": "over 3,5 goli + over 3,5 kartek + Leverkusen kartka 1 poł + Leverkusen over 1,5 kartek w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 15:30"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -3042,17 +3053,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-10 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Kristiansund- Valerenga",
-          "id": "508184",
-          "odds": "1.50",
-          "pick": "over 3.5 rr 1 połowa + over 9,5 rr w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-09 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12728,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T10:10:30Z"
+  "updated": "2026-12-19T11:10:52Z"
 }
