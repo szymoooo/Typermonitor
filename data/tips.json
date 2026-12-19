@@ -1269,14 +1269,25 @@
         "excluded": 0,
         "hit_rate": 60.9,
         "lost": 273,
-        "pending": 0,
+        "pending": 1,
         "profit": 12.22,
-        "total": 710,
+        "total": 711,
         "void": 12,
         "won": 425,
         "yield": 1.8
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "Florida Panthers vs Calgary Flames",
+          "id": "517905",
+          "odds": "1.65",
+          "pick": "Joel Farabee ilość strzałów celnych +1,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 19:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2145,17 +2156,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-19 00:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Toronto Maple Leafs vs NY Islanders",
-          "id": "503210",
-          "odds": "1.60",
-          "pick": "Emil Heineman ilość hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-18 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -12728,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T12:20:37Z"
+  "updated": "2026-12-19T12:30:46Z"
 }
