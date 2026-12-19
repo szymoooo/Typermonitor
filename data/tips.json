@@ -23,14 +23,14 @@
       "name": "Typer Adrian Wojtowicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 58.6,
+        "hit_rate": 60.0,
         "lost": 12,
-        "pending": 1,
-        "profit": 6.66,
+        "pending": 0,
+        "profit": 7.25,
         "total": 30,
         "void": 0,
-        "won": 17,
-        "yield": 23.0
+        "won": 18,
+        "yield": 24.2
       },
       "tips": [
         {
@@ -40,8 +40,8 @@
           "id": "517880",
           "odds": "1.59",
           "pick": "Każda z drużyn powyżej X rzutów rożnych - over 2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 21:00"
         },
         {
@@ -9374,14 +9374,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.0,
+        "hit_rate": 63.0,
         "lost": 30,
-        "pending": 3,
-        "profit": -1.43,
+        "pending": 1,
+        "profit": -0.35,
         "total": 87,
         "void": 5,
-        "won": 49,
-        "yield": -1.8
+        "won": 51,
+        "yield": -0.4
       },
       "tips": [
         {
@@ -9402,8 +9402,8 @@
           "id": "517919",
           "odds": "1.50",
           "pick": "AC Milan powyżej 0.5 goli + Moreira (AC Milan) powyżej 0.5 strzałów",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 18:00"
         },
         {
@@ -9413,8 +9413,8 @@
           "id": "517693",
           "odds": "1.58",
           "pick": "Florian Wirtz powyżej 0.5 celnych strzałów",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-19 18:30"
         },
         {
@@ -10271,16 +10271,27 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.0,
-        "lost": 237,
+        "hit_rate": 67.9,
+        "lost": 238,
         "pending": 2,
-        "profit": 107.03,
-        "total": 750,
+        "profit": 106.03,
+        "total": 751,
         "void": 8,
         "won": 503,
-        "yield": 14.5
+        "yield": 14.3
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Santa Clara - Vitoria Guimaraes",
+          "id": "518026",
+          "odds": "1.58",
+          "pick": "Vitoria Guimaraes liczba fauli +14,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 21:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -10299,8 +10310,8 @@
           "id": "517815",
           "odds": "1.50",
           "pick": "Osasuna liczba fauli +12,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-19 18:30"
         },
         {
@@ -11149,17 +11160,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-04-06 21:45"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "FC Lorient - Paris FC",
-          "id": "459511",
-          "odds": "1.73",
-          "pick": "FC Lorient liczba popełnionych fauli -10,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-04-05 17:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12739,5 +12739,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T21:30:37Z"
+  "updated": "2026-12-19T21:40:33Z"
 }
