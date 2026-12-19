@@ -10273,14 +10273,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 237,
-        "pending": 1,
+        "pending": 2,
         "profit": 107.03,
-        "total": 749,
+        "total": 750,
         "void": 8,
         "won": 503,
         "yield": 14.5
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Alaves - Elche",
+          "id": "518024",
+          "odds": "1.75",
+          "pick": "Alaves liczba fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 18:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -11146,17 +11157,6 @@
           "id": "459511",
           "odds": "1.73",
           "pick": "FC Lorient liczba popełnionych fauli -10,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-04-05 17:15"
-        },
-        {
-          "bookmaker": "Fuksiarz",
-          "discipline": "Piłka nożna",
-          "event": "Le Havre - Auxerre",
-          "id": "459509",
-          "odds": "1.60",
-          "pick": "Liczba fauli +25,5",
           "result": 1,
           "settled": true,
           "when": "2026-04-05 17:15"
@@ -12739,5 +12739,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T21:20:45Z"
+  "updated": "2026-12-19T21:30:37Z"
 }
