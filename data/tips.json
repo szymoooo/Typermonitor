@@ -2166,14 +2166,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 771,
-        "pending": 2,
+        "pending": 3,
         "profit": -35.15,
-        "total": 1949,
+        "total": 1950,
         "void": 9,
         "won": 1167,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Saginaw Spirit - Flint Firebirds",
+          "id": "517987",
+          "odds": "1.50",
+          "pick": "over 1,5 goli 1 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 01:05"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3042,17 +3053,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-10 20:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Colchester u21 - Charlton u21",
-          "id": "508421",
-          "odds": "1.55",
-          "pick": "btts + over 3,5 goli w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-10 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12728,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T16:00:50Z"
+  "updated": "2026-12-19T17:50:32Z"
 }
