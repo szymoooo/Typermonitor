@@ -6651,14 +6651,25 @@
         "excluded": 0,
         "hit_rate": 68.6,
         "lost": 32,
-        "pending": 0,
+        "pending": 1,
         "profit": 16.58,
-        "total": 102,
+        "total": 103,
         "void": 0,
         "won": 70,
         "yield": 16.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Dart",
+          "event": "Dave Chisnall - Lisa Ashton",
+          "id": "517903",
+          "odds": "1.60",
+          "pick": "Dave Chisnall wygra z handicapem -2,5?",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 14:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7527,17 +7538,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-12-30 22:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Dart",
-          "event": "Michael Van Gerwen - Gary Anderson",
-          "id": "430464",
-          "odds": "1.53",
-          "pick": "liczba 180 powyżej 14,5",
-          "result": 1,
-          "settled": true,
-          "when": "2025-12-30 21:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12728,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T11:10:52Z"
+  "updated": "2026-12-19T12:20:37Z"
 }
