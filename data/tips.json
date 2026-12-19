@@ -9376,14 +9376,25 @@
         "excluded": 0,
         "hit_rate": 62.0,
         "lost": 30,
-        "pending": 1,
+        "pending": 2,
         "profit": -1.43,
-        "total": 85,
+        "total": 86,
         "void": 5,
         "won": 49,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "AC Milan - Como",
+          "id": "517919",
+          "odds": "1.50",
+          "pick": "AC Milan powyżej 0.5 goli + Moreira (AC Milan) powyżej 0.5 strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-19 18:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10252,17 +10263,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-17 16:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Freiburg – Jablonec",
-          "id": "502580",
-          "odds": "1.55",
-          "pick": "Freiburg wygra + Freiburg powyżej 3.5 rzutów rożnych + Matanović powyżej 0,5 celnych strzałów",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-15 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12728,5 +12728,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T12:30:46Z"
+  "updated": "2026-12-19T13:40:46Z"
 }
