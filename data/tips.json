@@ -11170,14 +11170,25 @@
         "excluded": 0,
         "hit_rate": 64.3,
         "lost": 20,
-        "pending": 2,
+        "pending": 3,
         "profit": 2.3,
-        "total": 59,
+        "total": 60,
         "void": 1,
         "won": 36,
         "yield": 4.1
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Siatkówka",
+          "event": "Gas Sales Piacenza - Volley Prata",
+          "id": "517992",
+          "odds": "1.65",
+          "pick": "1. set / wynik końcowy: 1/1 + Sety - handicap: 1 (-1.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12728,5 +12739,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T17:50:32Z"
+  "updated": "2026-12-19T18:10:33Z"
 }
