@@ -2177,12 +2177,12 @@
         "excluded": 0,
         "hit_rate": 60.1,
         "lost": 774,
-        "pending": 2,
-        "profit": -38.15,
+        "pending": 1,
+        "profit": -37.65,
         "total": 1952,
         "void": 9,
-        "won": 1167,
-        "yield": -2.0
+        "won": 1168,
+        "yield": -1.9
       },
       "tips": [
         {
@@ -2203,8 +2203,8 @@
           "id": "518205",
           "odds": "1.50",
           "pick": "over 0,5 kartek 1poł. + over 4,5 kartek w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-20 18:30"
         },
         {
@@ -10284,12 +10284,12 @@
         "excluded": 0,
         "hit_rate": 67.9,
         "lost": 238,
-        "pending": 2,
-        "profit": 106.03,
+        "pending": 1,
+        "profit": 106.78,
         "total": 751,
         "void": 8,
-        "won": 503,
-        "yield": 14.3
+        "won": 504,
+        "yield": 14.4
       },
       "tips": [
         {
@@ -10310,8 +10310,8 @@
           "id": "518024",
           "odds": "1.75",
           "pick": "Alaves liczba fauli +13,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-20 18:30"
         },
         {
@@ -11179,14 +11179,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.1,
-        "lost": 20,
-        "pending": 1,
-        "profit": 4.2,
+        "hit_rate": 65.0,
+        "lost": 21,
+        "pending": 0,
+        "profit": 3.2,
         "total": 61,
         "void": 1,
         "won": 39,
-        "yield": 7.1
+        "yield": 5.3
       },
       "tips": [
         {
@@ -11196,8 +11196,8 @@
           "id": "518091",
           "odds": "1.65",
           "pick": "Liczba punktów: +181.5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-20 18:00"
         },
         {
@@ -11867,14 +11867,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.7,
-        "lost": 191,
-        "pending": 1,
-        "profit": 26.8,
+        "hit_rate": 62.6,
+        "lost": 192,
+        "pending": 0,
+        "profit": 25.8,
         "total": 517,
         "void": 4,
         "won": 321,
-        "yield": 5.2
+        "yield": 5.0
       },
       "tips": [
         {
@@ -11895,8 +11895,8 @@
           "id": "518175",
           "odds": "1.88",
           "pick": "Zwycięzca (z dogrywką): Dinamo Sassari",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-20 18:00"
         },
         {
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T18:40:32Z"
+  "updated": "2026-12-20T19:40:36Z"
 }
