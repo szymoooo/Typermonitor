@@ -11170,14 +11170,25 @@
         "excluded": 0,
         "hit_rate": 65.5,
         "lost": 20,
-        "pending": 1,
+        "pending": 2,
         "profit": 3.55,
-        "total": 60,
+        "total": 61,
         "void": 1,
         "won": 38,
         "yield": 6.1
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Warta Zawiercie - Sir Safety Perugia",
+          "id": "518091",
+          "odds": "1.65",
+          "pick": "Liczba punktów: +181.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 18:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Siatkówka",
@@ -12739,5 +12750,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-19T22:10:39Z"
+  "updated": "2026-12-20T09:40:34Z"
 }
