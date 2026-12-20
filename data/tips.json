@@ -1278,14 +1278,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.8,
+        "hit_rate": 60.9,
         "lost": 274,
-        "pending": 1,
-        "profit": 11.22,
+        "pending": 0,
+        "profit": 12.14,
         "total": 712,
         "void": 12,
-        "won": 425,
-        "yield": 1.6
+        "won": 426,
+        "yield": 1.7
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "518184",
           "odds": "1.92",
           "pick": "Podhale strzeli gola",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-20 18:00"
         },
         {
@@ -6660,14 +6660,14 @@
       "name": "Typer Luke the nuke",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.9,
-        "lost": 32,
-        "pending": 1,
-        "profit": 17.18,
+        "hit_rate": 68.3,
+        "lost": 33,
+        "pending": 0,
+        "profit": 16.18,
         "total": 104,
         "void": 0,
         "won": 71,
-        "yield": 16.7
+        "yield": 15.6
       },
       "tips": [
         {
@@ -6677,8 +6677,8 @@
           "id": "518129",
           "odds": "1.50",
           "pick": "Kacper Tomasiak top 6",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-20 16:00"
         },
         {
@@ -9385,14 +9385,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.4,
-        "lost": 30,
-        "pending": 1,
-        "profit": 0.15,
+        "hit_rate": 62.7,
+        "lost": 31,
+        "pending": 0,
+        "profit": -0.85,
         "total": 88,
         "void": 5,
         "won": 52,
-        "yield": 0.2
+        "yield": -1.0
       },
       "tips": [
         {
@@ -9402,8 +9402,8 @@
           "id": "518105",
           "odds": "1.50",
           "pick": "Hearts powyżej 2.5 celnych strzałów + Claudio Braga (Hearts) powyżej 1.5 strzałów",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-20 15:30"
         },
         {
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T18:10:34Z"
+  "updated": "2026-12-20T18:20:32Z"
 }
