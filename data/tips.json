@@ -9387,14 +9387,25 @@
         "excluded": 0,
         "hit_rate": 63.0,
         "lost": 30,
-        "pending": 1,
+        "pending": 2,
         "profit": -0.35,
-        "total": 87,
+        "total": 88,
         "void": 5,
         "won": 51,
         "yield": -0.4
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Rangers - Hearts",
+          "id": "518105",
+          "odds": "1.50",
+          "pick": "Hearts powyżej 2.5 celnych strzałów + Claudio Braga (Hearts) powyżej 1.5 strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 15:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10263,17 +10274,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-18 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Swansea City - West Ham UTD",
-          "id": "503092",
-          "odds": "1.55",
-          "pick": "J. Bowen powyżej 1.5 strzałów + J. Bowen powyżej 0.5 celnych strzałów",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-17 16:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T09:50:34Z"
+  "updated": "2026-12-20T10:30:42Z"
 }
