@@ -11179,14 +11179,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.5,
+        "hit_rate": 66.1,
         "lost": 20,
-        "pending": 2,
-        "profit": 3.55,
+        "pending": 1,
+        "profit": 4.2,
         "total": 61,
         "void": 1,
-        "won": 38,
-        "yield": 6.1
+        "won": 39,
+        "yield": 7.1
       },
       "tips": [
         {
@@ -11207,8 +11207,8 @@
           "id": "517992",
           "odds": "1.65",
           "pick": "1. set / wynik końcowy: 1/1 + Sety - handicap: 1 (-1.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-20 18:00"
         },
         {
@@ -11867,14 +11867,14 @@
       "name": "Typer Adam Proszczuk",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.8,
-        "lost": 190,
-        "pending": 2,
-        "profit": 27.8,
+        "hit_rate": 62.7,
+        "lost": 191,
+        "pending": 1,
+        "profit": 26.8,
         "total": 517,
         "void": 4,
         "won": 321,
-        "yield": 5.4
+        "yield": 5.2
       },
       "tips": [
         {
@@ -11884,8 +11884,8 @@
           "id": "518211",
           "odds": "1.55",
           "pick": "Benedetto XIV Cento - liczba punktów (z dogrywką): -73.5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-20 18:00"
         },
         {
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T18:30:42Z"
+  "updated": "2026-12-20T18:40:32Z"
 }
