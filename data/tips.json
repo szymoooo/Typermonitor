@@ -11869,14 +11869,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 190,
-        "pending": 1,
+        "pending": 2,
         "profit": 27.8,
-        "total": 516,
+        "total": 517,
         "void": 4,
         "won": 321,
         "yield": 5.4
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Włochy 2. Liga: Rinascita Basket Rimini vs Benedetto XIV Cento",
+          "id": "518211",
+          "odds": "1.55",
+          "pick": "Benedetto XIV Cento - liczba punktów (z dogrywką): -73.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 18:00"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -12745,21 +12756,10 @@
           "result": -1,
           "settled": true,
           "when": "2026-09-02 02:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Piłka nożna",
-          "event": "Premier League: Crystal Palace vs Manchester City",
-          "id": "493017",
-          "odds": "1.65",
-          "pick": "Zwycięzca meczu: Manchester City (Game Changer)",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-28 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T16:20:36Z"
+  "updated": "2026-12-20T16:30:42Z"
 }
