@@ -10282,13 +10282,13 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.9,
+        "hit_rate": 68.0,
         "lost": 238,
-        "pending": 1,
-        "profit": 106.78,
+        "pending": 0,
+        "profit": 107.36,
         "total": 751,
         "void": 8,
-        "won": 504,
+        "won": 505,
         "yield": 14.4
       },
       "tips": [
@@ -10299,8 +10299,8 @@
           "id": "518026",
           "odds": "1.58",
           "pick": "Vitoria Guimaraes liczba fauli +14,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-20 21:30"
         },
         {
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T19:40:36Z"
+  "updated": "2026-12-20T23:07:37Z"
 }
