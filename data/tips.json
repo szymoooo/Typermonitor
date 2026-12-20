@@ -6662,14 +6662,25 @@
         "excluded": 0,
         "hit_rate": 68.9,
         "lost": 32,
-        "pending": 0,
+        "pending": 1,
         "profit": 17.18,
-        "total": 103,
+        "total": 104,
         "void": 0,
         "won": 71,
         "yield": 16.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Sporty zimowe",
+          "event": "Konkurs indywidualny w Engelbergu",
+          "id": "518129",
+          "odds": "1.50",
+          "pick": "Kacper Tomasiak top 6",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 16:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Dart",
@@ -7538,17 +7549,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-01-01 20:15"
-        },
-        {
-          "bookmaker": "Betclic",
-          "discipline": "Dart",
-          "event": "Luke Humphries - Kevin Doets",
-          "id": "430507",
-          "odds": "1.55",
-          "pick": "Kevin Doets suma checkoutów 100+ powyżej 0,5",
-          "result": -1,
-          "settled": true,
-          "when": "2025-12-30 22:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/49305/"
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T10:30:42Z"
+  "updated": "2026-12-20T11:20:55Z"
 }
