@@ -11869,14 +11869,25 @@
         "excluded": 0,
         "hit_rate": 62.8,
         "lost": 190,
-        "pending": 0,
+        "pending": 1,
         "profit": 27.8,
-        "total": 515,
+        "total": 516,
         "void": 4,
         "won": 321,
         "yield": 5.4
       },
       "tips": [
+        {
+          "bookmaker": "LVBET",
+          "discipline": "Koszykówka",
+          "event": "Włochy 2. Liga: Basket Torino vs Dinamo Sassari",
+          "id": "518175",
+          "odds": "1.88",
+          "pick": "Zwycięzca (z dogrywką): Dinamo Sassari",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-20 18:00"
+        },
         {
           "bookmaker": "Betfan",
           "discipline": "Koszykówka",
@@ -12745,21 +12756,10 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-28 21:00"
-        },
-        {
-          "bookmaker": "LVBET",
-          "discipline": "Piłka nożna",
-          "event": "Ekstraklasa: Legia Warszawa vs Śląsk Wrocław",
-          "id": "493005",
-          "odds": "1.52",
-          "pick": "Drużyna wygra mecz lub będzie prowadzić dwoma bramkami: Legia Warszawa (LV Zaliczka)",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-28 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T11:20:55Z"
+  "updated": "2026-12-20T14:28:15Z"
 }
