@@ -9387,14 +9387,25 @@
         "excluded": 0,
         "hit_rate": 62.7,
         "lost": 31,
-        "pending": 0,
+        "pending": 1,
         "profit": -0.85,
-        "total": 88,
+        "total": 89,
         "void": 5,
         "won": 52,
         "yield": -1.0
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Chelsea - Aston Villa",
+          "id": "518273",
+          "odds": "1.55",
+          "pick": "Nicolas Jackson powyżej 1.5 strzałów + powyżej 1.5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-21 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10263,17 +10274,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-21 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Leeds United - Manchester United",
-          "id": "503211",
-          "odds": "1.61",
-          "pick": "B. Mbeumo - powyżej 0.5 celnych strzałów",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-18 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12761,5 +12761,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T23:07:37Z"
+  "updated": "2026-12-20T23:20:36Z"
 }
