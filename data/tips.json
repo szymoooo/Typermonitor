@@ -9387,14 +9387,25 @@
         "excluded": 0,
         "hit_rate": 62.7,
         "lost": 31,
-        "pending": 1,
+        "pending": 2,
         "profit": -0.85,
-        "total": 89,
+        "total": 90,
         "void": 5,
         "won": 52,
         "yield": -1.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Piłka nożna",
+          "event": "Chelsea - Aston Villa",
+          "id": "518296",
+          "odds": "1.60",
+          "pick": "Powyżej 2.5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-21 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10263,17 +10274,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-19 19:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Bayern Monachium - Arsenal",
-          "id": "503525",
-          "odds": "1.58",
-          "pick": "Bayern powyżej 9.5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-21 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -11181,14 +11181,36 @@
         "excluded": 0,
         "hit_rate": 65.0,
         "lost": 21,
-        "pending": 0,
+        "pending": 2,
         "profit": 3.2,
-        "total": 61,
+        "total": 63,
         "void": 1,
         "won": 39,
         "yield": 5.3
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "DevelopRes Rzeszów [K] - ŁKS Łódź [K]",
+          "id": "518329",
+          "odds": "1.60",
+          "pick": "1. set - liczba punktów: + 44.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-21 20:30"
+        },
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "BKS Bielsko-Biała [K] - Pałac Bydgoszcz [K]",
+          "id": "518325",
+          "odds": "1.60",
+          "pick": "1. set - liczba punktów: + 44.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-21 17:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12761,5 +12783,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-20T23:31:02Z"
+  "updated": "2026-12-21T12:43:03Z"
 }
