@@ -2175,16 +2175,38 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.1,
+        "hit_rate": 60.2,
         "lost": 774,
-        "pending": 1,
-        "profit": -37.65,
-        "total": 1952,
+        "pending": 2,
+        "profit": -37.15,
+        "total": 1954,
         "void": 9,
-        "won": 1168,
+        "won": 1169,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "Flamengo - Osasco",
+          "id": "518409",
+          "odds": "1.52",
+          "pick": "Flamengo wygra + over 155,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-22 00:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Chelsea - Aston Villa",
+          "id": "518332",
+          "odds": "1.50",
+          "pick": "over 1,5 goli + over 7,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-21 21:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -2192,8 +2214,8 @@
           "id": "518236",
           "odds": "1.50",
           "pick": "over 2,5 rr 1poł. + over 8,5 rr w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-21 09:00"
         },
         {
@@ -3042,28 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-12 20:45"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Adelaide 36ers - Melbourne United",
-          "id": "508844",
-          "odds": "1.50",
-          "pick": "183,5 pkt z dogrywką",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-12 09:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "South East Melbourne - IIIawarra Hawks",
-          "id": "508581",
-          "odds": "1.50",
-          "pick": "over 195,5 pkt z dogrywką",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-11 09:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11179,14 +11179,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.0,
+        "hit_rate": 65.6,
         "lost": 21,
-        "pending": 2,
-        "profit": 3.2,
+        "pending": 1,
+        "profit": 3.8,
         "total": 63,
         "void": 1,
-        "won": 39,
-        "yield": 5.3
+        "won": 40,
+        "yield": 6.2
       },
       "tips": [
         {
@@ -11207,8 +11207,8 @@
           "id": "518325",
           "odds": "1.60",
           "pick": "1. set - liczba punktów: + 44.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-21 17:30"
         },
         {
@@ -12783,5 +12783,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-21T12:43:03Z"
+  "updated": "2026-12-21T21:28:38Z"
 }
