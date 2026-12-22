@@ -1281,13 +1281,24 @@
         "hit_rate": 60.9,
         "lost": 274,
         "pending": 0,
-        "profit": 12.14,
-        "total": 712,
+        "profit": 12.79,
+        "total": 713,
         "void": 12,
-        "won": 426,
-        "yield": 1.7
+        "won": 427,
+        "yield": 1.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "KH Energa Toruń vs Podhale Nowy Targ",
+          "id": "518563",
+          "odds": "1.65",
+          "pick": "Podhale ilość bramek +0,5",
+          "result": 1,
+          "settled": true,
+          "when": "2026-12-22 18:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2156,17 +2167,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-21 02:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Utah Mammoth vs Pittsburg Penguins",
-          "id": "503672",
-          "odds": "1.67",
-          "pick": "MacKenzie Weegar ilość Hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-20 03:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2178,13 +2178,24 @@
         "hit_rate": 60.2,
         "lost": 774,
         "pending": 2,
-        "profit": -36.65,
-        "total": 1955,
+        "profit": -36.13,
+        "total": 1956,
         "void": 9,
-        "won": 1170,
+        "won": 1171,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Al Ahli - Al Nassr",
+          "id": "518551",
+          "odds": "1.75",
+          "pick": "over 4,5 kartek",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 17:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -2203,8 +2214,8 @@
           "id": "518409",
           "odds": "1.52",
           "pick": "Flamengo wygra + over 155,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-22 00:00"
         },
         {
@@ -3053,17 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-13 20:45"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Sao Bernardo - Athletic Club",
-          "id": "509080",
-          "odds": "1.56",
-          "pick": "Bet Architekt over 0,5 gola 1 połowa / over 1,5 goli w meczu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-13 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -5763,13 +5763,13 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 56.9,
-        "lost": 44,
-        "pending": 2,
-        "profit": 0.78,
+        "hit_rate": 56.7,
+        "lost": 45,
+        "pending": 0,
+        "profit": 0.85,
         "total": 106,
         "void": 2,
-        "won": 58,
+        "won": 59,
         "yield": 0.8
       },
       "tips": [
@@ -5780,8 +5780,8 @@
           "id": "518467",
           "odds": "1.68",
           "pick": "GS Caltex",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-22 11:00"
         },
         {
@@ -5791,8 +5791,8 @@
           "id": "518463",
           "odds": "2.07",
           "pick": "KAL Jumbos.",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-22 11:00"
         },
         {
@@ -10284,12 +10284,12 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 238,
-        "pending": 1,
-        "profit": 107.36,
+        "pending": 0,
+        "profit": 107.88,
         "total": 752,
         "void": 8,
-        "won": 505,
-        "yield": 14.4
+        "won": 506,
+        "yield": 14.5
       },
       "tips": [
         {
@@ -10299,8 +10299,8 @@
           "id": "518277",
           "odds": "1.52",
           "pick": "FC Famalicao liczba fauli -13,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-21 21:45"
         },
         {
@@ -11179,14 +11179,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.1,
-        "lost": 21,
-        "pending": 2,
-        "profit": 4.4,
+        "hit_rate": 65.1,
+        "lost": 22,
+        "pending": 1,
+        "profit": 3.4,
         "total": 65,
         "void": 1,
         "won": 41,
-        "yield": 7.1
+        "yield": 5.4
       },
       "tips": [
         {
@@ -11207,8 +11207,8 @@
           "id": "518504",
           "odds": "1.55",
           "pick": "1. set - liczba punktów: + 44.5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-22 17:30"
         },
         {
@@ -12805,5 +12805,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-22T12:28:06Z"
+  "updated": "2026-12-22T19:50:00Z"
 }
