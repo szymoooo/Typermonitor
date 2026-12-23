@@ -1280,14 +1280,25 @@
         "excluded": 0,
         "hit_rate": 60.9,
         "lost": 274,
-        "pending": 0,
+        "pending": 1,
         "profit": 12.79,
-        "total": 713,
+        "total": 714,
         "void": 12,
         "won": 427,
         "yield": 1.8
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Oklahoma City Thunder vs Detroit Pistons",
+          "id": "518614",
+          "odds": "1.85",
+          "pick": "Ilość punktów w meczu -233,5 + Danis Jenkins 20 PZA",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 02:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Hokej",
@@ -2156,17 +2167,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-21 04:00"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Hokej",
-          "event": "Dallas Stars vs Boston Bruins",
-          "id": "503916",
-          "odds": "1.70",
-          "pick": "Tyler Seguin ilość celnych strzałów 2+",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-21 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2176,9 +2176,9 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 774,
-        "pending": 2,
-        "profit": -36.13,
+        "lost": 775,
+        "pending": 1,
+        "profit": -37.13,
         "total": 1956,
         "void": 9,
         "won": 1171,
@@ -2203,8 +2203,8 @@
           "id": "518508",
           "odds": "1.50",
           "pick": "btts + over 3,5 goli",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-22 14:00"
         },
         {
@@ -7559,14 +7559,25 @@
         "excluded": 0,
         "hit_rate": 62.2,
         "lost": 17,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.19,
-        "total": 45,
+        "total": 46,
         "void": 0,
         "won": 28,
         "yield": 29.3
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "Trepca - Trier",
+          "id": "518637",
+          "odds": "1.85",
+          "pick": "Trepca +8,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 18:30"
+        },
         {
           "bookmaker": "Betfan",
           "discipline": "Koszykówka",
@@ -11179,14 +11190,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.1,
+        "hit_rate": 65.6,
         "lost": 22,
-        "pending": 1,
-        "profit": 3.4,
+        "pending": 0,
+        "profit": 3.92,
         "total": 65,
         "void": 1,
-        "won": 41,
-        "yield": 5.4
+        "won": 42,
+        "yield": 6.1
       },
       "tips": [
         {
@@ -11196,8 +11207,8 @@
           "id": "518507",
           "odds": "1.52",
           "pick": "1. set - liczba punktów: + 44.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-22 20:30"
         },
         {
@@ -12805,5 +12816,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-22T19:50:00Z"
+  "updated": "2026-12-23T12:01:52Z"
 }
