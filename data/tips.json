@@ -2177,14 +2177,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 775,
-        "pending": 1,
+        "pending": 2,
         "profit": -37.13,
-        "total": 1956,
+        "total": 1957,
         "void": 9,
         "won": 1171,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "KK Split - Batumi",
+          "id": "518662",
+          "odds": "1.64",
+          "pick": "Split over 96,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 18:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3053,17 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-14 11:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Słowacja - Wyspy Owcze",
-          "id": "509213",
-          "odds": "1.55",
-          "pick": "over 8,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-13 20:45"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -7559,14 +7559,25 @@
         "excluded": 0,
         "hit_rate": 62.2,
         "lost": 17,
-        "pending": 1,
+        "pending": 2,
         "profit": 13.19,
-        "total": 46,
+        "total": 47,
         "void": 0,
         "won": 28,
         "yield": 29.3
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "Loyola Chicago Ramblers W vs Colorado State Rams K",
+          "id": "518669",
+          "odds": "1.85",
+          "pick": "Ponizej 137,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 19:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -9398,14 +9409,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 32,
-        "pending": 0,
+        "pending": 1,
         "profit": -1.3,
-        "total": 90,
+        "total": 91,
         "void": 5,
         "won": 53,
         "yield": -1.5
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Kifisia - Kalamata",
+          "id": "518667",
+          "odds": "1.50",
+          "pick": "Angelo Sagal (Kifisia) powyżej 1.5 strzałów + Kifisia powyżej 0.5 gola",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-23 16:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Piłka nożna",
@@ -10274,17 +10296,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-21 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Trabzonspor - Besiktas",
-          "id": "503541",
-          "odds": "1.60",
-          "pick": "Mohamed Salah - powyżej 0.5 celnych strzałów + Mohamed Salah - powyżej 0.5 fauli na zawodniku",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-19 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12816,5 +12827,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-23T12:01:52Z"
+  "updated": "2026-12-23T19:28:59Z"
 }
