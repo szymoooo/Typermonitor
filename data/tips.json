@@ -1278,14 +1278,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.9,
-        "lost": 274,
-        "pending": 1,
-        "profit": 12.79,
+        "hit_rate": 60.8,
+        "lost": 275,
+        "pending": 0,
+        "profit": 11.79,
         "total": 714,
         "void": 12,
         "won": 427,
-        "yield": 1.8
+        "yield": 1.7
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "518614",
           "odds": "1.85",
           "pick": "Ilość punktów w meczu -233,5 + Danis Jenkins 20 PZA",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-23 02:00"
         },
         {
@@ -2176,15 +2176,37 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 775,
-        "pending": 2,
-        "profit": -37.13,
-        "total": 1957,
+        "lost": 776,
+        "pending": 1,
+        "profit": -36.89,
+        "total": 1959,
         "void": 9,
-        "won": 1171,
+        "won": 1173,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Piłka nożna",
+          "event": "Al Kuwait - Al Fahaheel",
+          "id": "518759",
+          "odds": "1.57",
+          "pick": "Bet Architekt Al Kuwait over 1,5 goli / over 2,5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-24 17:45"
+        },
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Washington - Cleveland",
+          "id": "518704",
+          "odds": "1.60",
+          "pick": "1 połowa over 106,5 pkt",
+          "result": 1,
+          "settled": true,
+          "when": "2026-12-24 01:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -2192,8 +2214,8 @@
           "id": "518662",
           "odds": "1.64",
           "pick": "Split over 96,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-23 18:30"
         },
         {
@@ -2203,8 +2225,8 @@
           "id": "518551",
           "odds": "1.75",
           "pick": "over 4,5 kartek",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-23 17:00"
         },
         {
@@ -3042,28 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-15 00:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Portugalia - Dania",
-          "id": "509533",
-          "odds": "1.51",
-          "pick": "over 27,5 strzałów",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-14 20:45"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Koszykówka",
-          "event": "Perth Wildcats - IIIawarra Hawks",
-          "id": "509389",
-          "odds": "1.50",
-          "pick": "over 192,5 pkt z dogrywką",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-14 11:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -7557,14 +7557,14 @@
       "name": "Typer Czoker Basket",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.2,
+        "hit_rate": 63.8,
         "lost": 17,
-        "pending": 2,
-        "profit": 13.19,
+        "pending": 0,
+        "profit": 14.89,
         "total": 47,
         "void": 0,
-        "won": 28,
-        "yield": 29.3
+        "won": 30,
+        "yield": 31.7
       },
       "tips": [
         {
@@ -7574,8 +7574,8 @@
           "id": "518669",
           "odds": "1.85",
           "pick": "Ponizej 137,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-23 19:00"
         },
         {
@@ -7585,8 +7585,8 @@
           "id": "518637",
           "odds": "1.85",
           "pick": "Trepca +8,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-23 18:30"
         },
         {
@@ -9407,14 +9407,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.4,
-        "lost": 32,
-        "pending": 1,
-        "profit": -1.3,
+        "hit_rate": 61.6,
+        "lost": 33,
+        "pending": 0,
+        "profit": -2.3,
         "total": 91,
         "void": 5,
         "won": 53,
-        "yield": -1.5
+        "yield": -2.7
       },
       "tips": [
         {
@@ -9424,8 +9424,8 @@
           "id": "518667",
           "odds": "1.50",
           "pick": "Angelo Sagal (Kifisia) powyżej 1.5 strzałów + Kifisia powyżej 0.5 gola",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-23 16:00"
         },
         {
@@ -12827,5 +12827,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-23T19:28:59Z"
+  "updated": "2026-12-24T12:11:17Z"
 }
