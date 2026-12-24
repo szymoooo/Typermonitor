@@ -9409,14 +9409,25 @@
         "excluded": 0,
         "hit_rate": 61.6,
         "lost": 33,
-        "pending": 0,
+        "pending": 1,
         "profit": -2.3,
-        "total": 91,
+        "total": 92,
         "void": 5,
         "won": 53,
         "yield": -2.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Hull - Liverpool",
+          "id": "518783",
+          "odds": "1.53",
+          "pick": "Florian Wirtz powyżej 0.5 celnych strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 18:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10285,17 +10296,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-22 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Club Brugge -  Lens",
-          "id": "503707",
-          "odds": "1.65",
-          "pick": "Club Brugge powyżej 3.5 rzutów rożnych + Club Brugge strzeli gola",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-21 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12827,5 +12827,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-24T12:11:17Z"
+  "updated": "2026-12-24T19:25:39Z"
 }
