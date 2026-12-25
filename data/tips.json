@@ -383,14 +383,36 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 176,
-        "pending": 0,
+        "pending": 2,
         "profit": 21.75,
-        "total": 488,
+        "total": 490,
         "void": 2,
         "won": 310,
         "yield": 4.5
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Siatkówka",
+          "event": "Sremska - Zeleznicar",
+          "id": "518872",
+          "odds": "1.60",
+          "pick": "Zeleznicar wygra 1 seta różnicą 4,5 pkt.",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 20:00"
+        },
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Koszykówka",
+          "event": "Los Angeles Lakers - Philadelfia 76",
+          "id": "518857",
+          "odds": "1.50",
+          "pick": "Lakers + 5,5 pkt",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 23:00"
+        },
         {
           "bookmaker": "Betclic",
           "discipline": "Piłka nożna",
@@ -1248,28 +1270,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-08-11 18:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Ind. Medellin - Milionaros",
-          "id": "489318",
-          "odds": "1.61",
-          "pick": "Over 4,5 żółtej kartki",
-          "result": 0,
-          "settled": true,
-          "when": "2026-08-11 01:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Gremio - Sao Paulo",
-          "id": "488925",
-          "odds": "1.58",
-          "pick": "Sao Paulo over 13,5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-08 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -1280,14 +1280,47 @@
         "excluded": 0,
         "hit_rate": 60.8,
         "lost": 275,
-        "pending": 0,
+        "pending": 3,
         "profit": 11.79,
-        "total": 714,
+        "total": 717,
         "void": 12,
         "won": 427,
         "yield": 1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "GS Warriors vs Denver Nuggets",
+          "id": "518888",
+          "odds": "1.65",
+          "pick": "Brandin Podziemski min. 2 trójki + Yaxel Ledeborg min. 3 asysty",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 04:30"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "Boston Celtics vs Miami Heat",
+          "id": "518881",
+          "odds": "1.58",
+          "pick": "Tatum min. 2 celne trójki + Wygrana Boston z handicapem +3,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 20:30"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "LA LAkers vs Philadelphia Sixers",
+          "id": "518878",
+          "odds": "1.90",
+          "pick": "Kessler min. 10 zbiórek + Grimes min. 15 punktów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 23:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Koszykówka",
@@ -2134,39 +2167,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-25 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Seattle Kraken vs Utah Mammoth",
-          "id": "504321",
-          "odds": "1.65",
-          "pick": "MacKenzie Weegar ilość Hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-23 04:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Toronto Maple Leafs vs NY Rangers",
-          "id": "504301",
-          "odds": "2.00",
-          "pick": "Will Cuylle ilość Hits +2,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-23 01:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Hokej",
-          "event": "Vancouver Canucks vs Carolina Hurricanes",
-          "id": "503921",
-          "odds": "1.55",
-          "pick": "Carolina ilość bramek zdobytych w przewadze +0,5",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-21 04:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2176,15 +2176,26 @@
       "stats": {
         "excluded": 0,
         "hit_rate": 60.2,
-        "lost": 776,
-        "pending": 2,
-        "profit": -36.89,
-        "total": 1960,
+        "lost": 777,
+        "pending": 1,
+        "profit": -37.36,
+        "total": 1961,
         "void": 9,
-        "won": 1173,
+        "won": 1174,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "Hercegovac - Radnicki",
+          "id": "518847",
+          "odds": "1.61",
+          "pick": "over 164,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 18:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -2192,8 +2203,8 @@
           "id": "518786",
           "odds": "1.53",
           "pick": "over 191,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-25 13:00"
         },
         {
@@ -2203,8 +2214,8 @@
           "id": "518759",
           "odds": "1.57",
           "pick": "Bet Architekt Al Kuwait over 1,5 goli / over 2,5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-24 17:45"
         },
         {
@@ -3053,17 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-16 00:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Finlandia - San Marino",
-          "id": "509737",
-          "odds": "1.50",
-          "pick": "over 2,5 goli + over 6,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-15 18:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -9409,14 +9409,25 @@
         "excluded": 0,
         "hit_rate": 61.6,
         "lost": 33,
-        "pending": 1,
+        "pending": 2,
         "profit": -2.3,
-        "total": 92,
+        "total": 93,
         "void": 5,
         "won": 53,
         "yield": -2.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Avellino - Juve Stabia",
+          "id": "518883",
+          "odds": "1.50",
+          "pick": "Raffaele Russo (Avellino) powyżej 0.5 celnych strzałów + Avellino powyżej 0.5 gola",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 17:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10283,17 +10294,6 @@
           "odds": "1.50",
           "pick": "Hoffenheim powyżej 12.5 fauli",
           "result": 1,
-          "settled": true,
-          "when": "2026-10-22 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Monaco - Freiburg",
-          "id": "504011",
-          "odds": "1.65",
-          "pick": "Superbets: Freiburg powyżej 2.5 rzutów rożnych + Freiburg strzeli gola",
-          "result": -1,
           "settled": true,
           "when": "2026-10-22 21:00"
         }
@@ -12827,5 +12827,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-25T11:58:38Z"
+  "updated": "2026-12-25T19:13:36Z"
 }
