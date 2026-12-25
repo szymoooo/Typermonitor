@@ -2177,14 +2177,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 776,
-        "pending": 1,
+        "pending": 2,
         "profit": -36.89,
-        "total": 1959,
+        "total": 1960,
         "void": 9,
         "won": 1173,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Koszykówka",
+          "event": "Liaoning - Tianjin",
+          "id": "518786",
+          "odds": "1.53",
+          "pick": "over 191,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-25 13:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Piłka nożna",
@@ -3053,17 +3064,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-15 18:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Chapecoense - Vasco da Gama",
-          "id": "509679",
-          "odds": "1.55",
-          "pick": "over 0,5 goli + over 8,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-15 00:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12827,5 +12827,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-24T19:25:39Z"
+  "updated": "2026-12-25T11:58:38Z"
 }
