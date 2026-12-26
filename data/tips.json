@@ -381,14 +381,14 @@
       "name": "Typer Jarosław Kijko",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.8,
-        "lost": 176,
-        "pending": 2,
-        "profit": 21.75,
+        "hit_rate": 63.7,
+        "lost": 177,
+        "pending": 0,
+        "profit": 21.35,
         "total": 490,
         "void": 2,
-        "won": 310,
-        "yield": 4.5
+        "won": 311,
+        "yield": 4.4
       },
       "tips": [
         {
@@ -398,8 +398,8 @@
           "id": "518872",
           "odds": "1.60",
           "pick": "Zeleznicar wygra 1 seta różnicą 4,5 pkt.",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-25 20:00"
         },
         {
@@ -409,8 +409,8 @@
           "id": "518857",
           "odds": "1.50",
           "pick": "Lakers + 5,5 pkt",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-25 23:00"
         },
         {
@@ -1278,14 +1278,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.8,
+        "hit_rate": 61.0,
         "lost": 275,
-        "pending": 3,
-        "profit": 11.79,
+        "pending": 0,
+        "profit": 13.92,
         "total": 717,
         "void": 12,
-        "won": 427,
-        "yield": 1.7
+        "won": 430,
+        "yield": 2.0
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "518888",
           "odds": "1.65",
           "pick": "Brandin Podziemski min. 2 trójki + Yaxel Ledeborg min. 3 asysty",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-26 04:30"
         },
         {
@@ -1306,8 +1306,8 @@
           "id": "518881",
           "odds": "1.58",
           "pick": "Tatum min. 2 celne trójki + Wygrana Boston z handicapem +3,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-25 20:30"
         },
         {
@@ -1317,8 +1317,8 @@
           "id": "518878",
           "odds": "1.90",
           "pick": "Kessler min. 10 zbiórek + Grimes min. 15 punktów",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-25 23:00"
         },
         {
@@ -2177,14 +2177,36 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 777,
-        "pending": 1,
-        "profit": -37.36,
-        "total": 1961,
+        "pending": 2,
+        "profit": -36.75,
+        "total": 1963,
         "void": 9,
-        "won": 1174,
+        "won": 1175,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Tottenham - Bournemouth",
+          "id": "518910",
+          "odds": "1.53",
+          "pick": "over 3,5 kartek",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 16:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Hull - Liverpool",
+          "id": "518905",
+          "odds": "1.51",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 18:30"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -2192,8 +2214,8 @@
           "id": "518847",
           "odds": "1.61",
           "pick": "over 164,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-25 18:00"
         },
         {
@@ -3042,28 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-17 11:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Litwa - Liechtenstein",
-          "id": "510128",
-          "odds": "1.55",
-          "pick": "over 1,5 goli + over 0,5 gola 2 połowa + over 5,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-16 18:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Koszykówka",
-          "event": "Boston - Dallas",
-          "id": "509968",
-          "odds": "1.52",
-          "pick": "213,5 pkt z dogrywką",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-16 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -7559,14 +7559,25 @@
         "excluded": 0,
         "hit_rate": 63.8,
         "lost": 17,
-        "pending": 0,
+        "pending": 1,
         "profit": 14.89,
-        "total": 47,
+        "total": 48,
         "void": 0,
         "won": 30,
         "yield": 31.7
       },
       "tips": [
+        {
+          "bookmaker": "ComeOn",
+          "discipline": "Koszykówka",
+          "event": "Rahoveci 029 - KB Ylli",
+          "id": "519007",
+          "odds": "1.81",
+          "pick": "KB Ylli -28,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 19:30"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Koszykówka",
@@ -10306,14 +10317,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 238,
-        "pending": 0,
+        "pending": 1,
         "profit": 107.88,
-        "total": 752,
+        "total": 753,
         "void": 8,
         "won": 506,
         "yield": 14.5
       },
       "tips": [
+        {
+          "bookmaker": "Fuksiarz",
+          "discipline": "Piłka nożna",
+          "event": "Aston Villa - Leeds",
+          "id": "518988",
+          "odds": "1.68",
+          "pick": "Leeds liczba popełnionych fauli +13,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 13:30"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -11182,17 +11204,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-04-11 21:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Arka Gdynia - Zagłębie Lubin",
-          "id": "459946",
-          "odds": "1.90",
-          "pick": "Zagłębie Lubin liczba popełnionych fauli +13,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-04-07 19:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -11203,14 +11214,25 @@
         "excluded": 0,
         "hit_rate": 65.6,
         "lost": 22,
-        "pending": 0,
+        "pending": 1,
         "profit": 3.92,
-        "total": 65,
+        "total": 66,
         "void": 1,
         "won": 42,
         "yield": 6.1
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "LUK Lublin - Warta Zawiercie",
+          "id": "519033",
+          "odds": "1.55",
+          "pick": "1.set powyżej 44.5 punktu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-26 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12827,5 +12849,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-25T19:13:36Z"
+  "updated": "2026-12-26T15:25:48Z"
 }
