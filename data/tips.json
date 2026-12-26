@@ -2177,14 +2177,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 777,
-        "pending": 2,
+        "pending": 3,
         "profit": -36.75,
-        "total": 1963,
+        "total": 1964,
         "void": 9,
         "won": 1175,
         "yield": -1.9
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "Orlando - Toronto",
+          "id": "519090",
+          "odds": "1.56",
+          "pick": "over 101,5 pkt 1 połowa",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-27 01:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3053,17 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-17 20:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Singapur - Brazylia",
-          "id": "510251",
-          "odds": "1.50",
-          "pick": "over 3,5 goli + over 6,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-17 11:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -10317,14 +10317,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 238,
-        "pending": 1,
+        "pending": 2,
         "profit": 107.88,
-        "total": 753,
+        "total": 754,
         "void": 8,
         "won": 506,
         "yield": 14.5
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Man. United - Nottingham",
+          "id": "519098",
+          "odds": "1.60",
+          "pick": "Nottingham liczba fauli +12,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-27 17:30"
+        },
         {
           "bookmaker": "Fuksiarz",
           "discipline": "Piłka nożna",
@@ -11193,17 +11204,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-04-12 15:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Vitoria BA - Sao Paulo SP",
-          "id": "461164",
-          "odds": "1.63",
-          "pick": "Każda z drużyn powyżej 11,5 fauli",
-          "result": -1,
-          "settled": true,
-          "when": "2026-04-11 21:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -12849,5 +12849,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-26T15:25:48Z"
+  "updated": "2026-12-26T22:58:31Z"
 }
