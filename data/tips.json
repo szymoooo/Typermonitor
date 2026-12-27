@@ -2178,13 +2178,24 @@
         "hit_rate": 60.2,
         "lost": 778,
         "pending": 1,
-        "profit": -36.71,
-        "total": 1965,
+        "profit": -35.26,
+        "total": 1966,
         "void": 9,
-        "won": 1177,
-        "yield": -1.9
+        "won": 1178,
+        "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Koszykówka",
+          "event": "Cleveland Cavaliers - Washington Wizards",
+          "id": "519270",
+          "odds": "1.55",
+          "pick": "over 56,5 pkt 1 kwarta",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-28 00:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -2192,8 +2203,8 @@
           "id": "519193",
           "odds": "2.45",
           "pick": "over 3,5 goli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-27 15:00"
         },
         {
@@ -3053,17 +3064,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-18 14:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Chile - Kolumbia",
-          "id": "510512",
-          "odds": "1.88",
-          "pick": "over 3,5 kartek",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-18 00:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -3969,14 +3969,14 @@
       "name": "Typer Michał Kołodyński",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.3,
-        "lost": 268,
-        "pending": 1,
-        "profit": 57.37,
+        "hit_rate": 67.2,
+        "lost": 269,
+        "pending": 0,
+        "profit": 56.37,
         "total": 849,
         "void": 28,
         "won": 552,
-        "yield": 7.0
+        "yield": 6.9
       },
       "tips": [
         {
@@ -3986,8 +3986,8 @@
           "id": "519134",
           "odds": "1.50",
           "pick": "Nemesis wygra",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-27 13:00"
         },
         {
@@ -9429,14 +9429,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.5,
+        "hit_rate": 62.9,
         "lost": 33,
-        "pending": 1,
-        "profit": -1.3,
+        "pending": 0,
+        "profit": -0.62,
         "total": 95,
         "void": 6,
-        "won": 55,
-        "yield": -1.5
+        "won": 56,
+        "yield": -0.7
       },
       "tips": [
         {
@@ -9457,8 +9457,8 @@
           "id": "519142",
           "odds": "1.68",
           "pick": "Manchester United powyżej 9.5 fauli + Manchester United powyżej 0.5 gola",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-27 17:30"
         },
         {
@@ -10326,14 +10326,14 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.9,
+        "hit_rate": 68.0,
         "lost": 239,
-        "pending": 1,
-        "profit": 106.88,
+        "pending": 0,
+        "profit": 107.48,
         "total": 754,
         "void": 8,
-        "won": 506,
-        "yield": 14.3
+        "won": 507,
+        "yield": 14.4
       },
       "tips": [
         {
@@ -10343,8 +10343,8 @@
           "id": "519098",
           "odds": "1.60",
           "pick": "Nottingham liczba fauli +12,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-27 17:30"
         },
         {
@@ -12860,5 +12860,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-27T15:47:57Z"
+  "updated": "2026-12-27T20:09:46Z"
 }
