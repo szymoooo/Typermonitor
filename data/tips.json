@@ -2177,14 +2177,25 @@
         "excluded": 0,
         "hit_rate": 60.2,
         "lost": 778,
-        "pending": 1,
+        "pending": 2,
         "profit": -35.26,
-        "total": 1966,
+        "total": 1967,
         "void": 9,
         "won": 1178,
         "yield": -1.8
       },
       "tips": [
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Ritten - Unterland",
+          "id": "519384",
+          "odds": "1.50",
+          "pick": "over 5,5 goli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-28 20:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Koszykówka",
@@ -3053,17 +3064,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-19 00:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Alcazar - Medvedev",
-          "id": "510629",
-          "odds": "1.52",
-          "pick": "over 9,5 asów",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-18 14:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -12860,5 +12860,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-27T20:09:46Z"
+  "updated": "2026-12-28T13:57:37Z"
 }
