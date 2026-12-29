@@ -1280,12 +1280,12 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 275,
-        "pending": 1,
-        "profit": 13.92,
+        "pending": 0,
+        "profit": 14.67,
         "total": 718,
         "void": 12,
-        "won": 430,
-        "yield": 2.0
+        "won": 431,
+        "yield": 2.1
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "519499",
           "odds": "1.75",
           "pick": "Alex Laferriere ilość strzałów celnych +2,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-29 03:30"
         },
         {
@@ -2177,11 +2177,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 778,
-        "pending": 2,
-        "profit": -34.21,
+        "pending": 1,
+        "profit": -33.66,
         "total": 1969,
         "void": 9,
-        "won": 1180,
+        "won": 1181,
         "yield": -1.7
       },
       "tips": [
@@ -2203,8 +2203,8 @@
           "id": "519461",
           "odds": "1.55",
           "pick": "over 8,5 rr + over 0,5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-29 09:45"
         },
         {
@@ -7559,14 +7559,25 @@
         "excluded": 0,
         "hit_rate": 65.3,
         "lost": 17,
-        "pending": 0,
+        "pending": 1,
         "profit": 17.4,
-        "total": 49,
+        "total": 50,
         "void": 0,
         "won": 32,
         "yield": 35.5
       },
       "tips": [
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Koszykówka",
+          "event": "Tofas - Slask",
+          "id": "519584",
+          "odds": "1.90",
+          "pick": "Tofas -23,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 18:00"
+        },
         {
           "bookmaker": "LVBET",
           "discipline": "Koszykówka",
@@ -11223,14 +11234,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 64.6,
+        "hit_rate": 65.2,
         "lost": 23,
-        "pending": 2,
-        "profit": 2.92,
+        "pending": 1,
+        "profit": 3.42,
         "total": 68,
         "void": 1,
-        "won": 42,
-        "yield": 4.5
+        "won": 43,
+        "yield": 5.2
       },
       "tips": [
         {
@@ -11251,8 +11262,8 @@
           "id": "519464",
           "odds": "1.50",
           "pick": "Sety - handicap: ŁKS (-1.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-29 18:00"
         },
         {
@@ -12882,5 +12893,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-29T13:21:29Z"
+  "updated": "2026-12-29T20:38:47Z"
 }
