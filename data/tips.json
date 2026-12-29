@@ -1280,14 +1280,25 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 275,
-        "pending": 0,
+        "pending": 1,
         "profit": 13.92,
-        "total": 717,
+        "total": 718,
         "void": 12,
         "won": 430,
         "yield": 2.0
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "Vancouver Canucks vs LA Kings",
+          "id": "519499",
+          "odds": "1.75",
+          "pick": "Alex Laferriere ilość strzałów celnych +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 03:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Koszykówka",
@@ -2156,17 +2167,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-25 02:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Boston Bruins vs SJ Sharks",
-          "id": "504723",
-          "odds": "1.60",
-          "pick": "Kiefer Sherwood ilość Hits +3,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-25 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2175,16 +2175,38 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.2,
+        "hit_rate": 60.3,
         "lost": 778,
         "pending": 2,
-        "profit": -35.26,
-        "total": 1967,
+        "profit": -34.21,
+        "total": 1969,
         "void": 9,
-        "won": 1178,
-        "yield": -1.8
+        "won": 1180,
+        "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Benfica - Sporting",
+          "id": "519477",
+          "odds": "1.53",
+          "pick": "over 8,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 21:45"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Melbourne Victory - Wellington Phoenix",
+          "id": "519461",
+          "odds": "1.55",
+          "pick": "over 8,5 rr + over 0,5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 09:45"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Hokej",
@@ -2192,8 +2214,8 @@
           "id": "519384",
           "odds": "1.50",
           "pick": "over 5,5 goli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-28 20:00"
         },
         {
@@ -2203,8 +2225,8 @@
           "id": "519270",
           "odds": "1.55",
           "pick": "over 56,5 pkt 1 kwarta",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-28 00:00"
         },
         {
@@ -3042,28 +3064,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-20 09:40"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Cruzeiro - Palmeiras",
-          "id": "510681",
-          "odds": "1.59",
-          "pick": "over 1,5 kartek  1 połowa",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-19 00:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Flamengo - Athletico PR",
-          "id": "510674",
-          "odds": "1.65",
-          "pick": "over 9,5 rr w meczu + over 3,5 do przerwy",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-19 00:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -9429,16 +9429,49 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.9,
+        "hit_rate": 63.3,
         "lost": 33,
-        "pending": 0,
-        "profit": -0.62,
-        "total": 95,
+        "pending": 2,
+        "profit": -0.05,
+        "total": 98,
         "void": 6,
-        "won": 56,
-        "yield": -0.7
+        "won": 57,
+        "yield": -0.1
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Tottenham - Brighton",
+          "id": "519501",
+          "odds": "1.70",
+          "pick": "James Maddison (Tottenham) powyżej 0.5 celnych strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 20:30"
+        },
+        {
+          "bookmaker": "STS",
+          "discipline": "Piłka nożna",
+          "event": "Maritimo Madeira - Braga",
+          "id": "519426",
+          "odds": "1.57",
+          "pick": "Victor Pau (Braga) powyżej 0.5 popełnionych fauli + powyżej 6.5 rzutów rożnych w meczu",
+          "result": 1,
+          "settled": true,
+          "when": "2026-12-28 19:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Hull -Leeds",
+          "id": "519392",
+          "odds": "1.53",
+          "pick": "Każda z drużyn powyżej 8.5 strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 20:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10285,39 +10318,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-10-31 16:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Galatasaray - Fenerbahce",
-          "id": "505125",
-          "odds": "1.92",
-          "pick": "1. połowa - liczba kartek powyżej 2.5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-26 19:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Piłka nożna",
-          "event": "Galatasaray - Fenerbahce",
-          "id": "505124",
-          "odds": "2.35",
-          "pick": "Sane Leroy - faule popełnione 2+",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-26 19:30"
-        },
-        {
-          "bookmaker": "STS",
-          "discipline": "Piłka nożna",
-          "event": "Barcelona - Real Madryt",
-          "id": "504870",
-          "odds": "1.50",
-          "pick": "Lamine Yamal   - faule wywalczone 2+",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-25 21:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -11225,14 +11225,36 @@
         "excluded": 0,
         "hit_rate": 64.6,
         "lost": 23,
-        "pending": 0,
+        "pending": 2,
         "profit": 2.92,
-        "total": 66,
+        "total": 68,
         "void": 1,
         "won": 42,
         "yield": 4.5
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "ZAKSA Kędzierzyn-Koźle - GKS Katowice",
+          "id": "519528",
+          "odds": "1.50",
+          "pick": "Punkty - handicap: 1 (-5.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 20:30"
+        },
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "BKS Bielsko-Biała [K] - ŁKS Łódź [K]",
+          "id": "519464",
+          "odds": "1.50",
+          "pick": "Sety - handicap: ŁKS (-1.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-29 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12860,5 +12882,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-28T13:57:37Z"
+  "updated": "2026-12-29T13:21:29Z"
 }
