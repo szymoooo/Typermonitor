@@ -1280,14 +1280,36 @@
         "excluded": 0,
         "hit_rate": 61.0,
         "lost": 275,
-        "pending": 0,
+        "pending": 2,
         "profit": 14.67,
-        "total": 718,
+        "total": 720,
         "void": 12,
         "won": 431,
         "yield": 2.1
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Hokej",
+          "event": "Colorado Avalanche vs St.Louis Blues",
+          "id": "519673",
+          "odds": "1.65",
+          "pick": "Cale Makar ilość strzałów +2,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 03:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "Sacramento Kings vs Philadelphia Sixers",
+          "id": "519662",
+          "odds": "1.79",
+          "pick": "LaVine ilość punktów min. 15 + Sabonis ilość zbiórek min. 10",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 04:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Hokej",
@@ -2145,28 +2167,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-10-27 02:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Hokej",
-          "event": "Edmonton Oilers vs Detroit Red Wings",
-          "id": "505102",
-          "odds": "1.87",
-          "pick": "Keegan Kolesar ilość hits +1,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-27 02:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Koszykówka",
-          "event": "Chicago Bulls vs Washington Wizards",
-          "id": "504746",
-          "odds": "2.15",
-          "pick": "Wilson punkty min 15 + Young asysty min. 10",
-          "result": -1,
-          "settled": true,
-          "when": "2026-10-25 02:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3121/"
@@ -2177,14 +2177,36 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 778,
-        "pending": 1,
+        "pending": 3,
         "profit": -33.66,
-        "total": 1969,
+        "total": 1971,
         "void": 9,
         "won": 1181,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Koszykówka",
+          "event": "Tofas - Śląsk",
+          "id": "519734",
+          "odds": "1.53",
+          "pick": "over 168,5 pkt z dogrywką",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 18:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Hokej",
+          "event": "Kitzbuhel - Unterland",
+          "id": "519654",
+          "odds": "1.92",
+          "pick": "over 6,5 goli",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 19:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3042,28 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-21 20:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Troyes - Le Havre",
-          "id": "511076",
-          "odds": "1.50",
-          "pick": "over 0,5 gola w meczu + over 7,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-20 20:45"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "WS Wanderers - Adelaide",
-          "id": "510950",
-          "odds": "1.53",
-          "pick": "over 9,5 rr",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-20 09:40"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -5765,14 +5765,25 @@
         "excluded": 0,
         "hit_rate": 56.7,
         "lost": 45,
-        "pending": 0,
+        "pending": 1,
         "profit": 0.85,
-        "total": 106,
+        "total": 107,
         "void": 2,
         "won": 59,
         "yield": 0.8
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Siatkówka",
+          "event": "Aluron Zawiercie-Asseco Resovia",
+          "id": "519736",
+          "odds": "2.43",
+          "pick": "Zawiercie wygra+1 set powyżej 45.5 punktów.",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 20:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Siatkówka",
@@ -6641,17 +6652,6 @@
           "result": -1,
           "settled": true,
           "when": "2025-06-30 17:30"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Sporty walki",
-          "event": "Topuria-Oliveira",
-          "id": "376212",
-          "odds": "1.62",
-          "pick": "Powyżej 1,5 rundy.",
-          "result": -1,
-          "settled": true,
-          "when": "2025-06-29 05:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/46063/"
@@ -9440,14 +9440,14 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 63.3,
-        "lost": 33,
-        "pending": 2,
-        "profit": -0.05,
+        "hit_rate": 62.6,
+        "lost": 34,
+        "pending": 0,
+        "profit": -1.05,
         "total": 98,
-        "void": 6,
+        "void": 7,
         "won": 57,
-        "yield": -0.1
+        "yield": -1.2
       },
       "tips": [
         {
@@ -9457,8 +9457,8 @@
           "id": "519501",
           "odds": "1.70",
           "pick": "James Maddison (Tottenham) powyżej 0.5 celnych strzałów",
-          "result": null,
-          "settled": false,
+          "result": 0,
+          "settled": true,
           "when": "2026-12-29 20:30"
         },
         {
@@ -9479,8 +9479,8 @@
           "id": "519392",
           "odds": "1.53",
           "pick": "Każda z drużyn powyżej 8.5 strzałów",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-29 20:30"
         },
         {
@@ -10339,14 +10339,25 @@
         "excluded": 0,
         "hit_rate": 68.0,
         "lost": 239,
-        "pending": 0,
+        "pending": 1,
         "profit": 107.48,
-        "total": 754,
+        "total": 755,
         "void": 8,
         "won": 507,
         "yield": 14.4
       },
       "tips": [
+        {
+          "bookmaker": "Betclic",
+          "discipline": "Piłka nożna",
+          "event": "Aston Villa - Liverpool",
+          "id": "519653",
+          "odds": "1.62",
+          "pick": "Liczba fauli Liverpool +12,5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 21:15"
+        },
         {
           "bookmaker": "Fortuna",
           "discipline": "Piłka nożna",
@@ -11215,17 +11226,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-04-12 17:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Crystal Palace - Newcastle",
-          "id": "461364",
-          "odds": "1.76",
-          "pick": "Liczba fauli Crystal Palace +10,5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-04-12 15:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/6320/"
@@ -11234,16 +11234,27 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.2,
+        "hit_rate": 65.7,
         "lost": 23,
         "pending": 1,
-        "profit": 3.42,
-        "total": 68,
+        "profit": 3.92,
+        "total": 69,
         "void": 1,
-        "won": 43,
-        "yield": 5.2
+        "won": 44,
+        "yield": 5.9
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Warta Zawiercie - Resovia Rzeszów",
+          "id": "519669",
+          "odds": "1.55",
+          "pick": "Punkty - handicap: 1 (-5.5)",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 20:30"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -11251,8 +11262,8 @@
           "id": "519528",
           "odds": "1.50",
           "pick": "Punkty - handicap: 1 (-5.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-29 20:30"
         },
         {
@@ -12893,5 +12904,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-29T20:38:47Z"
+  "updated": "2026-12-30T12:36:49Z"
 }
