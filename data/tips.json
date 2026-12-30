@@ -1278,14 +1278,14 @@
       "name": "Typer Michał Olkiewicz",
       "stats": {
         "excluded": 0,
-        "hit_rate": 61.0,
-        "lost": 275,
-        "pending": 2,
-        "profit": 14.67,
+        "hit_rate": 60.9,
+        "lost": 277,
+        "pending": 0,
+        "profit": 12.67,
         "total": 720,
         "void": 12,
         "won": 431,
-        "yield": 2.1
+        "yield": 1.8
       },
       "tips": [
         {
@@ -1295,8 +1295,8 @@
           "id": "519673",
           "odds": "1.65",
           "pick": "Cale Makar ilość strzałów +2,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-30 03:00"
         },
         {
@@ -1306,8 +1306,8 @@
           "id": "519662",
           "odds": "1.79",
           "pick": "LaVine ilość punktów min. 15 + Sabonis ilość zbiórek min. 10",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-30 04:00"
         },
         {
@@ -2177,11 +2177,11 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 778,
-        "pending": 3,
-        "profit": -33.66,
+        "pending": 1,
+        "profit": -32.6,
         "total": 1971,
         "void": 9,
-        "won": 1181,
+        "won": 1183,
         "yield": -1.7
       },
       "tips": [
@@ -2192,8 +2192,8 @@
           "id": "519734",
           "odds": "1.53",
           "pick": "over 168,5 pkt z dogrywką",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-30 18:00"
         },
         {
@@ -2214,8 +2214,8 @@
           "id": "519477",
           "odds": "1.53",
           "pick": "over 8,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-29 21:45"
         },
         {
@@ -7557,14 +7557,14 @@
       "name": "Typer Czoker Basket",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.3,
+        "hit_rate": 66.0,
         "lost": 17,
-        "pending": 1,
-        "profit": 17.4,
+        "pending": 0,
+        "profit": 18.3,
         "total": 50,
         "void": 0,
-        "won": 32,
-        "yield": 35.5
+        "won": 33,
+        "yield": 36.6
       },
       "tips": [
         {
@@ -7574,8 +7574,8 @@
           "id": "519584",
           "odds": "1.90",
           "pick": "Tofas -23,5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-30 18:00"
         },
         {
@@ -9442,14 +9442,36 @@
         "excluded": 0,
         "hit_rate": 62.6,
         "lost": 34,
-        "pending": 0,
+        "pending": 2,
         "profit": -1.05,
-        "total": 98,
+        "total": 100,
         "void": 7,
         "won": 57,
         "yield": -1.2
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Crystal Palace - Bournemouth",
+          "id": "519742",
+          "odds": "1.50",
+          "pick": "Crystal Palace powyżej 0.5 gola + powyżej 1.5 goli w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 20:30"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Aston Villa - Liverpool",
+          "id": "519739",
+          "odds": "1.50",
+          "pick": "Ian Maatsen powyżej 0.5 strzałów + powyżej 5.5 rzutów rożnych w meczu",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-30 21:15"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10307,28 +10329,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-01 14:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Trabzonspor -  Gaziantep",
-          "id": "506080",
-          "odds": "1.69",
-          "pick": "Mohamed Salah - powyżej 1.5 fauli na zawodniku",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-01 14:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Bournemouth - Leeds United",
-          "id": "505848",
-          "odds": "1.83",
-          "pick": "Leeds powyżej 11.5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-10-31 16:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -11234,16 +11234,27 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 65.7,
+        "hit_rate": 66.2,
         "lost": 23,
         "pending": 1,
-        "profit": 3.92,
-        "total": 69,
+        "profit": 4.5,
+        "total": 70,
         "void": 1,
-        "won": 44,
-        "yield": 5.9
+        "won": 45,
+        "yield": 6.6
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "Budowlani Łódź [K] - Radomka Radom [K]",
+          "id": "519741",
+          "odds": "1.58",
+          "pick": "1. set: Bud + Sety handicap (Bud -1.5)",
+          "result": 1,
+          "settled": true,
+          "when": "2026-12-30 18:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -12904,5 +12915,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-30T12:36:49Z"
+  "updated": "2026-12-30T20:05:09Z"
 }
