@@ -2177,14 +2177,36 @@
         "excluded": 0,
         "hit_rate": 60.3,
         "lost": 778,
-        "pending": 1,
-        "profit": -32.6,
-        "total": 1971,
+        "pending": 2,
+        "profit": -31.68,
+        "total": 1973,
         "void": 9,
-        "won": 1183,
-        "yield": -1.7
+        "won": 1184,
+        "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Central Coast - Melbourne City",
+          "id": "519847",
+          "odds": "1.52",
+          "pick": "over 8,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-31 09:00"
+        },
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "TNS - Holywell",
+          "id": "519830",
+          "odds": "1.50",
+          "pick": "Gol w obu połowach + over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-31 13:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Koszykówka",
@@ -2203,8 +2225,8 @@
           "id": "519654",
           "odds": "1.92",
           "pick": "over 6,5 goli",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-30 19:30"
         },
         {
@@ -3042,28 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-22 01:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Feyenoord - Excelsior",
-          "id": "511317",
-          "odds": "1.55",
-          "pick": "over 1,5 goli + over 8,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-21 18:45"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Piłka nożna",
-          "event": "Palmeiras - Flamengo",
-          "id": "511195",
-          "odds": "2.02",
-          "pick": "Bet Architekt over 1,5 kartek 1 połowa / over 5,5 kartek w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-21 20:30"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -5763,14 +5763,14 @@
       "name": "Typer Typerka Dayana",
       "stats": {
         "excluded": 0,
-        "hit_rate": 56.7,
-        "lost": 45,
-        "pending": 1,
-        "profit": 0.85,
+        "hit_rate": 56.2,
+        "lost": 46,
+        "pending": 0,
+        "profit": -0.15,
         "total": 107,
         "void": 2,
         "won": 59,
-        "yield": 0.8
+        "yield": -0.1
       },
       "tips": [
         {
@@ -5780,8 +5780,8 @@
           "id": "519736",
           "odds": "2.43",
           "pick": "Zawiercie wygra+1 set powyżej 45.5 punktów.",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-30 20:30"
         },
         {
@@ -9440,16 +9440,27 @@
       "name": "Typer Jan Kowalski",
       "stats": {
         "excluded": 0,
-        "hit_rate": 62.6,
-        "lost": 34,
-        "pending": 2,
-        "profit": -1.05,
-        "total": 100,
+        "hit_rate": 62.4,
+        "lost": 35,
+        "pending": 1,
+        "profit": -1.55,
+        "total": 101,
         "void": 7,
-        "won": 57,
-        "yield": -1.2
+        "won": 58,
+        "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Al Nassr - Al Hilal",
+          "id": "519856",
+          "odds": "2.45",
+          "pick": "Sadio Mane  powyżej 0.5  spalonych",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-01 17:30"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -9457,8 +9468,8 @@
           "id": "519742",
           "odds": "1.50",
           "pick": "Crystal Palace powyżej 0.5 gola + powyżej 1.5 goli w meczu",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-30 20:30"
         },
         {
@@ -9468,8 +9479,8 @@
           "id": "519739",
           "odds": "1.50",
           "pick": "Ian Maatsen powyżej 0.5 strzałów + powyżej 5.5 rzutów rożnych w meczu",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-30 21:15"
         },
         {
@@ -10318,17 +10329,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-02 21:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Getafe Sevilla",
-          "id": "506112",
-          "odds": "1.50",
-          "pick": "Getafe powyżej 0.5 kartki ht + Getafe  powyżej 1.5 kartki ft",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-01 14:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -10337,14 +10337,14 @@
       "name": "Typer Bartek Góra",
       "stats": {
         "excluded": 0,
-        "hit_rate": 68.0,
-        "lost": 239,
-        "pending": 1,
-        "profit": 107.48,
+        "hit_rate": 67.9,
+        "lost": 240,
+        "pending": 0,
+        "profit": 106.48,
         "total": 755,
         "void": 8,
         "won": 507,
-        "yield": 14.4
+        "yield": 14.3
       },
       "tips": [
         {
@@ -10354,8 +10354,8 @@
           "id": "519653",
           "odds": "1.62",
           "pick": "Liczba fauli Liverpool +12,5",
-          "result": null,
-          "settled": false,
+          "result": -1,
+          "settled": true,
           "when": "2026-12-30 21:15"
         },
         {
@@ -11234,16 +11234,38 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.2,
+        "hit_rate": 66.7,
         "lost": 23,
-        "pending": 1,
-        "profit": 4.5,
-        "total": 70,
+        "pending": 2,
+        "profit": 5.05,
+        "total": 72,
         "void": 1,
-        "won": 45,
-        "yield": 6.6
+        "won": 46,
+        "yield": 7.3
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Sporty zimowe",
+          "event": "Garmisch-Partenkirchen HS142 (GER) - kwalifikacje",
+          "id": "519885",
+          "odds": "1.53",
+          "pick": "H2H: Lindvik M. - Pozostali -> Pozostali",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-31 16:30"
+        },
+        {
+          "bookmaker": "Betfan",
+          "discipline": "Siatkówka",
+          "event": "Seoul Wibee - Cheonan Skywalkers",
+          "id": "519835",
+          "odds": "1.52",
+          "pick": "1. set - liczba punktów: + 44.5",
+          "result": null,
+          "settled": false,
+          "when": "2026-12-31 11:00"
+        },
         {
           "bookmaker": "STS",
           "discipline": "Siatkówka",
@@ -11262,8 +11284,8 @@
           "id": "519669",
           "odds": "1.55",
           "pick": "Punkty - handicap: 1 (-5.5)",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-30 20:30"
         },
         {
@@ -12915,5 +12937,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-30T20:05:09Z"
+  "updated": "2026-12-31T12:54:25Z"
 }
