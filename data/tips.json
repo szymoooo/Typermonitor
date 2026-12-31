@@ -2175,13 +2175,13 @@
       "name": "Typer Piotr Boss",
       "stats": {
         "excluded": 0,
-        "hit_rate": 60.3,
+        "hit_rate": 60.4,
         "lost": 778,
-        "pending": 2,
-        "profit": -31.68,
+        "pending": 0,
+        "profit": -30.66,
         "total": 1973,
         "void": 9,
-        "won": 1184,
+        "won": 1186,
         "yield": -1.6
       },
       "tips": [
@@ -2192,8 +2192,8 @@
           "id": "519847",
           "odds": "1.52",
           "pick": "over 8,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-31 09:00"
         },
         {
@@ -2203,8 +2203,8 @@
           "id": "519830",
           "odds": "1.50",
           "pick": "Gol w obu połowach + over 9,5 rr",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-31 13:30"
         },
         {
@@ -11234,14 +11234,14 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 66.7,
+        "hit_rate": 67.1,
         "lost": 23,
-        "pending": 2,
-        "profit": 5.05,
+        "pending": 1,
+        "profit": 5.57,
         "total": 72,
         "void": 1,
-        "won": 46,
-        "yield": 7.3
+        "won": 47,
+        "yield": 8.0
       },
       "tips": [
         {
@@ -11262,8 +11262,8 @@
           "id": "519835",
           "odds": "1.52",
           "pick": "1. set - liczba punktów: + 44.5",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-31 11:00"
         },
         {
@@ -12937,5 +12937,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-31T12:54:25Z"
+  "updated": "2026-12-31T20:25:30Z"
 }
