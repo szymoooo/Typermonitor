@@ -2177,14 +2177,36 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 778,
-        "pending": 0,
+        "pending": 2,
         "profit": -30.66,
-        "total": 1973,
+        "total": 1975,
         "void": 9,
         "won": 1186,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Southampton - Cardiff",
+          "id": "519974",
+          "odds": "1.50",
+          "pick": "over 9,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-01 16:00"
+        },
+        {
+          "bookmaker": "forBET",
+          "discipline": "Hokej",
+          "event": "Niagara - Guelph",
+          "id": "519929",
+          "odds": "1.56",
+          "pick": "Bet Architekt over 5,5 goli w meczu / over 1,5 goli 2 tercja",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-01 00:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3042,28 +3064,6 @@
           "result": -1,
           "settled": true,
           "when": "2026-11-23 00:05"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Racing Santander - Real Sociedad",
-          "id": "511633",
-          "odds": "1.55",
-          "pick": "over 9,5 rr",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-22 16:15"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Chapecoense- Cruzeiro",
-          "id": "511483",
-          "odds": "1.50",
-          "pick": "over 3,5 rr 1 połowa + over 8,5 rr w meczu",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-22 01:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -9442,14 +9442,25 @@
         "excluded": 0,
         "hit_rate": 62.4,
         "lost": 35,
-        "pending": 1,
+        "pending": 2,
         "profit": -1.55,
-        "total": 101,
+        "total": 102,
         "void": 7,
         "won": 58,
         "yield": -1.7
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Nottingham - Fulham",
+          "id": "519958",
+          "odds": "1.50",
+          "pick": "Typ: Gibbs-White Morgan (Nottingham) 1+ celnych strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-02 16:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -10318,17 +10329,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-05 21:00"
-        },
-        {
-          "bookmaker": "Superbet",
-          "discipline": "Piłka nożna",
-          "event": "Benfica - Alverca",
-          "id": "506470",
-          "odds": "1.60",
-          "pick": "Benfica - 1. połowa liczba rzutów rożnych powyżej 2.5",
-          "result": 1,
-          "settled": true,
-          "when": "2026-11-02 21:15"
         }
       ],
       "url": "https://zawodtyper.pl/typer/63015/"
@@ -12937,5 +12937,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2026-12-31T20:25:30Z"
+  "updated": "2027-01-01T13:27:17Z"
 }
