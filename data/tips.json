@@ -383,14 +383,47 @@
         "excluded": 0,
         "hit_rate": 63.7,
         "lost": 177,
-        "pending": 0,
+        "pending": 3,
         "profit": 21.35,
-        "total": 490,
+        "total": 493,
         "void": 2,
         "won": 311,
         "yield": 4.4
       },
       "tips": [
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Espanyol - FC Barcelona",
+          "id": "520053",
+          "odds": "1.88",
+          "pick": "Over 23,5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-02 21:00"
+        },
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Al Nassr - Al Hilal",
+          "id": "520051",
+          "odds": "1.50",
+          "pick": "Al Nassr over 10.5 strzałów",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-01 17:30"
+        },
+        {
+          "bookmaker": "Fortuna",
+          "discipline": "Piłka nożna",
+          "event": "Swansea - Charlton",
+          "id": "520047",
+          "odds": "1.52",
+          "pick": "Charlton over 10.5 fauli",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-01 16:00"
+        },
         {
           "bookmaker": "forBET",
           "discipline": "Siatkówka",
@@ -1237,39 +1270,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-08-23 02:30"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Zlin - Liberec",
-          "id": "491623",
-          "odds": "1.68",
-          "pick": "Zlin over 13,5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-22 17:00"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Nice - Lorient",
-          "id": "491608",
-          "odds": "1.50",
-          "pick": "Nice over 11.5 fauli",
-          "result": 1,
-          "settled": true,
-          "when": "2026-08-22 20:45"
-        },
-        {
-          "bookmaker": "Fortuna",
-          "discipline": "Piłka nożna",
-          "event": "Bodo Glimpt - Union Saint Gillose",
-          "id": "489452",
-          "odds": "1.78",
-          "pick": "Over 21,5 fauli w spotkaniu",
-          "result": -1,
-          "settled": true,
-          "when": "2026-08-11 18:00"
         }
       ],
       "url": "https://zawodtyper.pl/typer/30188/"
@@ -2177,14 +2177,25 @@
         "excluded": 0,
         "hit_rate": 60.4,
         "lost": 778,
-        "pending": 2,
+        "pending": 3,
         "profit": -30.66,
-        "total": 1975,
+        "total": 1976,
         "void": 9,
         "won": 1186,
         "yield": -1.6
       },
       "tips": [
+        {
+          "bookmaker": "Superbet",
+          "discipline": "Piłka nożna",
+          "event": "Liverpool - Coventry",
+          "id": "520102",
+          "odds": "1.50",
+          "pick": "over 1,5 goli + over 8,5 rr",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-02 16:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Piłka nożna",
@@ -3053,17 +3064,6 @@
           "result": 1,
           "settled": true,
           "when": "2026-11-23 13:30"
-        },
-        {
-          "bookmaker": "forBET",
-          "discipline": "Hokej",
-          "event": "Oshawa - Flint",
-          "id": "511725",
-          "odds": "1.52",
-          "pick": "Bet Architekt over 4,5 goli w meczu / over 1,5 goli 2 tercja",
-          "result": -1,
-          "settled": true,
-          "when": "2026-11-23 00:05"
         }
       ],
       "url": "https://zawodtyper.pl/typer/3323/"
@@ -11234,16 +11234,27 @@
       "name": "Typer AL Primo",
       "stats": {
         "excluded": 0,
-        "hit_rate": 67.1,
+        "hit_rate": 67.6,
         "lost": 23,
         "pending": 1,
-        "profit": 5.57,
-        "total": 72,
+        "profit": 6.1,
+        "total": 73,
         "void": 1,
-        "won": 47,
-        "yield": 8.0
+        "won": 48,
+        "yield": 8.6
       },
       "tips": [
+        {
+          "bookmaker": "STS",
+          "discipline": "Siatkówka",
+          "event": "AZS Olsztyn - Projekt Warszawa",
+          "id": "520065",
+          "odds": "1.52",
+          "pick": "Punkty - handicap: Projekt (-4.5)",
+          "result": null,
+          "settled": false,
+          "when": "2027-01-03 15:00"
+        },
         {
           "bookmaker": "Superbet",
           "discipline": "Sporty zimowe",
@@ -11251,8 +11262,8 @@
           "id": "519885",
           "odds": "1.53",
           "pick": "H2H: Lindvik M. - Pozostali -> Pozostali",
-          "result": null,
-          "settled": false,
+          "result": 1,
+          "settled": true,
           "when": "2026-12-31 16:30"
         },
         {
@@ -12937,5 +12948,5 @@
       "url": "https://zawodtyper.pl/typer/6560/"
     }
   },
-  "updated": "2027-01-01T13:27:17Z"
+  "updated": "2027-01-01T20:41:17Z"
 }
